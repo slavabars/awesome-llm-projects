@@ -76,6 +76,7 @@ Awesome LLM Projects — многоязычный (RU / EN / ZH) каталог 
 | [`/mcp`](https://awesome-llm.su/mcp) | MCP-сервер (JSON-RPC) для LLM-агентов |
 | [`/widget.js`](https://awesome-llm.su/widget.js) | Виджет «топ проектов категории» для сторонних сайтов |
 | [`/robots.txt`](https://awesome-llm.su/robots.txt) | Политика для краулеров; AI-агенты явно разрешены |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. |
 
 ## Английский кратко
 
