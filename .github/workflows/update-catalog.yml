@@ -1,0 +1,42 @@
+name: Update catalog
+
+on:
+  schedule:
+    # Every night at 00:30 UTC (03:30 Moscow time).
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-catalog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Regenerate README and CATALOG
+        run: python3 scripts/update_catalog.py
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- README.md CATALOG.md; then
+            echo "Catalog is already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md CATALOG.md
+          git commit -m "docs: auto-update catalog $(date -u +%F)"
+          git push origin HEAD:main
