@@ -1,6 +1,6 @@
 # Каталог Awesome LLM Projects
 
-Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,716** звёзд GitHub.
+Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,722** звёзд GitHub.
 
 Проекты сгруппированы по категориям: сначала избранные, затем по звёздам (избранные — с пометкой Featured). Описания, звёзды, лицензии и релизы — из GitHub и обновляются автоматически; актуальные данные всегда доступны на сайте.
 
@@ -2151,7 +2151,7 @@
   EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation · [страница в каталоге](https://awesome-llm.su/ru/projects/Goya-ye/Everworld_main)
 - [**Intellindust-AI-Lab/H2-DETR**](https://github.com/Intellindust-AI-Lab/H2-DETR) — ★ 90 · Python · Other  
   H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection · [страница в каталоге](https://awesome-llm.su/ru/projects/Intellindust-AI-Lab/H2-DETR)
-- [**cyberplayground-bench/cyberplayground**](https://github.com/cyberplayground-bench/cyberplayground) — ★ 85 · Python · Other  
+- [**cyberplayground-bench/cyberplayground**](https://github.com/cyberplayground-bench/cyberplayground) — ★ 87 · Python · Other  
   A controllable benchmark for repository-level agentic vulnerability discovery: 178 blind audit tasks with 501 synthesized vulnerabilities in 90 real open-source projects. · [страница в каталоге](https://awesome-llm.su/ru/projects/cyberplayground-bench/cyberplayground)
 - [**AMAP-ML/DriveStreamBench**](https://github.com/AMAP-ML/DriveStreamBench) — ★ 83 · Python · Apache-2.0 · release v1.0.0  
   Official implementation of DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video (NeurIPS 2026). · [страница в каталоге](https://awesome-llm.su/ru/projects/AMAP-ML/DriveStreamBench)
@@ -2327,7 +2327,7 @@
   An agent supervisor and software factory foreman powered by decision models · [страница в каталоге](https://awesome-llm.su/ru/projects/thruwire/foreman)
 - [**dmlc/treelite**](https://github.com/dmlc/treelite) — ★ 839 · C++ · Apache-2.0 · release 5.0.0  
   Universal model exchange and serialization format for decision tree forests · [страница в каталоге](https://awesome-llm.su/ru/projects/dmlc/treelite)
-- [**razorback16/openjev**](https://github.com/razorback16/openjev) — ★ 820 · Python · Apache-2.0 · release v1.1.0  
+- [**razorback16/openjev**](https://github.com/razorback16/openjev) — ★ 821 · Python · Apache-2.0 · release v1.1.0  
   Open, Jev-compatible System One decision server on DiffusionGemma · [страница в каталоге](https://awesome-llm.su/ru/projects/razorback16/openjev)
 - [**AnotiaWang/awesome-decision-models**](https://github.com/AnotiaWang/awesome-decision-models) — ★ 799 · Python · CC0-1.0  
   A curated list of decision models (System One / typed decision models): hosted APIs, open-weight models, runtimes, SDKs, applications, benchmarks, and papers. · [страница в каталоге](https://awesome-llm.su/ru/projects/AnotiaWang/awesome-decision-models)
