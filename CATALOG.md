@@ -1,6 +1,6 @@
 # Каталог Awesome LLM Projects
 
-Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,748** звёзд GitHub.
+Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,150,782** звёзд GitHub.
 
 Проекты сгруппированы по категориям: сначала избранные, затем по звёздам (избранные — с пометкой Featured). Описания, звёзды, лицензии и релизы — из GitHub и обновляются автоматически; актуальные данные всегда доступны на сайте.
 
@@ -25,7 +25,7 @@
   Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, \#1 of 7. · [страница в каталоге](https://awesome-llm.su/ru/projects/browser-use/browser-use)
 - [**paperclipai/paperclip**](https://github.com/paperclipai/paperclip) — ★ 124.0K · TypeScript · MIT · release v2026.1221.0  
   The open-source app everyone uses to manage agents at work · [страница в каталоге](https://awesome-llm.su/ru/projects/paperclipai/paperclip)
-- [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) — ★ 86.7K · Python · MIT · release v2.2.0  
+- [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) — ★ 86.8K · Python · MIT · release v2.2.0  
   An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. · [страница в каталоге](https://awesome-llm.su/ru/projects/bytedance/deer-flow)
 - [**FoundationAgents/MetaGPT**](https://github.com/FoundationAgents/MetaGPT) — ★ 71.9K · Python · MIT · release v0.8.1  
   🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming · [страница в каталоге](https://awesome-llm.su/ru/projects/FoundationAgents/MetaGPT)
@@ -35,7 +35,7 @@
   Your lightweight open-source personal agent. · [страница в каталоге](https://awesome-llm.su/ru/projects/HKUDS/nanobot)
 - [**langchain-ai/langgraph**](https://github.com/langchain-ai/langgraph) — ★ 46.7K · Python · MIT · release 1.3.6  
   Build resilient agents. · [страница в каталоге](https://awesome-llm.su/ru/projects/langchain-ai/langgraph)
-- [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) — ★ 37.9K · Python · Apache-2.0 · release v2.0.13  
+- [**agentscope-ai/agentscope**](https://github.com/agentscope-ai/agentscope) — ★ 38.0K · Python · Apache-2.0 · release v2.0.13  
   Build and run agents you can see, understand and trust. · [страница в каталоге](https://awesome-llm.su/ru/projects/agentscope-ai/agentscope)
 - [**TencentCloud/TencentDB-Agent-Memory**](https://github.com/TencentCloud/TencentDB-Agent-Memory) — ★ 31.6K · TypeScript · Other · release v2.0.4  
   TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks. · [страница в каталоге](https://awesome-llm.su/ru/projects/TencentCloud/TencentDB-Agent-Memory)
@@ -145,7 +145,7 @@
   Run Claude Code, Codex, Kimi, OpenCode, Hermes and 22 other coding agents side by side, from the CLI, TUI, Web UI or MCP. · [страница в каталоге](https://awesome-llm.su/ru/projects/EschatiaLabs/reevesagents)
 - [**yagobski/agentleak**](https://github.com/yagobski/agentleak) — ★ 414 · Python · MIT · release v0.35.1  
   Open-source privacy testing for LLM agents and multi-agent systems. Python SDK, CLI and MCP tools to detect data leaks across tool calls, memory, inter-agent messages and logs, with redacted reports and CI gates. · [страница в каталоге](https://awesome-llm.su/ru/projects/yagobski/agentleak)
-- [**dreamshiftdev/dreamshift**](https://github.com/dreamshiftdev/dreamshift) — ★ 398 · TypeScript · MIT · release v0.6.4  
+- [**dreamshiftdev/dreamshift**](https://github.com/dreamshiftdev/dreamshift) — ★ 404 · TypeScript · MIT · release v0.6.4  
   Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps. · [страница в каталоге](https://awesome-llm.su/ru/projects/dreamshiftdev/dreamshift)
 - [**nickhuuu/OfferBuddy**](https://github.com/nickhuuu/OfferBuddy) — ★ 265 · Python · MIT  
   AI Technical Interview Coach powered by Multi-Agent, GraphRAG & MCP — Resume deep-dives, live coding judge & recording review \| 基于 Multi-Agent、GraphRAG 与 MCP 的 AI 技术面试与实战复盘平台 · [страница в каталоге](https://awesome-llm.su/ru/projects/nickhuuu/OfferBuddy)
@@ -175,7 +175,7 @@
   Your AI workspace for models, agents, and productivity. · [страница в каталоге](https://awesome-llm.su/ru/projects/CherryHQ/cherry-studio)
 - [**AstrBotDevs/AstrBot**](https://github.com/AstrBotDevs/AstrBot) — ★ 48.8K · Python · AGPL-3.0 · release v4.30.5  
   在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨ · [страница в каталоге](https://awesome-llm.su/ru/projects/AstrBotDevs/AstrBot)
-- [**LibreChat-AI/LibreChat**](https://github.com/LibreChat-AI/LibreChat) — ★ 48.5K · TypeScript · MIT · release v0.8.9  
+- [**LibreChat-AI/LibreChat**](https://github.com/LibreChat-AI/LibreChat) — ★ 48.6K · TypeScript · MIT · release v0.8.9  
   The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone. · [страница в каталоге](https://awesome-llm.su/ru/projects/LibreChat-AI/LibreChat)
 - [**chatboxai/chatbox**](https://github.com/chatboxai/chatbox) — ★ 42.9K · TypeScript · GPL-3.0 · release v1.25.1  
   Powerful AI Client · [страница в каталоге](https://awesome-llm.su/ru/projects/chatboxai/chatbox)
@@ -327,7 +327,7 @@
   Chrome DevTools for coding agents · [страница в каталоге](https://awesome-llm.su/ru/projects/ChromeDevTools/chrome-devtools-mcp)
 - [**zylon-ai/private-gpt**](https://github.com/zylon-ai/private-gpt) — ★ 57.7K · Python · Apache-2.0 · release v1.0.1  
   Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server. · [страница в каталоге](https://awesome-llm.su/ru/projects/zylon-ai/private-gpt)
-- [**yetone/magpie**](https://github.com/yetone/magpie) — ★ 51.7K · Go · MIT · release v0.1.7365  
+- [**yetone/magpie**](https://github.com/yetone/magpie) — ★ 51.8K · Go · MIT · release v0.1.7390  
   Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. · [страница в каталоге](https://awesome-llm.su/ru/projects/yetone/magpie)
 - [**microsoft/playwright-mcp**](https://github.com/microsoft/playwright-mcp) — ★ 41.4K · TypeScript · Apache-2.0 · release v0.0.88  
   Playwright MCP server · [страница в каталоге](https://awesome-llm.su/ru/projects/microsoft/playwright-mcp)
@@ -349,7 +349,7 @@
   AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 · [страница в каталоге](https://awesome-llm.su/ru/projects/zhouxiaoka/autoclip)
 - [**czlonkowski/n8n-mcp**](https://github.com/czlonkowski/n8n-mcp) — ★ 23.5K · TypeScript · MIT · release v2.109.0  
   MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance · [страница в каталоге](https://awesome-llm.su/ru/projects/czlonkowski/n8n-mcp)
-- [**apify/apify-mcp-server**](https://github.com/apify/apify-mcp-server) — ★ 22.2K · TypeScript · MIT · release v0.25.3  
+- [**apify/apify-mcp-server**](https://github.com/apify/apify-mcp-server) — ★ 22.3K · TypeScript · MIT · release v0.25.3  
   The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store. · [страница в каталоге](https://awesome-llm.su/ru/projects/apify/apify-mcp-server)
 - [**rocketride-org/rocketride-server**](https://github.com/rocketride-org/rocketride-server) — ★ 19.8K · Python · MIT · release server-v3.7.0  
   RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production. · [страница в каталоге](https://awesome-llm.su/ru/projects/rocketride-org/rocketride-server)
@@ -401,7 +401,7 @@
   Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI. · [страница в каталоге](https://awesome-llm.su/ru/projects/irinabuht12-oss/google-ads-meta-ads-mcp)
 - [**homarr-labs/dashboard-icons**](https://github.com/homarr-labs/dashboard-icons) — ★ 9.3K · TypeScript · Apache-2.0  
   3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw. · [страница в каталоге](https://awesome-llm.su/ru/projects/homarr-labs/dashboard-icons)
-- [**qybaihe/bla**](https://github.com/qybaihe/bla) — ★ 9.2K · TypeScript · MIT · release bla-agents-3.10.21  
+- [**qybaihe/bla**](https://github.com/qybaihe/bla) — ★ 9.2K · TypeScript · MIT · release bla-agents-3.10.22  
   🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA). · [страница в каталоге](https://awesome-llm.su/ru/projects/qybaihe/bla)
 - [**gosom/google-maps-scraper**](https://github.com/gosom/google-maps-scraper) — ★ 9.0K · Go · MIT · release v1.32.0  
   Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server. · [страница в каталоге](https://awesome-llm.su/ru/projects/gosom/google-maps-scraper)
@@ -463,7 +463,7 @@
   Open-source, local-first social media research agent for Instagram, TikTok, and LinkedIn. Jev routes read-only steps; socai CLI captures cited browser evidence. · [страница в каталоге](https://awesome-llm.su/ru/projects/socai-io/jev-social)
 - [**lobu-ai/lobu**](https://github.com/lobu-ai/lobu) — ★ 246 · TypeScript · Apache-2.0 · release lobu-v29.1.0  
   Open-source context layer and ontology for AI agents. Connect your company's tools and data, then define entities, relationships, segments, and metrics once so every agent reads them the same way. Shared permission-aware memory, live tools, approvals, and durable Automations. · [страница в каталоге](https://awesome-llm.su/ru/projects/lobu-ai/lobu)
-- [**alphadl/mesh-repair-mcp**](https://github.com/alphadl/mesh-repair-mcp) — ★ 196 · Python · MIT · release v0.7.0  
+- [**alphadl/mesh-repair-mcp**](https://github.com/alphadl/mesh-repair-mcp) — ★ 197 · Python · MIT · release v0.7.1  
   Verify CAD exports and repair 3D meshes with a local MCP server, CLI or Python. Check STL geometry and dimensions, preview fixes on copies, and recheck the exported file. Supports Blender and OBJ workflows. · [страница в каталоге](https://awesome-llm.su/ru/projects/alphadl/mesh-repair-mcp)
 - [**Ge-Shun/origin-mcp**](https://github.com/Ge-Shun/origin-mcp) — ★ 193 · Python · MIT · release v0.1.6  
   Local MCP server that lets AI assistants automate Origin/OriginPro for data and image processing. · [страница в каталоге](https://awesome-llm.su/ru/projects/Ge-Shun/origin-mcp)
@@ -477,7 +477,7 @@
   Local-first, lightweight, production-ready Go Agent Harness — native Sandbox, MCP, OpenTelemetry, and 88.7% SWE-bench Lite · [страница в каталоге](https://awesome-llm.su/ru/projects/ZhangShenao/harness9)
 - [**spring-ai-community/spring-ai-playground**](https://github.com/spring-ai-community/spring-ai-playground) — ★ 151 · Java · Apache-2.0 · release v0.2.0-M15  
   Safe local execution layer for AI agent tools. Your AI builds MCP tools that go live only after a test run passes, uses other MCP servers through a scanned proxy, and ships what passed as Docker MCP servers. Every call is recorded and can go to Grafana over OTLP. Publishing, deleting and exposure changes wait for your approval. Built on Spring AI. · [страница в каталоге](https://awesome-llm.su/ru/projects/spring-ai-community/spring-ai-playground)
-- [**nanafy/memhole**](https://github.com/nanafy/memhole) — ★ 136 · TypeScript · Apache-2.0 · release v1.25.1  
+- [**nanafy/memhole**](https://github.com/nanafy/memhole) — ★ 137 · TypeScript · Apache-2.0 · release v1.25.1  
   Stop writing handoff notes. Your coding agents search past chats with receipts, scoring 97.4% on LongMemEval-S, the highest of 8 tools compared. See mem ✓ in your footer, sit back and relax. Works in Claude Code, Codex, Antigravity, Hermes, pi and opencode. Runs locally, no account or API key. · [страница в каталоге](https://awesome-llm.su/ru/projects/nanafy/memhole)
 - [**evergreen-it-dev/folio**](https://github.com/evergreen-it-dev/folio) — ★ 134 · TypeScript · MIT · release v0.4.14  
   AI wiki and a shared second brain for people and AI agents: an open-source, self-hosted alternative to Notion and Confluence. An LLM wiki in Git that agents read and write over MCP, with real-time editing, data tables, whiteboards and offline mode. Live demo: https://demo.foliowiki.online · [страница в каталоге](https://awesome-llm.su/ru/projects/evergreen-it-dev/folio)
@@ -523,7 +523,7 @@
   LLM inference in C/C++ · [страница в каталоге](https://awesome-llm.su/ru/projects/ggml-org/llama.cpp)
 - [**mudler/LocalAI**](https://github.com/mudler/LocalAI) — ★ 51.1K · Go · MIT · release v5.3.1  
   LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. · [страница в каталоге](https://awesome-llm.su/ru/projects/mudler/LocalAI)
-- [**sgl-project/sglang**](https://github.com/sgl-project/sglang) — ★ 40.1K · Python · Apache-2.0 · release v1.0.1  
+- [**sgl-project/sglang**](https://github.com/sgl-project/sglang) — ★ 40.2K · Python · Apache-2.0 · release v1.0.1  
   SGLang is a high-performance serving framework for large language models and multimodal models. · [страница в каталоге](https://awesome-llm.su/ru/projects/sgl-project/sglang)
 - [**jundot/omlx**](https://github.com/jundot/omlx) — ★ 26.2K · Python · Apache-2.0 · release v0.8.9  
   LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · [страница в каталоге](https://awesome-llm.su/ru/projects/jundot/omlx)
@@ -537,7 +537,7 @@
   LMDeploy is a toolkit for compressing, deploying, and serving LLMs. · [страница в каталоге](https://awesome-llm.su/ru/projects/InternLM/lmdeploy)
 - [**flashinfer-ai/flashinfer**](https://github.com/flashinfer-ai/flashinfer) — ★ 7.2K · Cuda · Apache-2.0 · release v0.7.8  
   FlashInfer: Kernel Library for LLM Serving · [страница в каталоге](https://awesome-llm.su/ru/projects/flashinfer-ai/flashinfer)
-- [**kserve/kserve**](https://github.com/kserve/kserve) — ★ 6.3K · Go · Apache-2.0 · release v0.21.0  
+- [**kserve/kserve**](https://github.com/kserve/kserve) — ★ 6.4K · Go · Apache-2.0 · release v0.21.0  
   Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes · [страница в каталоге](https://awesome-llm.su/ru/projects/kserve/kserve)
 - [**gpustack/gpustack**](https://github.com/gpustack/gpustack) — ★ 6.3K · Python · Apache-2.0 · release v2.3.1  
   A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances. · [страница в каталоге](https://awesome-llm.su/ru/projects/gpustack/gpustack)
@@ -679,13 +679,13 @@
   Toolkit for fine-tuning, ablating and unit-testing open-source LLMs. · [страница в каталоге](https://awesome-llm.su/ru/projects/georgian-io/LLM-Finetuning-Toolkit)
 - [**overmind-core/overmind**](https://github.com/overmind-core/overmind) — ★ 825 · Python · AGPL-3.0 · release v0.1.51  
   The platform for continuously improving AI agents. · [страница в каталоге](https://awesome-llm.su/ru/projects/overmind-core/overmind)
-- [**Juneo-Lab/decision-forge**](https://github.com/Juneo-Lab/decision-forge) — ★ 808 · Python · Apache-2.0 · release v0.4.0  
-  Compile organizational policy into verifiable decision training data. · [страница в каталоге](https://awesome-llm.su/ru/projects/Juneo-Lab/decision-forge)
 - [**DaoyuanLi2816/can-i-finetune-this**](https://github.com/DaoyuanLi2816/can-i-finetune-this) — ★ 797 · Python · MIT · release v0.5.0  
   Single-GPU LLM fine-tuning preflight calibrated across 4 NVIDIA GPUs (T4, RTX 4080, L4, A100-80GB): memory estimates, runnable LoRA/QLoRA recipes, and local measurements. · [страница в каталоге](https://awesome-llm.su/ru/projects/DaoyuanLi2816/can-i-finetune-this)
+- [**Juneo-Lab/decision-forge**](https://github.com/Juneo-Lab/decision-forge) — ★ 788 · Python · Apache-2.0 · release v0.4.0  
+  Compile organizational policy into verifiable decision training data. · [страница в каталоге](https://awesome-llm.su/ru/projects/Juneo-Lab/decision-forge)
 - [**agentscope-ai/Trinity-RFT**](https://github.com/agentscope-ai/Trinity-RFT) — ★ 717 · Python · Apache-2.0 · release v0.6.0  
   Trinity-RFT is a general-purpose, flexible and scalable framework designed for reinforcement fine-tuning (RFT) of large language models (LLM). · [страница в каталоге](https://awesome-llm.su/ru/projects/agentscope-ai/Trinity-RFT)
-- [**datamllab/OpenEBFM**](https://github.com/datamllab/OpenEBFM) — ★ 715 · Python · MIT  
+- [**datamllab/OpenEBFM**](https://github.com/datamllab/OpenEBFM) — ★ 717 · Python · MIT  
   Open-source code for training and scaling up energy-based foundation models. · [страница в каталоге](https://awesome-llm.su/ru/projects/datamllab/OpenEBFM)
 - [**anasfik/openai**](https://github.com/anasfik/openai) — ★ 666 · Dart · MIT · release v8.0.0  
   A typed OpenAI SDK for Dart and Flutter, with streaming and support for OpenAI-compatible providers. · [страница в каталоге](https://awesome-llm.su/ru/projects/anasfik/openai)
@@ -779,7 +779,7 @@
   Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc. · [страница в каталоге](https://awesome-llm.su/ru/projects/CaviraOSS/LongMemory)
 - [**gptme/gptme**](https://github.com/gptme/gptme) — ★ 4.5K · Python · MIT · release v0.40.0  
   Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top! · [страница в каталоге](https://awesome-llm.su/ru/projects/gptme/gptme)
-- [**AtomicBot-ai/Atomic-Chat**](https://github.com/AtomicBot-ai/Atomic-Chat) — ★ 4.3K · TypeScript · Other · release v2.7.3  
+- [**AtomicBot-ai/Atomic-Chat**](https://github.com/AtomicBot-ai/Atomic-Chat) — ★ 4.4K · TypeScript · Other · release v2.7.3  
   Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. · [страница в каталоге](https://awesome-llm.su/ru/projects/AtomicBot-ai/Atomic-Chat)
 - [**raullenchai/Rapid-MLX**](https://github.com/raullenchai/Rapid-MLX) — ★ 4.3K · Python · Apache-2.0 · release v1.2.3  
   Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights. · [страница в каталоге](https://awesome-llm.su/ru/projects/raullenchai/Rapid-MLX)
@@ -811,7 +811,7 @@
 
 - [**langfuse/langfuse**](https://github.com/langfuse/langfuse) — ★ 39.0K · TypeScript · Other · release v4.104.0  
   🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. · [страница в каталоге](https://awesome-llm.su/ru/projects/langfuse/langfuse)
-- [**mlflow/mlflow**](https://github.com/mlflow/mlflow) — ★ 29.7K · Python · Apache-2.0 · release v3.19.0  
+- [**mlflow/mlflow**](https://github.com/mlflow/mlflow) — ★ 29.8K · Python · Apache-2.0 · release v3.19.0  
   The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. · [страница в каталоге](https://awesome-llm.su/ru/projects/mlflow/mlflow)
 - [**promptfoo/promptfoo**](https://github.com/promptfoo/promptfoo) — ★ 28.8K · TypeScript · MIT · release 0.128.0  
   Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic. · [страница в каталоге](https://awesome-llm.su/ru/projects/promptfoo/promptfoo)
@@ -855,7 +855,7 @@
   Evaluation and Tracking for LLM Experiments and AI Agents · [страница в каталоге](https://awesome-llm.su/ru/projects/truera/trulens)
 - [**lmnr-ai/lmnr**](https://github.com/lmnr-ai/lmnr) — ★ 3.6K · TypeScript · Apache-2.0 · release v0.3.6  
   Laminar - open-source observability platform purpose-built for AI agents. YC S24. · [страница в каталоге](https://awesome-llm.su/ru/projects/lmnr-ai/lmnr)
-- [**openlit/openlit**](https://github.com/openlit/openlit) — ★ 3.2K · TypeScript · Apache-2.0 · release openlit-2.2.0  
+- [**openlit/openlit**](https://github.com/openlit/openlit) — ★ 3.2K · TypeScript · Apache-2.0 · release py-1.45.1  
   Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free. · [страница в каталоге](https://awesome-llm.su/ru/projects/openlit/openlit)
 - [**ianarawjo/ChainForge**](https://github.com/ianarawjo/ChainForge) — ★ 3.1K · TypeScript · MIT · release v0.3.7  
   An open-source visual programming environment for battle-testing prompts to LLMs. · [страница в каталоге](https://awesome-llm.su/ru/projects/ianarawjo/ChainForge)
@@ -983,11 +983,11 @@
   From teacher to tiles — a from-scratch LLM distillation & serving engine: custom Triton/CUDA kernels, FSDP distillation, paged-KV continuous batching, speculative decoding, a Rust gateway, a JAX oracle, and interpretability tooling. · [страница в каталоге](https://awesome-llm.su/ru/projects/zengxiao-he/tessera)
 - [**TokenFlux/TokenRouter**](https://github.com/TokenFlux/TokenRouter) — ★ 492 · Go · LGPL-3.0 · release v0.10.0  
   tokenrouter is the next generation llm gateway · [страница в каталоге](https://awesome-llm.su/ru/projects/TokenFlux/TokenRouter)
-- [**yolorouter/yolorouter**](https://github.com/yolorouter/yolorouter) — ★ 443 · Go · Apache-2.0 · release v0.3.2  
+- [**yolorouter/yolorouter**](https://github.com/yolorouter/yolorouter) — ★ 444 · Go · Apache-2.0 · release v0.3.2  
   A self-hosted, OpenAI-compatible LLM gateway with multi-provider failover, key rotation, and a built-in admin console. · [страница в каталоге](https://awesome-llm.su/ru/projects/yolorouter/yolorouter)
 - [**yanstd888/9routerx**](https://github.com/yanstd888/9routerx) — ★ 413 · Go · MIT · release v1.12.0  
   Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative. · [страница в каталоге](https://awesome-llm.su/ru/projects/yanstd888/9routerx)
-- [**tingly-dev/tingly-box**](https://github.com/tingly-dev/tingly-box) — ★ 393 · Go · MPL-2.0 · release v2.261214.0  
+- [**tingly-dev/tingly-box**](https://github.com/tingly-dev/tingly-box) — ★ 394 · Go · MPL-2.0 · release v2.261214.0  
   Your Intelligence, Orchestrated. Any Model, Any Agent, Any One. · [страница в каталоге](https://awesome-llm.su/ru/projects/tingly-dev/tingly-box)
 - [**schmitech/orbit**](https://github.com/schmitech/orbit) — ★ 381 · Python · Apache-2.0 · release v2.3.6  
   Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents. · [страница в каталоге](https://awesome-llm.su/ru/projects/schmitech/orbit)
@@ -999,10 +999,10 @@
   Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent, routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover. · [страница в каталоге](https://awesome-llm.su/ru/projects/ArtificialAnalysis/Tokedex)
 - [**ferro-labs/ai-gateway**](https://github.com/ferro-labs/ai-gateway) — ★ 328 · Go · Apache-2.0 · release v1.6.3  
   Unified AI Gateway for 30+ LLMs (OpenAI, Anthropic, Bedrock, Azure etc) with Caching, Guardrails, A/B test & cost controls. Go-native Fastest & Scalable AI Gateway LiteLLM & Kong AI Gateway alternative. · [страница в каталоге](https://awesome-llm.su/ru/projects/ferro-labs/ai-gateway)
+- [**LeenHawk/gproxy**](https://github.com/LeenHawk/gproxy) — ★ 328 · Rust · AGPL-3.0 · release v4.3.6  
+  gproxy is a Rust-based multi-channel LLM proxy that exposes OpenAI / Claude / Gemini-style APIs through a unified gateway, with a built-in admin console, user/key management, and request/usage auditing. · [страница в каталоге](https://awesome-llm.su/ru/projects/LeenHawk/gproxy)
 - [**atopos31/llmio**](https://github.com/atopos31/llmio) — ★ 327 · Go · MIT · release v0.10.5  
   Unified LLM gateway with weighted load balancing, observability & cost tracking. 统一的 LLM 网关，提供权重负载均衡、可观测性与费用追踪。 · [страница в каталоге](https://awesome-llm.su/ru/projects/atopos31/llmio)
-- [**LeenHawk/gproxy**](https://github.com/LeenHawk/gproxy) — ★ 327 · Rust · AGPL-3.0 · release v4.3.6  
-  gproxy is a Rust-based multi-channel LLM proxy that exposes OpenAI / Claude / Gemini-style APIs through a unified gateway, with a built-in admin console, user/key management, and request/usage auditing. · [страница в каталоге](https://awesome-llm.su/ru/projects/LeenHawk/gproxy)
 - [**GautamVhavle/CatGPT-Gateway**](https://github.com/GautamVhavle/CatGPT-Gateway) — ★ 326 · Python · MIT  
   Turn your ChatGPT or Claude account into a fully working OpenAI-compatible API. No API keys needed. Supports tool calling, vision, file attachments, and image generation. · [страница в каталоге](https://awesome-llm.su/ru/projects/GautamVhavle/CatGPT-Gateway)
 - [**rlaope/deepseek-bot**](https://github.com/rlaope/deepseek-bot) — ★ 306 · TypeScript · MIT · release v0.2.0  
@@ -1081,14 +1081,14 @@
   Agentic prompts are the most important code you're not engineering. PromptKit fixes that — composable, version-controlled prompt components (personas, protocols, formats, templates) that snap together into reliable, repeatable prompts for bug investigation, design docs, code review, security audits, and more. Works with any LLM. · [страница в каталоге](https://awesome-llm.su/ru/projects/microsoft/PromptKit)
 - [**Sasha-xdd/llm-jailbreak-hub**](https://github.com/Sasha-xdd/llm-jailbreak-hub) — ★ 122 · HTML  
   Probe prompt injection and social engineering, then compare model responses by technique. · [страница в каталоге](https://awesome-llm.su/ru/projects/Sasha-xdd/llm-jailbreak-hub)
+- [**komarov-brian52/helicone**](https://github.com/komarov-brian52/helicone) — ★ 114 · Rust · Other  
+  Helicone gives engineering teams an observability layer for LLM applications, with request logging and prompt tracing to monitor model traffic. Runs as a Windows proxy. · [страница в каталоге](https://awesome-llm.su/ru/projects/komarov-brian52/helicone)
 - [**8hjkkwikl8/ai-portfolio**](https://github.com/8hjkkwikl8/ai-portfolio) — ★ 106 · Python · MIT · release v1.1.0  
   Three runnable AI engineering projects: traceable RAG, prompt evaluation, guarded NL2SQL. 三个可运行的 AI 工程项目：可追溯 RAG、提示词评测与受守护的 NL2SQL。 · [страница в каталоге](https://awesome-llm.su/ru/projects/8hjkkwikl8/ai-portfolio)
 - [**Mai-xiyu/Codex-Prompt**](https://github.com/Mai-xiyu/Codex-Prompt) — ★ 104  
   Rational engineering system prompt for Codex and LLMs — focused on accuracy, software engineering, AI, security research, bug bounty, and reverse engineering. \| 面向 Codex 与 LLM 的理性工程系统提示词：强调准确性、软件工程、AI、网络安全、漏洞研究与逆向工程。 · [страница в каталоге](https://awesome-llm.su/ru/projects/Mai-xiyu/Codex-Prompt)
 - [**jennifersantoso/freeplay-ai**](https://github.com/jennifersantoso/freeplay-ai) — ★ 100 · Rust · Other  
   Freeplay AI; prompt evaluation and debugging platform for LLM apps; regression test suites, human review workflows and trace-based session analysis. AI product and engineering teams. · [страница в каталоге](https://awesome-llm.su/ru/projects/jennifersantoso/freeplay-ai)
-- [**komarov-brian52/helicone**](https://github.com/komarov-brian52/helicone) — ★ 100 · Rust · Other  
-  Helicone gives engineering teams an observability layer for LLM applications, with request logging and prompt tracing to monitor model traffic. Runs as a Windows proxy. · [страница в каталоге](https://awesome-llm.su/ru/projects/komarov-brian52/helicone)
 - [**Nairgalih2000/langfuse**](https://github.com/Nairgalih2000/langfuse) — ★ 100 · Rust · Other  
   Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK. · [страница в каталоге](https://awesome-llm.su/ru/projects/Nairgalih2000/langfuse)
 - [**circleheartjourney/manus-ai**](https://github.com/circleheartjourney/manus-ai) — ★ 66 · HTML  
@@ -1103,7 +1103,7 @@
 
 - [**langgenius/dify**](https://github.com/langgenius/dify) — ★ 163.6K · Python · Other · release 1.21.0 · ⭐ Featured  
   Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. · [страница в каталоге](https://awesome-llm.su/ru/projects/langgenius/dify)
-- [**n8n-io/n8n**](https://github.com/n8n-io/n8n) — ★ 215.2K · TypeScript · Other · release n8n@3.7.5  
+- [**n8n-io/n8n**](https://github.com/n8n-io/n8n) — ★ 215.3K · TypeScript · Other · release n8n@3.7.5  
   Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. · [страница в каталоге](https://awesome-llm.su/ru/projects/n8n-io/n8n)
 - [**langflow-ai/langflow**](https://github.com/langflow-ai/langflow) — ★ 157.5K · Python · MIT · release v1.14.1  
   Langflow is a powerful tool for building and deploying AI-powered agents and workflows. · [страница в каталоге](https://awesome-llm.su/ru/projects/langflow-ai/langflow)
@@ -1181,7 +1181,7 @@
   Automatically completes the full workflow from requirement research → research review → planning → plan review → development → development review using → test AI large language models. Capable of autonomously handling medium to large-scale engineering projects. · [страница в каталоге](https://awesome-llm.su/ru/projects/chaohong-ai/ai-auto-work)
 - [**tridz-dev/huf**](https://github.com/tridz-dev/huf) — ★ 129 · Python · AGPL-3.0 · release v1.0.0-beta.12  
   Open-source, self-hosted multi-agent AI infrastructure for teams and apps with support for cloud and local models, tool integrations, workflows, and automation across business systems including Slack, ERPNext, Discord & Gmail. · [страница в каталоге](https://awesome-llm.su/ru/projects/tridz-dev/huf)
-- [**hajdu-patrik/trirouter**](https://github.com/hajdu-patrik/trirouter) — ★ 128 · Python · Other  
+- [**hajdu-patrik/trirouter**](https://github.com/hajdu-patrik/trirouter) — ★ 127 · Python · Other  
   AI-powered multi-model workspace and routing system for Claude, Codex and other LLM agents. Provides intelligent prompt routing, agent orchestration, evaluation workflows, CLI integrations, MCP tooling and developer productivity automation. · [страница в каталоге](https://awesome-llm.su/ru/projects/hajdu-patrik/trirouter)
 - [**closedloop-ai/claude-plugins**](https://github.com/closedloop-ai/claude-plugins) — ★ 124 · JavaScript · Apache-2.0  
   Open-source Claude Code plugins for multi-agent software delivery. Plan-first SDLC workflow, code review, LLM quality judges, and self-learning — grounded in your codebase. Bootstrap, Plan, & Ship. · [страница в каталоге](https://awesome-llm.su/ru/projects/closedloop-ai/claude-plugins)
@@ -1241,7 +1241,7 @@
   Autonomous coding agent as an SDK, IDE extension, or CLI assistant. · [страница в каталоге](https://awesome-llm.su/ru/projects/cline/cline)
 - [**openinterpreter/openinterpreter**](https://github.com/openinterpreter/openinterpreter) — ★ 69.1K · Rust · Apache-2.0 · release rust-v0.0.71  
   A coding agent for open models like Kimi K3.1 and GLM 5.3 · [страница в каталоге](https://awesome-llm.su/ru/projects/openinterpreter/openinterpreter)
-- [**aaif-goose/goose**](https://github.com/aaif-goose/goose) — ★ 58.1K · Rust · Apache-2.0 · release v1.64.0  
+- [**aaif-goose/goose**](https://github.com/aaif-goose/goose) — ★ 58.2K · Rust · Apache-2.0 · release v1.64.0  
   an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM · [страница в каталоге](https://awesome-llm.su/ru/projects/aaif-goose/goose)
 - [**herdrdev/herdr**](https://github.com/herdrdev/herdr) — ★ 56.3K · Rust · Apache-2.0 · release v0.9.5  
   the runtime your coding agents live on · [страница в каталоге](https://awesome-llm.su/ru/projects/herdrdev/herdr)
@@ -1263,7 +1263,7 @@
   Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives. · [страница в каталоге](https://awesome-llm.su/ru/projects/jackwener/OpenCLI)
 - [**QwenLM/qwen-code**](https://github.com/QwenLM/qwen-code) — ★ 31.5K · TypeScript · Apache-2.0 · release sdk-typescript-v0.1.60  
   Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. · [страница в каталоге](https://awesome-llm.su/ru/projects/QwenLM/qwen-code)
-- [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) — ★ 31.4K · TypeScript · MIT · release v2026.11.0  
+- [**nanocoai/nanoclaw**](https://github.com/nanocoai/nanoclaw) — ★ 31.3K · TypeScript · MIT · release v2026.11.0  
   Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. · [страница в каталоге](https://awesome-llm.su/ru/projects/nanocoai/nanoclaw)
 - [**rohitg00/agentmemory**](https://github.com/rohitg00/agentmemory) — ★ 31.1K · TypeScript · Apache-2.0 · release v0.9.40  
   \#1 Persistent memory for AI coding agents based on real-world benchmarks · [страница в каталоге](https://awesome-llm.su/ru/projects/rohitg00/agentmemory)
@@ -2105,7 +2105,7 @@
   Local security intelligence for CVE triage and remediation: risk scores from 46 data sources, fix plans for what you run, SBOMs in and out, and an MCP server with 42 tools for AI agents. Fleet mode watches every server from one place. Native Rust, private by default. · [страница в каталоге](https://awesome-llm.su/ru/projects/Fazmin/cve-intel)
 - [**cosai-oasis/ws4-secure-design-agentic-systems**](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems) — ★ 145 · Jupyter Notebook · Other  
   Repository for CoSAI Workstream 4, Secure Design Patterns for Agentic Systems · [страница в каталоге](https://awesome-llm.su/ru/projects/cosai-oasis/ws4-secure-design-agentic-systems)
-- [**facebookresearch/surround**](https://github.com/facebookresearch/surround) — ★ 137 · Python · Other  
+- [**facebookresearch/surround**](https://github.com/facebookresearch/surround) — ★ 138 · Python · Other  
   Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning · [страница в каталоге](https://awesome-llm.su/ru/projects/facebookresearch/surround)
 - [**certeu/vigilo**](https://github.com/certeu/vigilo) — ★ 136 · Python · EUPL-1.2 · release v1.1.0  
   AI-driven security assessment of your own applications. Agents review your code or test your running application, prove every finding with evidence, and tell you what to fix and how: white-box (with source, plus verified patches) and grey-box (no source needed). Built by CERT-EU. · [страница в каталоге](https://awesome-llm.su/ru/projects/certeu/vigilo)
@@ -2149,7 +2149,7 @@
   Poisson-Kernel Attention Initialization for Sparse MoE Pretraining · [страница в каталоге](https://awesome-llm.su/ru/projects/jiangLLM/Poisson-Init)
 - [**Goya-ye/Everworld_main**](https://github.com/Goya-ye/Everworld_main) — ★ 91 · Python  
   EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation · [страница в каталоге](https://awesome-llm.su/ru/projects/Goya-ye/Everworld_main)
-- [**Intellindust-AI-Lab/H2-DETR**](https://github.com/Intellindust-AI-Lab/H2-DETR) — ★ 90 · Python · Other  
+- [**Intellindust-AI-Lab/H2-DETR**](https://github.com/Intellindust-AI-Lab/H2-DETR) — ★ 91 · Python · Other  
   H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection · [страница в каталоге](https://awesome-llm.su/ru/projects/Intellindust-AI-Lab/H2-DETR)
 - [**cyberplayground-bench/cyberplayground**](https://github.com/cyberplayground-bench/cyberplayground) — ★ 87 · Python · Other  
   A controllable benchmark for repository-level agentic vulnerability discovery: 178 blind audit tasks with 501 synthesized vulnerabilities in 90 real open-source projects. · [страница в каталоге](https://awesome-llm.su/ru/projects/cyberplayground-bench/cyberplayground)
@@ -2253,7 +2253,7 @@
   Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests. · [страница в каталоге](https://awesome-llm.su/ru/projects/gamedev-skills/awesome-gamedev-agent-skills)
 - [**wasp-lang/open-saas**](https://github.com/wasp-lang/open-saas) — ★ 16.6K · TypeScript · MIT · release wasp-v0.27-template  
   A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework. · [страница в каталоге](https://awesome-llm.su/ru/projects/wasp-lang/open-saas)
-- [**OrchestratorInc/agent-orchestrator**](https://github.com/OrchestratorInc/agent-orchestrator) — ★ 16.1K · TypeScript · Apache-2.0 · release v0.16.2  
+- [**OrchestratorInc/agent-orchestrator**](https://github.com/OrchestratorInc/agent-orchestrator) — ★ 16.2K · TypeScript · Apache-2.0 · release v0.16.2  
   Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents. · [страница в каталоге](https://awesome-llm.su/ru/projects/OrchestratorInc/agent-orchestrator)
 - [**genspark-ai/genoffice**](https://github.com/genspark-ai/genoffice) — ★ 15.8K · TypeScript · Apache-2.0 · release v0.15.259  
   Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a \`genoffice\` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux. · [страница в каталоге](https://awesome-llm.su/ru/projects/genspark-ai/genoffice)
@@ -2261,7 +2261,7 @@
   Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research. · [страница в каталоге](https://awesome-llm.su/ru/projects/Orchestra-Research/AI-Research-SKILLs)
 - [**patch-gg/pixelfx**](https://github.com/patch-gg/pixelfx) — ★ 13.9K · JavaScript · MIT  
   244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own. · [страница в каталоге](https://awesome-llm.su/ru/projects/patch-gg/pixelfx)
-- [**MengTo/Skills**](https://github.com/MengTo/Skills) — ★ 13.7K · HTML · MIT · release bw  
+- [**MengTo/Skills**](https://github.com/MengTo/Skills) — ★ 13.8K · HTML · MIT · release bw  
   Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games. · [страница в каталоге](https://awesome-llm.su/ru/projects/MengTo/Skills)
 - [**doorlessai/stickman-video-director**](https://github.com/doorlessai/stickman-video-director) — ★ 13.4K · Python · MIT · release v2026.12.21  
   AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT). · [страница в каталоге](https://awesome-llm.su/ru/projects/doorlessai/stickman-video-director)
@@ -2403,5 +2403,5 @@
   Claude Code plugin: trim long Bash output with TypeSafe Jev before the model sees it · [страница в каталоге](https://awesome-llm.su/ru/projects/tamaratran/jev-pruner)
 - [**leepokai/jev-guard**](https://github.com/leepokai/jev-guard) — ★ 162 · JavaScript · MIT · release v0.3.1  
   Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP. · [страница в каталоге](https://awesome-llm.su/ru/projects/leepokai/jev-guard)
-- [**slavabars/decision-cascade**](https://github.com/slavabars/decision-cascade) — ★ 121 · Python · Apache-2.0 · release snake-v1  
+- [**slavabars/decision-cascade**](https://github.com/slavabars/decision-cascade) — ★ 122 · Python · Apache-2.0 · release snake-v1  
   Local, open-source decision engine with typed, calibrated outputs (Noul/Choice/Score), a cheap→strong cascade, and the SystemOne /v1/systemone protocol. Jev-compatible, self-hosted. Apache-2.0. · [страница в каталоге](https://awesome-llm.su/ru/projects/slavabars/decision-cascade)

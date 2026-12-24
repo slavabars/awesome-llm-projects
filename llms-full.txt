@@ -1,6 +1,6 @@
 # Awesome LLM Projects — Full Catalog
 
-> 1138 active open-source projects in 20 categories. Data is synchronized from the GitHub REST API; project descriptions are not translated. Generated at 2026-12-24T07:17:03+00:00, last data update: 2026-12-24T07:16:17+00:00.
+> 1138 active open-source projects in 20 categories. Data is synchronized from the GitHub REST API; project descriptions are not translated. Generated at 2026-12-24T07:56:44+00:00, last data update: 2026-12-24T07:56:09+00:00.
 
 Canonical site: https://awesome-llm.su/ru · Concise index: https://awesome-llm.su/llms.txt · Sitemap: https://awesome-llm.su/sitemap.xml · JSON: https://awesome-llm.su/catalog.json
 
@@ -40,7 +40,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/Significant-Gravitas/AutoGPT
 - Catalog page: https://awesome-llm.su/en/projects/Significant-Gravitas/AutoGPT
 - Description: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-- Metadata: stars: 188,700 · forks: 45,763 · open issues: 891 · language: Python · license: Other
+- Metadata: stars: 188,703 · forks: 45,758 · open issues: 881 · language: Python · license: Other
 - Topics: agentic-ai, agentic-workflow, agents, ai, ai-agent-builder, ai-agents, artificial-intelligence, automation, autonomous-agents, claude, gpt, llm, mcp, mcp-client, n8n-alternative, no-code, openai, python, self-hosted, workflow-automation
 - Latest release: autogpt-platform-beta-v0.12.14 (https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.14)
 - Dates: created: 2023-03-16 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -50,7 +50,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/langchain-ai/langchain
 - Catalog page: https://awesome-llm.su/en/projects/langchain-ai/langchain
 - Description: The agent engineering platform.
-- Metadata: stars: 151,133 · forks: 25,377 · open issues: 868 · language: Python · license: MIT · featured: yes
+- Metadata: stars: 151,136 · forks: 25,379 · open issues: 872 · language: Python · license: MIT · featured: yes
 - Topics: agents, ai, ai-agents, anthropic, chatgpt, deepagents, enterprise, framework, gemini, generative-ai, langchain, langgraph, llm, multiagent, open-source, openai, pydantic, python, rag, typescript
 - Latest release: langchain-core==1.9.6 (https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6)
 - Dates: created: 2022-10-17 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -60,7 +60,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/browser-use/browser-use
 - Catalog page: https://awesome-llm.su/en/projects/browser-use/browser-use
 - Description: Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
-- Metadata: stars: 124,227 · forks: 13,955 · open issues: 620 · language: Python · license: MIT
+- Metadata: stars: 124,237 · forks: 13,951 · open issues: 621 · language: Python · license: MIT
 - Topics: ai-agents, ai-tools, browser-agent, browser-automation, browser-infrastructure, browser-use, cdp, cloud-browser, computer-use, headless-browser, llm, mcp, playwright, python, remote-browser, stealth-browser, web-automation, web-scraping
 - Latest release: 1.0.12 (https://github.com/browser-use/browser-use/releases/tag/1.0.12)
 - Dates: created: 2024-10-31 · pushed: 2026-12-21 · synced: 2026-12-24
@@ -70,7 +70,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/paperclipai/paperclip
 - Catalog page: https://awesome-llm.su/en/projects/paperclipai/paperclip
 - Description: The open-source app everyone uses to manage agents at work
-- Metadata: stars: 123,996 · forks: 20,709 · open issues: 6,943 · language: TypeScript · license: MIT
+- Metadata: stars: 124,026 · forks: 20,711 · open issues: 6,930 · language: TypeScript · license: MIT
 - Topics: acpx, agent-orchestration, agent-skills, agentic-ai, ai-agents, ai-engineering, ai-governance, ai-tools, autonomous-agents, claude, claude-code, claude-skills, codex, hermes, llm, mcp, multi-agent, openclaw, project-management, workflow-automation
 - Latest release: v2026.1221.0 (https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)
 - Dates: created: 2026-03-02 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -80,7 +80,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/OpenHands/OpenHands
 - Catalog page: https://awesome-llm.su/en/projects/OpenHands/OpenHands
 - Description: 🙌 OpenHands: AI-Driven Development
-- Metadata: stars: 96,230 · forks: 12,960 · open issues: 1,495 · language: TypeScript · license: MIT · featured: yes
+- Metadata: stars: 96,238 · forks: 12,959 · open issues: 1,500 · language: TypeScript · license: MIT · featured: yes
 - Topics: agent, artificial-intelligence, chatgpt, claude-ai, cli, developer-tools, gpt, llm, openai
 - Latest release: v1.59.0 (https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0)
 - Dates: created: 2024-03-13 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -90,7 +90,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/bytedance/deer-flow
 - Catalog page: https://awesome-llm.su/en/projects/bytedance/deer-flow
 - Description: An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
-- Metadata: stars: 86,746 · forks: 12,368 · open issues: 1,172 · language: Python · license: MIT
+- Metadata: stars: 86,750 · forks: 12,370 · open issues: 1,170 · language: Python · license: MIT
 - Topics: agent, agentic, agentic-framework, agentic-workflow, ai, ai-agents, deep-research, harness, langchain, langgraph, langmanus, llm, multi-agent, nodejs, podcast, python, superagent, typescript
 - Latest release: v2.2.0 (https://github.com/bytedance/deer-flow/releases/tag/v2.2.0)
 - Dates: created: 2025-05-07 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -100,7 +100,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/FoundationAgents/MetaGPT
 - Catalog page: https://awesome-llm.su/en/projects/FoundationAgents/MetaGPT
 - Description: 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming
-- Metadata: stars: 71,852 · forks: 9,174 · open issues: 179 · language: Python · license: MIT
+- Metadata: stars: 71,851 · forks: 9,174 · open issues: 179 · language: Python · license: MIT
 - Topics: agent, gpt, llm, metagpt, multi-agent
 - Latest release: v0.8.1 (https://github.com/FoundationAgents/MetaGPT/releases/tag/v0.8.1)
 - Dates: created: 2023-06-30 · pushed: 2026-01-21 · synced: 2026-12-24
@@ -110,7 +110,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/crewAIInc/crewAI
 - Catalog page: https://awesome-llm.su/en/projects/crewAIInc/crewAI
 - Description: Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
-- Metadata: stars: 62,198 · forks: 9,635 · open issues: 1,716 · language: Python · license: MIT
+- Metadata: stars: 62,201 · forks: 9,636 · open issues: 1,728 · language: Python · license: MIT
 - Topics: agents, ai, ai-agents, aiagentframework, llms
 - Latest release: 1.15.54 (https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
 - Dates: created: 2023-10-27 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -120,7 +120,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/HKUDS/nanobot
 - Catalog page: https://awesome-llm.su/en/projects/HKUDS/nanobot
 - Description: Your lightweight open-source personal agent.
-- Metadata: stars: 50,957 · forks: 8,849 · open issues: 653 · language: Python · license: MIT
+- Metadata: stars: 50,964 · forks: 8,849 · open issues: 653 · language: Python · license: MIT
 - Topics: agent-framework, ai-agent, ai-agents, chatbot, chatops, discord-bot, llm-agents, llms, local-llm, mcp, model-context-protocol, multi-agent, openai-compatible, openclaw, personal-ai-assistant, python, self-hosted, telegram-bot-ai-assistant, webui, workflow-automation
 - Latest release: v0.5.1 (https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
 - Dates: created: 2026-02-01 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -130,7 +130,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/langchain-ai/langgraph
 - Catalog page: https://awesome-llm.su/en/projects/langchain-ai/langgraph
 - Description: Build resilient agents.
-- Metadata: stars: 46,719 · forks: 8,154 · open issues: 555 · language: Python · license: MIT
+- Metadata: stars: 46,723 · forks: 8,147 · open issues: 556 · language: Python · license: MIT
 - Topics: agents, ai, ai-agents, chatgpt, deepagents, enterprise, framework, gemini, generative-ai, langchain, langgraph, llm, multiagent, open-source, openai, pydantic, python, rag
 - Latest release: 1.3.6 (https://github.com/langchain-ai/langgraph/releases/tag/1.3.6)
 - Dates: created: 2023-08-09 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -140,7 +140,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/agentscope-ai/agentscope
 - Catalog page: https://awesome-llm.su/en/projects/agentscope-ai/agentscope
 - Description: Build and run agents you can see, understand and trust.
-- Metadata: stars: 37,947 · forks: 4,106 · open issues: 963 · language: Python · license: Apache-2.0
+- Metadata: stars: 37,953 · forks: 4,106 · open issues: 962 · language: Python · license: Apache-2.0
 - Topics: agent, chatbot, large-language-models, llm, llm-agent, mcp, multi-agent, multi-modal, react-agent, realtime-agent, voice-agent, voice-assistant
 - Latest release: v2.0.13 (https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13)
 - Dates: created: 2024-01-12 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -160,7 +160,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/openai/openai-agents-python
 - Catalog page: https://awesome-llm.su/en/projects/openai/openai-agents-python
 - Description: A lightweight, powerful framework for multi-agent workflows
-- Metadata: stars: 31,518 · forks: 5,304 · open issues: 21 · language: Python · license: MIT
+- Metadata: stars: 31,515 · forks: 5,298 · open issues: 13 · language: Python · license: MIT
 - Topics: agents, ai, framework, harness, llm, openai, python
 - Latest release: v0.29.0 (https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
 - Dates: created: 2025-03-11 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -596,7 +596,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/tuya/TuyaOpen
 - Catalog page: https://awesome-llm.su/en/projects/tuya/TuyaOpen
 - Description: Next-gen AI+IoT framework for T2/T3/T5AI/ESP32/and more – Fast IoT and AI Agent hardware integration
-- Metadata: stars: 1,996 · forks: 330 · open issues: 64 · language: C · license: Other
+- Metadata: stars: 1,997 · forks: 330 · open issues: 63 · language: C · license: Other
 - Topics: agent, agentic-ai, ai, aiot, asr, chatbot, chatgpt, deepseek, gemini, hardware, iot, llm, smart-hardware, tuya, tuyaopen
 - Latest release: v1.10.0 (https://github.com/tuya/TuyaOpen/releases/tag/v1.10.0)
 - Dates: created: 2023-12-25 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -686,7 +686,7 @@ Category page: https://awesome-llm.su/en/categories/agent-frameworks
 - GitHub: https://github.com/dreamshiftdev/dreamshift
 - Catalog page: https://awesome-llm.su/en/projects/dreamshiftdev/dreamshift
 - Description: Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.
-- Metadata: stars: 398 · forks: 662 · open issues: 725 · language: TypeScript · license: MIT
+- Metadata: stars: 404 · forks: 666 · open issues: 737 · language: TypeScript · license: MIT
 - Topics: agents, ai-agent, ai-agents, android, anthropic, automation, background-agents, claude, claude-code, codex, electron, inbox, ios, linux, llm, macos, mcp, self-hosted, windows
 - Latest release: v0.6.4 (https://github.com/dreamshiftdev/dreamshift/releases/tag/v0.6.4)
 - Dates: created: 2026-12-03 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -762,7 +762,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/open-webui/open-webui
 - Catalog page: https://awesome-llm.su/en/projects/open-webui/open-webui
 - Description: User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
-- Metadata: stars: 161,887 · forks: 23,457 · open issues: 282 · language: Svelte · license: Other · featured: yes
+- Metadata: stars: 161,901 · forks: 23,457 · open issues: 283 · language: Svelte · license: Other · featured: yes
 - Topics: ai, llm, llm-ui, llm-webui, llms, mcp, ollama, ollama-webui, open-webui, openai, openapi, rag, self-hosted, ui, webui
 - Latest release: v0.14.3 (https://github.com/open-webui/open-webui/releases/tag/v0.14.3)
 - Dates: created: 2023-10-06 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -772,7 +772,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/ChatGPTNextWeb/NextChat
 - Catalog page: https://awesome-llm.su/en/projects/ChatGPTNextWeb/NextChat
 - Description: ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.
-- Metadata: stars: 88,983 · forks: 58,148 · open issues: 902 · language: TypeScript · license: MIT
+- Metadata: stars: 88,983 · forks: 58,143 · open issues: 902 · language: TypeScript · license: MIT
 - Topics: calclaude, claude, cross-platform, desktop, fe, gemini, gemini-pro, gemini-server, gemini-ultra, gpt-4o, groq, nextjs, ollama, react, tauri, tauri-app, vercel, webui
 - Latest release: v2.16.1 (https://github.com/ChatGPTNextWeb/NextChat/releases/tag/v2.16.1)
 - Dates: created: 2023-03-10 · pushed: 2026-10-20 · synced: 2026-12-24
@@ -782,7 +782,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/lobehub/lobehub
 - Catalog page: https://awesome-llm.su/en/projects/lobehub/lobehub
 - Description: 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
-- Metadata: stars: 86,882 · forks: 16,487 · open issues: 1,438 · language: TypeScript · license: Other
+- Metadata: stars: 86,884 · forks: 16,489 · open issues: 1,454 · language: TypeScript · license: Other
 - Topics: agent, agent-collaboration, agent-harness, loop-engineering, mcp, personal-assistant, proactive-agent, skills, super-agent, task-management
 - Latest release: v2.3.11 (https://github.com/lobehub/lobehub/releases/tag/v2.3.11)
 - Dates: created: 2023-05-21 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -792,7 +792,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/CherryHQ/cherry-studio
 - Catalog page: https://awesome-llm.su/en/projects/CherryHQ/cherry-studio
 - Description: Your AI workspace for models, agents, and productivity.
-- Metadata: stars: 54,756 · forks: 5,440 · open issues: 4,178 · language: TypeScript · license: AGPL-3.0
+- Metadata: stars: 54,759 · forks: 5,442 · open issues: 4,179 · language: TypeScript · license: AGPL-3.0
 - Topics: agent-skills, agent-workspace, agentic-workspace, ai-agents, ai-models, ai-productivity, ai-workspace, computer-use, llm, mcp, mcp-client, ollama, rag
 - Latest release: v2.2.11 (https://github.com/CherryHQ/cherry-studio/releases/tag/v2.2.11)
 - Dates: created: 2024-05-24 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -802,7 +802,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/AstrBotDevs/AstrBot
 - Catalog page: https://awesome-llm.su/en/projects/AstrBotDevs/AstrBot
 - Description: 在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
-- Metadata: stars: 48,751 · forks: 3,870 · open issues: 1,373 · language: Python · license: AGPL-3.0
+- Metadata: stars: 48,762 · forks: 3,873 · open issues: 1,374 · language: Python · license: AGPL-3.0
 - Topics: agent, ai, astrbot, chatbot, chatgpt, discord, docker, gemini, gpt, llama, llm, mcp, openai, python, qq, qqbot, telegram
 - Latest release: v4.30.5 (https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.5)
 - Dates: created: 2022-12-08 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -812,7 +812,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/LibreChat-AI/LibreChat
 - Catalog page: https://awesome-llm.su/en/projects/LibreChat-AI/LibreChat
 - Description: The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
-- Metadata: stars: 48,544 · forks: 10,009 · open issues: 827 · language: TypeScript · license: MIT
+- Metadata: stars: 48,553 · forks: 10,009 · open issues: 825 · language: TypeScript · license: MIT
 - Topics: agentic-ai, ai, ai-agents, anthropic, artificial-intelligence, claude, deepseek, gemini, generative-ai, librechat, llm, llm-ui, mcp, mcp-client, multi-agent, ollama, openai, rag, self-hosted, skills
 - Latest release: v0.8.9 (https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.8.9)
 - Dates: created: 2023-02-12 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -822,7 +822,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/chatboxai/chatbox
 - Catalog page: https://awesome-llm.su/en/projects/chatboxai/chatbox
 - Description: Powerful AI Client
-- Metadata: stars: 42,850 · forks: 4,446 · open issues: 1,450 · language: TypeScript · license: GPL-3.0
+- Metadata: stars: 42,851 · forks: 4,447 · open issues: 1,450 · language: TypeScript · license: GPL-3.0
 - Topics: assistant, chatbot, chatgpt, claude, claude-code, copilot, deepseek, gemini, gpt, gpt-5, ollama, openai
 - Latest release: v1.25.1 (https://github.com/chatboxai/chatbox/releases/tag/v1.25.1)
 - Dates: created: 2023-03-06 · pushed: 2026-12-18 · synced: 2026-12-24
@@ -842,7 +842,7 @@ Category page: https://awesome-llm.su/en/categories/chat-assistants
 - GitHub: https://github.com/onyx-dot-app/onyx
 - Catalog page: https://awesome-llm.su/en/projects/onyx-dot-app/onyx
 - Description: Open Source AI Platform - AI Chat with advanced features that works with every LLM
-- Metadata: stars: 33,910 · forks: 4,847 · open issues: 730 · language: Python · license: Other
+- Metadata: stars: 33,910 · forks: 4,846 · open issues: 730 · language: Python · license: Other
 - Topics: ai, ai-chat, chatgpt, chatui, enterprise-search, gen-ai, information-retrieval, llm, llm-ui, nextjs, python, rag, self-hosted, vector-search
 - Latest release: v6.0.1 (https://github.com/onyx-dot-app/onyx/releases/tag/v6.0.1)
 - Dates: created: 2023-04-27 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1066,7 +1066,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/infiniflow/ragflow
 - Catalog page: https://awesome-llm.su/en/projects/infiniflow/ragflow
 - Description: RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-- Metadata: stars: 95,840 · forks: 11,714 · open issues: 1,214 · language: Go · license: Apache-2.0
+- Metadata: stars: 95,842 · forks: 11,712 · open issues: 1,218 · language: Go · license: Apache-2.0
 - Topics: agent-harness, agent-native-database, agentic-ai, agentic-retrieval, agentic-search, ai, ai-agents, context-engine, context-engineering, context-management, harness-engineering, knowledge-compilation, rag, retrieval-augmented-generation, retrieval-harness, search-harness
 - Latest release: v1.1.0 (https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
 - Dates: created: 2023-12-12 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1096,7 +1096,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/mem0ai/mem0
 - Catalog page: https://awesome-llm.su/en/projects/mem0ai/mem0
 - Description: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
-- Metadata: stars: 70,903 · forks: 8,493 · open issues: 1,272 · language: Python · license: Apache-2.0
+- Metadata: stars: 70,911 · forks: 8,492 · open issues: 1,272 · language: Python · license: Apache-2.0
 - Topics: agentic-memory, agentic-memory-system, agents, ai, ai-agents, chatgpt, genai, llm, long-term-memory, memory, memory-management, python, rag, state-management
 - Latest release: ts-v3.3.1 (https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1)
 - Dates: created: 2023-06-20 · pushed: 2026-12-16 · synced: 2026-12-24
@@ -1106,7 +1106,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/Mintplex-Labs/anything-llm
 - Catalog page: https://awesome-llm.su/en/projects/Mintplex-Labs/anything-llm
 - Description: Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
-- Metadata: stars: 69,557 · forks: 7,917 · open issues: 301 · language: JavaScript · license: MIT
+- Metadata: stars: 69,562 · forks: 7,918 · open issues: 302 · language: JavaScript · license: MIT
 - Topics: agent-computer, agent-harness, agent-orchestration, agentic-ai, agentic-workflow, ai-agents, computer-use, hermes-agent, llm, local-ai, localai, multimodal, rag, self-hosted-ai, vector-database
 - Latest release: v1.21.0 (https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0)
 - Dates: created: 2023-06-04 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1146,7 +1146,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/run-llama/llama_index
 - Catalog page: https://awesome-llm.su/en/projects/run-llama/llama_index
 - Description: LlamaIndex is the document processing platform for AI
-- Metadata: stars: 53,372 · forks: 8,908 · open issues: 1,881 · language: Python · license: MIT · featured: yes
+- Metadata: stars: 53,372 · forks: 8,910 · open issues: 1,883 · language: Python · license: MIT · featured: yes
 - Topics: agents, application, data, fine-tuning, framework, llamaindex, llm, multi-agents, rag, vector-database
 - Latest release: v0.14.26 (https://github.com/run-llama/llama_index/releases/tag/v0.14.26)
 - Dates: created: 2022-11-02 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -1166,17 +1166,17 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/VectifyAI/PageIndex
 - Catalog page: https://awesome-llm.su/en/projects/VectifyAI/PageIndex
 - Description: 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
-- Metadata: stars: 41,418 · forks: 3,560 · open issues: 219 · language: Python · license: MIT
+- Metadata: stars: 41,422 · forks: 3,561 · open issues: 219 · language: Python · license: MIT
 - Topics: agentic-ai, agents, ai, ai-agents, context-engineering, information-retrieval, llm, rag, reasoning, retrieval, retrieval-augmented-generation, vector-database
 - Latest release: v0.8.13 (https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.13)
-- Dates: created: 2025-04-01 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2025-04-01 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### HKUDS/LightRAG
 
 - GitHub: https://github.com/HKUDS/LightRAG
 - Catalog page: https://awesome-llm.su/en/projects/HKUDS/LightRAG
 - Description: \[EMNLP2025\] LightRAG: Simple and Fast Retrieval-Augmented Generation
-- Metadata: stars: 41,305 · forks: 5,965 · open issues: 342 · language: Python · license: MIT
+- Metadata: stars: 41,306 · forks: 5,966 · open issues: 342 · language: Python · license: MIT
 - Topics: docling, genai, gpt, graphrag, knowledge-graph, large-language-models, llm, mineru, rag, ragas, retrieval-augmented-generation
 - Latest release: v1.5.9rc2 (https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
 - Dates: created: 2024-10-02 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -1196,7 +1196,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/Tencent/WeKnora
 - Catalog page: https://awesome-llm.su/en/projects/Tencent/WeKnora
 - Description: Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
-- Metadata: stars: 39,928 · forks: 5,739 · open issues: 1,605 · language: Go · license: Other
+- Metadata: stars: 39,939 · forks: 5,741 · open issues: 1,610 · language: Go · license: Other
 - Topics: agent, agentic, ai, chatbot, dsh-plugin, embeddings, evaluation, generative-ai, golang, knowledge-base, llm, multi-tenant, ollama, openai, question-answering, rag, reranking, semantic-search, vector-search, wiki
 - Latest release: v0.9.1 (https://github.com/Tencent/WeKnora/releases/tag/v0.9.1)
 - Dates: created: 2025-07-22 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1216,7 +1216,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/khoj-ai/khoj
 - Catalog page: https://awesome-llm.su/en/projects/khoj-ai/khoj
 - Description: Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)
-- Metadata: stars: 38,526 · forks: 2,608 · open issues: 18 · language: Python · license: AGPL-3.0
+- Metadata: stars: 38,527 · forks: 2,608 · open issues: 18 · language: Python · license: AGPL-3.0
 - Topics: agent, ai, assistant, chat, chatgpt, emacs, image-generation, llm, obsidian, obsidian-md, offline-llm, productivity, rag, research, self-hosted, semantic-search
 - Latest release: 2.0.0 (https://github.com/khoj-ai/khoj/releases/tag/2.0.0)
 - Dates: created: 2021-08-16 · pushed: 2026-12-20 · synced: 2026-12-24
@@ -1226,7 +1226,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/microsoft/graphrag
 - Catalog page: https://awesome-llm.su/en/projects/microsoft/graphrag
 - Description: A modular graph-based Retrieval-Augmented Generation (RAG) system
-- Metadata: stars: 37,202 · forks: 3,957 · open issues: 80 · language: Python · license: MIT
+- Metadata: stars: 37,203 · forks: 3,957 · open issues: 80 · language: Python · license: MIT
 - Topics: gpt, gpt-4, gpt4, graphrag, llm, llms, rag
 - Latest release: v3.3.0 (https://github.com/microsoft/graphrag/releases/tag/v3.3.0)
 - Dates: created: 2024-03-27 · pushed: 2026-12-21 · synced: 2026-12-24
@@ -1236,7 +1236,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/topoteretes/cognee
 - Catalog page: https://awesome-llm.su/en/projects/topoteretes/cognee
 - Description: Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free
-- Metadata: stars: 34,157 · forks: 3,641 · open issues: 615 · language: Python · license: Apache-2.0
+- Metadata: stars: 34,157 · forks: 3,643 · open issues: 619 · language: Python · license: Apache-2.0
 - Topics: agent-memory, agent-skills, ai, ai-agents, ai-memory, cognitive-architecture, cognitive-memory, context-engineering, contributions-welcome, good-first-issue, good-first-pr, graph-database, graph-rag, help-wanted, knowledge, knowledge-graph, memory-management, open-source, vector-database
 - Latest release: v1.6.19 (https://github.com/topoteretes/cognee/releases/tag/v1.6.19)
 - Dates: created: 2023-08-16 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1246,7 +1246,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/getzep/graphiti
 - Catalog page: https://awesome-llm.su/en/projects/getzep/graphiti
 - Description: Build Real-Time Knowledge Graphs for AI Agents
-- Metadata: stars: 33,869 · forks: 3,514 · open issues: 614 · language: Python · license: Apache-2.0
+- Metadata: stars: 33,874 · forks: 3,516 · open issues: 615 · language: Python · license: Apache-2.0
 - Topics: agents, graph, llms, rag
 - Latest release: v1.0.1 (https://github.com/getzep/graphiti/releases/tag/v1.0.1)
 - Dates: created: 2024-08-08 · pushed: 2026-12-21 · synced: 2026-12-24
@@ -1286,7 +1286,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/deepset-ai/haystack
 - Catalog page: https://awesome-llm.su/en/projects/deepset-ai/haystack
 - Description: Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.
-- Metadata: stars: 27,319 · forks: 3,650 · open issues: 218 · language: Python · license: Apache-2.0
+- Metadata: stars: 27,323 · forks: 3,651 · open issues: 218 · language: Python · license: Apache-2.0
 - Topics: agent-framework, agentic-ai, agentic-rag, agents, ai, ai-agents, context-engineering, framework, genai, generative-ai, information-retrieval, large-language-models, llm, mcp, multi-agent, orchestration, python, rag, retrieval-augmented-generation, semantic-search
 - Latest release: v3.6.0 (https://github.com/deepset-ai/haystack/releases/tag/v3.6.0)
 - Dates: created: 2019-11-14 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1316,7 +1316,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/Cinnamon/kotaemon
 - Catalog page: https://awesome-llm.su/en/projects/Cinnamon/kotaemon
 - Description: An open-source RAG-based tool for chatting with your documents.
-- Metadata: stars: 25,975 · forks: 2,184 · open issues: 284 · language: Python · license: Apache-2.0
+- Metadata: stars: 25,974 · forks: 2,185 · open issues: 284 · language: Python · license: Apache-2.0
 - Topics: chatbot, llms, open-source, rag
 - Latest release: v0.12.0 (https://github.com/Cinnamon/kotaemon/releases/tag/v0.12.0)
 - Dates: created: 2024-03-25 · pushed: 2026-07-14 · synced: 2026-12-24
@@ -1326,7 +1326,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/AccumulateMore/CV
 - Catalog page: https://awesome-llm.su/en/projects/AccumulateMore/CV
 - Description: ✅（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】
-- Metadata: stars: 24,457 · forks: 2,677 · open issues: 30 · language: Jupyter Notebook · license: not specified
+- Metadata: stars: 24,458 · forks: 2,677 · open issues: 30 · language: Jupyter Notebook · license: not specified
 - Topics: agent, agents, book, chinese, computer-vision, cv, deep-learning, jupyter-notebook, llm, llms, machine-learning, natural-language-processing, nlp, notebook, python, rag
 - Latest release: none
 - Dates: created: 2022-03-31 · pushed: 2026-12-19 · synced: 2026-12-24
@@ -1336,7 +1336,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/1Panel-dev/MaxKB
 - Catalog page: https://awesome-llm.su/en/projects/1Panel-dev/MaxKB
 - Description: 🔥 MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。
-- Metadata: stars: 23,737 · forks: 3,325 · open issues: 19 · language: Python · license: GPL-3.0
+- Metadata: stars: 23,739 · forks: 3,325 · open issues: 19 · language: Python · license: GPL-3.0
 - Topics: agent, agentic-ai, chatbot, knowledgebase, langchain, llm, maxkb, mcp-server, ollama, pgvector, rag
 - Latest release: v3.0.0 (https://github.com/1Panel-dev/MaxKB/releases/tag/v3.0.0)
 - Dates: created: 2023-09-14 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1346,7 +1346,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/nashsu/llm_wiki
 - Catalog page: https://awesome-llm.su/en/projects/nashsu/llm_wiki
 - Description: LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。
-- Metadata: stars: 22,433 · forks: 2,523 · open issues: 311 · language: TypeScript · license: Other
+- Metadata: stars: 22,434 · forks: 2,525 · open issues: 311 · language: TypeScript · license: Other
 - Latest release: v0.6.13 (https://github.com/nashsu/llm_wiki/releases/tag/v0.6.13)
 - Dates: created: 2026-04-08 · pushed: 2026-10-21 · synced: 2026-12-24
 
@@ -1355,7 +1355,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/eosphoros-ai/DB-GPT
 - Catalog page: https://awesome-llm.su/en/projects/eosphoros-ai/DB-GPT
 - Description: Open-Source Product for Controlled Data Agents
-- Metadata: stars: 20,445 · forks: 3,077 · open issues: 600 · language: Python · license: MIT
+- Metadata: stars: 20,446 · forks: 3,078 · open issues: 604 · language: Python · license: MIT
 - Topics: agents, bgi, database, deepseek, gpt, gpt-4, hacktoberfest, llm, private, rag, security, vicuna
 - Latest release: v0.8.3 (https://github.com/eosphoros-ai/DB-GPT/releases/tag/v0.8.3)
 - Dates: created: 2023-04-13 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1365,7 +1365,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/MemoriLabs/Memori
 - Catalog page: https://awesome-llm.su/en/projects/MemoriLabs/Memori
 - Description: Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.
-- Metadata: stars: 18,911 · forks: 4,767 · open issues: 74 · language: Python · license: Other
+- Metadata: stars: 18,920 · forks: 4,774 · open issues: 74 · language: Python · license: Other
 - Topics: agent, agent-memory, agenticai, ai, ai-memory, claude-code, enterprise, hermes, llm, long-short-term-memory, memory, memory-management, openclaw, python, rag, state-management, stateful, typescript
 - Latest release: v3.3.6 (https://github.com/MemoriLabs/Memori/releases/tag/v3.3.6)
 - Dates: created: 2025-07-24 · pushed: 2026-10-03 · synced: 2026-12-24
@@ -1415,7 +1415,7 @@ Category page: https://awesome-llm.su/en/categories/rag-knowledge
 - GitHub: https://github.com/ClickHouse/loom
 - Catalog page: https://awesome-llm.su/en/projects/ClickHouse/loom
 - Description: The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.
-- Metadata: stars: 396 · forks: 92 · open issues: 390 · language: Python · license: Apache-2.0
+- Metadata: stars: 396 · forks: 92 · open issues: 352 · language: Python · license: Apache-2.0
 - Topics: agent-memory, agentic-memory, ai-memory, claude-code, claude-code-plugin, clickhouse, code-intelligence, code-search, codex, codex-plugin, coding-agents, context-engineering, document-search, gemini-cli-extension, knowledge-base, long-term-memory, mcp, mcp-server, multi-agent, self-hosted
 - Latest release: v1.4.2 (https://github.com/ClickHouse/loom/releases/tag/v1.4.2)
 - Dates: created: 2026-10-08 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1481,7 +1481,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/modelcontextprotocol/servers
 - Catalog page: https://awesome-llm.su/en/projects/modelcontextprotocol/servers
 - Description: Model Context Protocol Reference Servers
-- Metadata: stars: 93,136 · forks: 12,088 · open issues: 13 · language: TypeScript · license: Other · featured: yes
+- Metadata: stars: 93,140 · forks: 12,085 · open issues: 14 · language: TypeScript · license: Other · featured: yes
 - Latest release: v2.9.0 (https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0)
 - Dates: created: 2024-11-19 · pushed: 2026-12-21 · synced: 2026-12-24
 
@@ -1490,7 +1490,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/upstash/context7
 - Catalog page: https://awesome-llm.su/en/projects/upstash/context7
 - Description: Context7 Platform -- Up-to-date docs for AI agents
-- Metadata: stars: 66,885 · forks: 3,424 · open issues: 184 · language: TypeScript · license: MIT
+- Metadata: stars: 66,891 · forks: 3,422 · open issues: 185 · language: TypeScript · license: MIT
 - Topics: llm, mcp, mcp-server, vibe-coding
 - Latest release: @upstash/context7-mcp@4.9.19 (https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.19)
 - Dates: created: 2025-03-26 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1500,7 +1500,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/ChromeDevTools/chrome-devtools-mcp
 - Catalog page: https://awesome-llm.su/en/projects/ChromeDevTools/chrome-devtools-mcp
 - Description: Chrome DevTools for coding agents
-- Metadata: stars: 64,353 · forks: 4,573 · open issues: 0 · language: TypeScript · license: BSD-3-Clause
+- Metadata: stars: 64,389 · forks: 4,572 · open issues: 0 · language: TypeScript · license: BSD-3-Clause
 - Topics: browser, chrome, chrome-devtools, debugging, devtools, mcp, mcp-server, puppeteer
 - Latest release: chrome-devtools-mcp-v1.17.0 (https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0)
 - Dates: created: 2025-09-11 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1520,9 +1520,9 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/yetone/magpie
 - Catalog page: https://awesome-llm.su/en/projects/yetone/magpie
 - Description: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-- Metadata: stars: 51,704 · forks: 4,929 · open issues: 7,624 · language: Go · license: MIT
+- Metadata: stars: 51,765 · forks: 4,937 · open issues: 7,645 · language: Go · license: MIT
 - Topics: ai-agents, chatgpt, claude, claude-code, codex, deepseek, gemini-cli, github-copilot, glm, kimi, linux, llm, llm-gateway, macos, windows
-- Latest release: v0.1.7365 (https://github.com/yetone/magpie/releases/tag/v0.1.7365)
+- Latest release: v0.1.7390 (https://github.com/yetone/magpie/releases/tag/v0.1.7390)
 - Dates: created: 2026-09-23 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### microsoft/playwright-mcp
@@ -1530,7 +1530,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/microsoft/playwright-mcp
 - Catalog page: https://awesome-llm.su/en/projects/microsoft/playwright-mcp
 - Description: Playwright MCP server
-- Metadata: stars: 41,394 · forks: 3,661 · open issues: 1 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 41,399 · forks: 3,661 · open issues: 1 · language: TypeScript · license: Apache-2.0
 - Topics: mcp, playwright
 - Latest release: v0.0.88 (https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88)
 - Dates: created: 2025-03-21 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1560,7 +1560,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/github/github-mcp-server
 - Catalog page: https://awesome-llm.su/en/projects/github/github-mcp-server
 - Description: GitHub's official MCP Server
-- Metadata: stars: 35,509 · forks: 5,619 · open issues: 558 · language: Go · license: MIT
+- Metadata: stars: 35,509 · forks: 5,621 · open issues: 558 · language: Go · license: MIT
 - Topics: github, mcp, mcp-server
 - Latest release: v2.4.2 (https://github.com/github/github-mcp-server/releases/tag/v2.4.2)
 - Dates: created: 2025-03-04 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1580,7 +1580,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/oraios/serena
 - Catalog page: https://awesome-llm.su/en/projects/oraios/serena
 - Description: A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities - the IDE for your agent
-- Metadata: stars: 32,483 · forks: 2,245 · open issues: 175 · language: Python · license: Other
+- Metadata: stars: 32,486 · forks: 2,245 · open issues: 175 · language: Python · license: Other
 - Topics: agent, ai, ai-coding, claude, claude-code, codex, ide, jetbrains, language-server, mcp-server, programming
 - Latest release: v2.1.0 (https://github.com/oraios/serena/releases/tag/v2.1.0)
 - Dates: created: 2025-03-23 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1630,7 +1630,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/apify/apify-mcp-server
 - Catalog page: https://awesome-llm.su/en/projects/apify/apify-mcp-server
 - Description: The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
-- Metadata: stars: 22,247 · forks: 573 · open issues: 294 · language: TypeScript · license: MIT
+- Metadata: stars: 22,260 · forks: 573 · open issues: 294 · language: TypeScript · license: MIT
 - Topics: agents, ai, mcp, mcp-server
 - Latest release: v0.25.3 (https://github.com/apify/apify-mcp-server/releases/tag/v0.25.3)
 - Dates: created: 2025-01-02 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1739,7 +1739,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/modelcontextprotocol/typescript-sdk
 - Catalog page: https://awesome-llm.su/en/projects/modelcontextprotocol/typescript-sdk
 - Description: The official TypeScript SDK for Model Context Protocol servers and clients
-- Metadata: stars: 13,976 · forks: 2,556 · open issues: 627 · language: TypeScript · license: Other
+- Metadata: stars: 13,980 · forks: 2,556 · open issues: 627 · language: TypeScript · license: Other
 - Topics: mcp, mcp-client, mcp-server, typescript
 - Latest release: v2.6.0 (https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0)
 - Dates: created: 2024-09-24 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1759,7 +1759,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/CursorTouch/Windows-MCP
 - Catalog page: https://awesome-llm.su/en/projects/CursorTouch/Windows-MCP
 - Description: MCP Server for Computer Use in Windows
-- Metadata: stars: 13,183 · forks: 1,415 · open issues: 50 · language: Python · license: MIT
+- Metadata: stars: 13,187 · forks: 1,416 · open issues: 43 · language: Python · license: MIT
 - Topics: ai, desktop, mcp, tools, windows, windows-automation
 - Latest release: v0.9.1 (https://github.com/CursorTouch/Windows-MCP/releases/tag/v0.9.1)
 - Dates: created: 2025-05-13 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1769,7 +1769,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/zilliztech/claude-context
 - Catalog page: https://awesome-llm.su/en/projects/zilliztech/claude-context
 - Description: Code search MCP for Claude Code. Make entire codebase the context for any coding agent.
-- Metadata: stars: 12,794 · forks: 952 · open issues: 151 · language: TypeScript · license: MIT
+- Metadata: stars: 12,795 · forks: 952 · open issues: 151 · language: TypeScript · license: MIT
 - Topics: agent, agentic-rag, ai-coding, claude-code, code-generation, code-search, cursor, embedding, gemini-cli, mcp, merkle-tree, nodejs, openai, rag, semantic-search, typescript, vector-database, vibe-coding, voyage-ai, vscode-extension
 - Latest release: v0.1.17-rc.0 (https://github.com/zilliztech/claude-context/releases/tag/v0.1.17-rc.0)
 - Dates: created: 2025-06-06 · pushed: 2026-11-24 · synced: 2026-12-24
@@ -1779,7 +1779,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/LaurieWired/GhidraMCP
 - Catalog page: https://awesome-llm.su/en/projects/LaurieWired/GhidraMCP
 - Description: MCP Server for Ghidra
-- Metadata: stars: 12,382 · forks: 1,378 · open issues: 92 · language: Java · license: Apache-2.0
+- Metadata: stars: 12,385 · forks: 1,378 · open issues: 92 · language: Java · license: Apache-2.0
 - Latest release: 2.0 (https://github.com/LaurieWired/GhidraMCP/releases/tag/2.0)
 - Dates: created: 2025-03-23 · pushed: 2026-10-10 · synced: 2026-12-24
 
@@ -1797,7 +1797,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/modelcontextprotocol/inspector
 - Catalog page: https://awesome-llm.su/en/projects/modelcontextprotocol/inspector
 - Description: Deterministic testing tools for MCP servers
-- Metadata: stars: 11,554 · forks: 1,621 · open issues: 24 · language: TypeScript · license: Other
+- Metadata: stars: 11,556 · forks: 1,621 · open issues: 27 · language: TypeScript · license: Other
 - Topics: cli, debug, mcp, tool, tui, web
 - Latest release: 2.20.0 (https://github.com/modelcontextprotocol/inspector/releases/tag/2.20.0)
 - Dates: created: 2024-10-03 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1807,7 +1807,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/mobile-next/mobile-mcp
 - Catalog page: https://awesome-llm.su/en/projects/mobile-next/mobile-mcp
 - Description: Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.
-- Metadata: stars: 11,551 · forks: 1,027 · open issues: 89 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 11,552 · forks: 1,027 · open issues: 91 · language: TypeScript · license: Apache-2.0
 - Topics: agent, android, android-automation, appium-alternative, claude-code, codex, cursor, emulator, ios, ios-automation, mcp, mcp-server, mobile, mobile-automation, mobile-testing, real-device, simulator, skills
 - Latest release: 1.0.23 (https://github.com/mobile-next/mobile-mcp/releases/tag/1.0.23)
 - Dates: created: 2025-03-28 · pushed: 2026-12-21 · synced: 2026-12-24
@@ -1827,7 +1827,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/mutonby/openshorts
 - Catalog page: https://awesome-llm.su/en/projects/mutonby/openshorts
 - Description: Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.
-- Metadata: stars: 10,811 · forks: 2,310 · open issues: 50 · language: Python · license: MIT
+- Metadata: stars: 10,812 · forks: 2,310 · open issues: 50 · language: Python · license: MIT
 - Topics: agent-skills, ai-clip-generator, ai-clipping, ai-video-editor, auto-reframe, clip-generator, mcp-server, open-source, opus-clip-alternative, podcast-clips, reels, self-hosted, shorts, tiktok, ugc-platform, video-clipping, video-editing, video-generation, video-to-shorts, youtube-shorts
 - Latest release: none
 - Dates: created: 2025-12-19 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -1847,7 +1847,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/Gentleman-Programming/gentle-ai
 - Catalog page: https://awesome-llm.su/en/projects/Gentleman-Programming/gentle-ai
 - Description: Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
-- Metadata: stars: 10,102 · forks: 929 · open issues: 262 · language: Go · license: MIT
+- Metadata: stars: 10,102 · forks: 929 · open issues: 263 · language: Go · license: MIT
 - Topics: agent-skills, ai-agents, ai-coding, claude-code, code-review, codex, coding-agents, copilot, cursor, developer-tools, golang, llm, mcp, opencode, persistent-memory, pi, spec-driven-development
 - Latest release: v5.3.1 (https://github.com/Gentleman-Programming/gentle-ai/releases/tag/v5.3.1)
 - Dates: created: 2026-02-27 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1857,7 +1857,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/awslabs/mcp
 - Catalog page: https://awesome-llm.su/en/projects/awslabs/mcp
 - Description: Open source MCP Servers for AWS
-- Metadata: stars: 10,062 · forks: 1,981 · open issues: 381 · language: Python · license: Apache-2.0
+- Metadata: stars: 10,062 · forks: 1,982 · open issues: 388 · language: Python · license: Apache-2.0
 - Topics: aws, mcp, mcp-client, mcp-clients, mcp-host, mcp-server, mcp-servers, mcp-tools, modelcontextprotocol
 - Latest release: 2026.12.20261221092635 (https://github.com/awslabs/mcp/releases/tag/2026.12.20261221092635)
 - Dates: created: 2025-03-21 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -1867,7 +1867,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp
 - Catalog page: https://awesome-llm.su/en/projects/irinabuht12-oss/google-ads-meta-ads-mcp
 - Description: Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.
-- Metadata: stars: 9,846 · forks: 380 · open issues: 2 · language: unknown · license: MIT
+- Metadata: stars: 9,845 · forks: 380 · open issues: 2 · language: unknown · license: MIT
 - Topics: advertising, chatgpt, claude, cursor, facebook-ads, facebook-ads-mcp, ga4, google-ads, google-ads-mcp, google-ads-mcp-server, google-analytics, google-analytics-mcp, mcp, mcp-server, meta-ads, meta-ads-mcp, meta-ads-mcp-server, model-context-protocol, n8n, remote-mcp
 - Latest release: none
 - Dates: created: 2026-04-06 · pushed: 2026-10-27 · synced: 2026-12-24
@@ -1877,7 +1877,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/homarr-labs/dashboard-icons
 - Catalog page: https://awesome-llm.su/en/projects/homarr-labs/dashboard-icons
 - Description: 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.
-- Metadata: stars: 9,320 · forks: 732 · open issues: 26 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 9,322 · forks: 732 · open issues: 26 · language: TypeScript · license: Apache-2.0
 - Topics: ai-agents, claude-code, codex, dashboard, dashboard-icons, dashy, docker, heimdall, homarr, homepage, homer, icons, logos, mcp, mcp-server, model-context-protocol, self-hosted, selfhosted, svg-icons
 - Latest release: none
 - Dates: created: 2022-08-16 · pushed: 2026-12-02 · synced: 2026-12-24
@@ -1887,10 +1887,10 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/qybaihe/bla
 - Catalog page: https://awesome-llm.su/en/projects/qybaihe/bla
 - Description: 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).
-- Metadata: stars: 9,203 · forks: 1,106 · open issues: 9 · language: TypeScript · license: MIT
+- Metadata: stars: 9,204 · forks: 1,106 · open issues: 0 · language: TypeScript · license: MIT
 - Topics: adversarial-ai, ai-security, android-security, binary-protection, claude-code, codex, cursor, electron-security, gguf, ghidra, llm-security, mcp, mcp-server, obfuscation, python-security, reverse-engineering, safetensors, software-protection, webassembly
-- Latest release: bla-agents-3.10.21 (https://github.com/qybaihe/bla/releases/tag/bla-agents-3.10.21)
-- Dates: created: 2026-10-25 · pushed: 2026-12-23 · synced: 2026-12-24
+- Latest release: bla-agents-3.10.22 (https://github.com/qybaihe/bla/releases/tag/bla-agents-3.10.22)
+- Dates: created: 2026-10-25 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### gosom/google-maps-scraper
 
@@ -1957,7 +1957,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/Louis-CFM/coucou
 - Catalog page: https://awesome-llm.su/en/projects/Louis-CFM/coucou
 - Description: A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen. Remembers your Claude sessions, and Mochis, small agents, work on your repos.
-- Metadata: stars: 7,741 · forks: 1,282 · open issues: 485 · language: Swift · license: MIT
+- Metadata: stars: 7,742 · forks: 1,281 · open issues: 485 · language: Swift · license: MIT
 - Topics: ai-agents, anthropic, antigravity, claude, claude-code, codex, cursor, dynamic-island, gemini-cli, ios, iphon, linux, macos, macos-app, menubar-app, notch, open-source, swift, swiftui, windows
 - Latest release: v0.10.0 (https://github.com/Louis-CFM/coucou/releases/tag/v0.10.0)
 - Dates: created: 2026-09-27 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -1967,7 +1967,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/KKKKhazix/agent-autoloop
 - Catalog page: https://awesome-llm.su/en/projects/KKKKhazix/agent-autoloop
 - Description: 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
-- Metadata: stars: 7,598 · forks: 1,376 · open issues: 0 · language: TypeScript · license: MIT
+- Metadata: stars: 7,605 · forks: 1,376 · open issues: 5 · language: TypeScript · license: MIT
 - Topics: ai-agents, automation, claude-code, cli, codex, event-driven, mcp, nodejs, self-hosted, typescript, workflow
 - Latest release: v1.14.3 (https://github.com/KKKKhazix/agent-autoloop/releases/tag/v1.14.3)
 - Dates: created: 2026-11-03 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2006,7 +2006,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/omnara-ai/omnara
 - Catalog page: https://awesome-llm.su/en/projects/omnara-ai/omnara
 - Description: The open-source managed agent platform. A self-hostable alternative to Claude Managed Agents and OpenAI's Agents API.
-- Metadata: stars: 3,512 · forks: 290 · open issues: 47 · language: Go · license: Apache-2.0
+- Metadata: stars: 3,513 · forks: 290 · open issues: 47 · language: Go · license: Apache-2.0
 - Topics: agent-infrastructure, agent-platform, agent-runtime, agents-api, ai-infrastructure, claude-managed-agents, cloud-agents, durable-agents, durable-execution, managed-agents, self-hosted-agents
 - Latest release: cluster-v0.2.43 (https://github.com/omnara-ai/omnara/releases/tag/cluster-v0.2.43)
 - Dates: created: 2025-07-09 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -2044,7 +2044,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/RustXNG/RustXNG
 - Catalog page: https://awesome-llm.su/en/projects/RustXNG/RustXNG
 - Description: Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. Rust, JSON API, optional page text.
-- Metadata: stars: 1,660 · forks: 132 · open issues: 0 · language: Rust · license: AGPL-3.0
+- Metadata: stars: 1,666 · forks: 132 · open issues: 1 · language: Rust · license: AGPL-3.0
 - Topics: agpl, ai-agents, grounding, llm, mcp, metasearch, privacy, rag, rust, search-engine, searxng, self-hosted
 - Latest release: v1.4.0 (https://github.com/RustXNG/RustXNG/releases/tag/v1.4.0)
 - Dates: created: 2026-10-18 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2190,9 +2190,9 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/alphadl/mesh-repair-mcp
 - Catalog page: https://awesome-llm.su/en/projects/alphadl/mesh-repair-mcp
 - Description: Verify CAD exports and repair 3D meshes with a local MCP server, CLI or Python. Check STL geometry and dimensions, preview fixes on copies, and recheck the exported file. Supports Blender and OBJ workflows.
-- Metadata: stars: 196 · forks: 0 · open issues: 1 · language: Python · license: MIT
+- Metadata: stars: 197 · forks: 0 · open issues: 0 · language: Python · license: MIT
 - Topics: 3d-modeling, 3d-printing, ai-agents, blender, build123d, cad, cadquery, geometry-processing, github-actions, mcp, mcp-server, mesh-processing, mesh-repair, model-context-protocol, openscad, python, stl, triangle-mesh
-- Latest release: v0.7.0 (https://github.com/alphadl/mesh-repair-mcp/releases/tag/v0.7.0)
+- Latest release: v0.7.1 (https://github.com/alphadl/mesh-repair-mcp/releases/tag/v0.7.1)
 - Dates: created: 2026-11-28 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### Ge-Shun/origin-mcp
@@ -2259,7 +2259,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/nanafy/memhole
 - Catalog page: https://awesome-llm.su/en/projects/nanafy/memhole
 - Description: Stop writing handoff notes. Your coding agents search past chats with receipts, scoring 97.4% on LongMemEval-S, the highest of 8 tools compared. See mem ✓ in your footer, sit back and relax. Works in Claude Code, Codex, Antigravity, Hermes, pi and opencode. Runs locally, no account or API key.
-- Metadata: stars: 136 · forks: 12 · open issues: 10 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 137 · forks: 14 · open issues: 10 · language: TypeScript · license: Apache-2.0
 - Topics: agent-memory, ai-agents, ai-memory, antigravity, claude-code, claude-code-plugin, codex, coding-agents, context-engineering, developer-tools, hybrid-search, local-first, long-term-memory, mcp, mcp-server, memory, opencode, rag, semantic-search, sqlite
 - Latest release: v1.25.1 (https://github.com/nanafy/memhole/releases/tag/v1.25.1)
 - Dates: created: 2026-12-03 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -2349,7 +2349,7 @@ Category page: https://awesome-llm.su/en/categories/mcp-tools
 - GitHub: https://github.com/onlyreadai/onlyread
 - Catalog page: https://awesome-llm.su/en/projects/onlyreadai/onlyread
 - Description: Make AI browser agents read-only: a Chrome extension that refuses writes (send, post, edit, delete) before they leave the browser.
-- Metadata: stars: 107 · forks: 37 · open issues: 35 · language: TypeScript · license: AGPL-3.0
+- Metadata: stars: 107 · forks: 37 · open issues: 37 · language: TypeScript · license: AGPL-3.0
 - Topics: agent-security, agentic-browser, ai-agents, ai-safety, ai-security, browser-agents, browser-automation, chatgpt, chrome-extension, claude, claude-in-chrome, comet, computer-use, gemini, good-first-issue, guardrails, jev, llm, openclaw, read-only
 - Latest release: v1.0.1 (https://github.com/onlyreadai/onlyread/releases/tag/v1.0.1)
 - Dates: created: 2026-11-05 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2434,7 +2434,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/ggml-org/llama.cpp
 - Catalog page: https://awesome-llm.su/en/projects/ggml-org/llama.cpp
 - Description: LLM inference in C/C++
-- Metadata: stars: 140,451 · forks: 27,737 · open issues: 3,372 · language: C++ · license: MIT
+- Metadata: stars: 140,461 · forks: 27,741 · open issues: 3,382 · language: C++ · license: MIT
 - Topics: ggml
 - Latest release: v1.2.0 (https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0)
 - Dates: created: 2023-03-10 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2444,7 +2444,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/vllm-project/vllm
 - Catalog page: https://awesome-llm.su/en/projects/vllm-project/vllm
 - Description: A high-throughput and memory-efficient inference and serving engine for LLMs
-- Metadata: stars: 99,454 · forks: 26,732 · open issues: 13,961 · language: Python · license: Apache-2.0 · featured: yes
+- Metadata: stars: 99,476 · forks: 26,734 · open issues: 13,988 · language: Python · license: Apache-2.0 · featured: yes
 - Topics: amd, blackwell, cuda, deepseek, deepseek-v3, gpt, gpt-oss, inference, kimi, llama, llm, llm-serving, model-serving, moe, openai, pytorch, qwen, qwen3, tpu, transformer
 - Latest release: v0.35.0 (https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
 - Dates: created: 2023-02-09 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2454,7 +2454,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/mudler/LocalAI
 - Catalog page: https://awesome-llm.su/en/projects/mudler/LocalAI
 - Description: LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- Metadata: stars: 51,110 · forks: 4,735 · open issues: 208 · language: Go · license: MIT
+- Metadata: stars: 51,116 · forks: 4,735 · open issues: 208 · language: Go · license: MIT
 - Topics: agents, ai, api, audio-generation, decentralized, distributed, image-generation, libp2p, llama, llm, mcp, musicgen, object-detection, rerank, stable-diffusion, text-generation, tts
 - Latest release: v5.3.1 (https://github.com/mudler/LocalAI/releases/tag/v5.3.1)
 - Dates: created: 2023-03-18 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2464,7 +2464,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/sgl-project/sglang
 - Catalog page: https://awesome-llm.su/en/projects/sgl-project/sglang
 - Description: SGLang is a high-performance serving framework for large language models and multimodal models.
-- Metadata: stars: 40,148 · forks: 11,904 · open issues: 9,316 · language: Python · license: Apache-2.0
+- Metadata: stars: 40,156 · forks: 11,912 · open issues: 9,320 · language: Python · license: Apache-2.0
 - Topics: attention, blackwell, cuda, deepseek, diffusion, glm, gpt-oss, inference, llama, llm, minimax, moe, qwen, qwen-image, reinforcement-learning, transformer, vlm, wan
 - Latest release: v1.0.1 (https://github.com/sgl-project/sglang/releases/tag/v1.0.1)
 - Dates: created: 2024-01-08 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2484,7 +2484,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/openvinotoolkit/openvino
 - Catalog page: https://awesome-llm.su/en/projects/openvinotoolkit/openvino
 - Description: OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
-- Metadata: stars: 13,920 · forks: 3,923 · open issues: 1,625 · language: C++ · license: Apache-2.0
+- Metadata: stars: 13,922 · forks: 3,924 · open issues: 1,621 · language: C++ · license: Apache-2.0
 - Topics: ai, computer-vision, deep-learning, deploy-ai, diffusion-models, generative-ai, good-first-issue, inference, llm-inference, natural-language-processing, nlp, openvino, optimize-ai, performance-boost, recommendation-system, speech-recognition, stable-diffusion, transformers, yolo
 - Latest release: 2026.5.1 (https://github.com/openvinotoolkit/openvino/releases/tag/2026.5.1)
 - Dates: created: 2018-10-15 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2504,7 +2504,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/ai-dynamo/dynamo
 - Catalog page: https://awesome-llm.su/en/projects/ai-dynamo/dynamo
 - Description: A Datacenter Scale Distributed Inference Serving Framework
-- Metadata: stars: 8,765 · forks: 2,069 · open issues: 2,227 · language: Rust · license: Other
+- Metadata: stars: 8,765 · forks: 2,070 · open issues: 2,237 · language: Rust · license: Other
 - Topics: diffusion, disaggregated-serving, kubernetes, llm-inference, omni, routing-engine, rust, sglang, tensorrt-llm, vllm
 - Latest release: v1.8.0 (https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0)
 - Dates: created: 2025-03-03 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2514,7 +2514,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/InternLM/lmdeploy
 - Catalog page: https://awesome-llm.su/en/projects/InternLM/lmdeploy
 - Description: LMDeploy is a toolkit for compressing, deploying, and serving LLMs.
-- Metadata: stars: 8,178 · forks: 833 · open issues: 853 · language: Python · license: Apache-2.0
+- Metadata: stars: 8,178 · forks: 833 · open issues: 856 · language: Python · license: Apache-2.0
 - Topics: codellama, cuda-kernels, deepspeed, fastertransformer, internlm, llama, llama2, llama3, llm, llm-inference, turbomind
 - Latest release: v0.18.0 (https://github.com/InternLM/lmdeploy/releases/tag/v0.18.0)
 - Dates: created: 2023-06-15 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2524,7 +2524,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/flashinfer-ai/flashinfer
 - Catalog page: https://awesome-llm.su/en/projects/flashinfer-ai/flashinfer
 - Description: FlashInfer: Kernel Library for LLM Serving
-- Metadata: stars: 7,165 · forks: 2,018 · open issues: 2,001 · language: Cuda · license: Apache-2.0
+- Metadata: stars: 7,165 · forks: 2,019 · open issues: 2,002 · language: Cuda · license: Apache-2.0
 - Topics: attention, cuda, distributed-inference, gpu, jit, large-large-models, llm-inference, moe, nvidia, pytorch
 - Latest release: v0.7.8 (https://github.com/flashinfer-ai/flashinfer/releases/tag/v0.7.8)
 - Dates: created: 2023-07-22 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -2534,7 +2534,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/kserve/kserve
 - Catalog page: https://awesome-llm.su/en/projects/kserve/kserve
 - Description: Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes
-- Metadata: stars: 6,350 · forks: 1,875 · open issues: 393 · language: Go · license: Apache-2.0
+- Metadata: stars: 6,351 · forks: 1,875 · open issues: 393 · language: Go · license: Apache-2.0
 - Topics: artificial-intelligence, cncf, genai, hacktoberfest, istio, k8s, knative, kserve, kubeflow, kubernetes, llm-inference, machine-learning, mlops, model-interpretability, model-serving, pytorch, service-mesh, tensorflow, vllm, xgboost
 - Latest release: v0.21.0 (https://github.com/kserve/kserve/releases/tag/v0.21.0)
 - Dates: created: 2019-03-27 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -2823,7 +2823,7 @@ Category page: https://awesome-llm.su/en/categories/model-serving
 - GitHub: https://github.com/Niluthon/Xenithium
 - Catalog page: https://awesome-llm.su/en/projects/Niluthon/Xenithium
 - Description: Local LLM inference engine and OpenAI-compatible server for Intel Arc Pro B70, B65, B60 and B50 (Battlemage). Run LLM models on one or multiple GPUs.
-- Metadata: stars: 109 · forks: 24 · open issues: 25 · language: C++ · license: Apache-2.0
+- Metadata: stars: 109 · forks: 24 · open issues: 26 · language: C++ · license: Apache-2.0
 - Latest release: v0.3.1 (https://github.com/Niluthon/Xenithium/releases/tag/v0.3.1)
 - Dates: created: 2026-10-26 · pushed: 2026-12-22 · synced: 2026-12-24
 
@@ -2858,7 +2858,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/huggingface/transformers
 - Catalog page: https://awesome-llm.su/en/projects/huggingface/transformers
 - Description: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
-- Metadata: stars: 170,180 · forks: 35,595 · open issues: 1,245 · language: Python · license: Apache-2.0 · featured: yes
+- Metadata: stars: 170,184 · forks: 35,597 · open issues: 1,250 · language: Python · license: Apache-2.0 · featured: yes
 - Topics: audio, deep-learning, deepseek, gemma, glm, hacktoberfest, llm, machine-learning, model-hub, natural-language-processing, nlp, pretrained-models, python, pytorch, pytorch-transformers, qwen, speech-recognition, transformer, vlm
 - Latest release: v5.27.1 (https://github.com/huggingface/transformers/releases/tag/v5.27.1)
 - Dates: created: 2018-10-29 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -2868,7 +2868,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/unslothai/unsloth
 - Catalog page: https://awesome-llm.su/en/projects/unslothai/unsloth
 - Description: Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
-- Metadata: stars: 85,067 · forks: 7,978 · open issues: 1,150 · language: Python · license: Apache-2.0
+- Metadata: stars: 85,074 · forks: 7,977 · open issues: 1,154 · language: Python · license: Apache-2.0
 - Topics: agent, ai, chatgpt, deepseek, fine-tuning, gemma, image-generation, llama, llm, llms, openai, python, qwen, reinforcement-learning, self-hosted, stable-diffusion, text-to-speech, tts, ui, unsloth
 - Latest release: v0.1.940-beta (https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta)
 - Dates: created: 2023-11-29 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2878,7 +2878,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/hiyouga/LlamaFactory
 - Catalog page: https://awesome-llm.su/en/projects/hiyouga/LlamaFactory
 - Description: Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)
-- Metadata: stars: 76,695 · forks: 9,482 · open issues: 1,369 · language: Python · license: Apache-2.0
+- Metadata: stars: 76,697 · forks: 9,479 · open issues: 1,369 · language: Python · license: Apache-2.0
 - Topics: agent, ai, deepseek, fine-tuning, gemma, gpt, instruction-tuning, large-language-models, llama, llama3, llm, lora, moe, nlp, peft, qlora, quantization, qwen, rlhf, transformers
 - Latest release: v0.9.5 (https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5)
 - Dates: created: 2023-05-28 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2888,7 +2888,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/huggingface/peft
 - Catalog page: https://awesome-llm.su/en/projects/huggingface/peft
 - Description: 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.
-- Metadata: stars: 22,057 · forks: 2,758 · open issues: 136 · language: Python · license: Apache-2.0
+- Metadata: stars: 22,057 · forks: 2,758 · open issues: 137 · language: Python · license: Apache-2.0
 - Topics: adapter, diffusion, fine-tuning, llm, lora, parameter-efficient-learning, peft, python, pytorch, transformers
 - Latest release: v0.22.0 (https://github.com/huggingface/peft/releases/tag/v0.22.0)
 - Dates: created: 2022-11-25 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -2907,7 +2907,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/NVIDIA/Megatron-LM
 - Catalog page: https://awesome-llm.su/en/projects/NVIDIA/Megatron-LM
 - Description: Framework for distributed pre-training and post-training of generative AI models.
-- Metadata: stars: 18,874 · forks: 4,905 · open issues: 2,545 · language: Python · license: Other
+- Metadata: stars: 18,874 · forks: 4,905 · open issues: 2,547 · language: Python · license: Other
 - Topics: distributed-training, generative-ai, large-language-models, mixture-of-experts, model-parallelism, multimodal, reinforcement-learning, transformers, vision-language-model
 - Latest release: core_v0.21.0 (https://github.com/NVIDIA/Megatron-LM/releases/tag/core_v0.21.0)
 - Dates: created: 2019-03-21 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -2917,7 +2917,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/ConardLi/easy-dataset
 - Catalog page: https://awesome-llm.su/en/projects/ConardLi/easy-dataset
 - Description: A powerful tool for creating datasets for LLM fine-tuning 、RAG and Eval
-- Metadata: stars: 15,192 · forks: 1,561 · open issues: 142 · language: JavaScript · license: Other
+- Metadata: stars: 15,193 · forks: 1,561 · open issues: 142 · language: JavaScript · license: Other
 - Topics: dataset, fine-tuning, javascript, llm, rag
 - Latest release: 1.7.3 (https://github.com/ConardLi/easy-dataset/releases/tag/1.7.3)
 - Dates: created: 2025-03-04 · pushed: 2026-05-01 · synced: 2026-12-24
@@ -2927,7 +2927,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/Lightning-AI/litgpt
 - Catalog page: https://awesome-llm.su/en/projects/Lightning-AI/litgpt
 - Description: 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.
-- Metadata: stars: 13,801 · forks: 1,574 · open issues: 410 · language: Python · license: Apache-2.0
+- Metadata: stars: 13,802 · forks: 1,575 · open issues: 411 · language: Python · license: Apache-2.0
 - Topics: ai, artificial-intelligence, deep-learning, large-language-models, llm, llm-inference, llms
 - Latest release: v0.5.14 (https://github.com/Lightning-AI/litgpt/releases/tag/v0.5.14)
 - Dates: created: 2023-05-04 · pushed: 2026-12-09 · synced: 2026-12-24
@@ -2937,7 +2937,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/axolotl-ai-cloud/axolotl
 - Catalog page: https://awesome-llm.su/en/projects/axolotl-ai-cloud/axolotl
 - Description: Go ahead and axolotl questions
-- Metadata: stars: 12,821 · forks: 1,510 · open issues: 266 · language: Python · license: Apache-2.0
+- Metadata: stars: 12,823 · forks: 1,510 · open issues: 266 · language: Python · license: Apache-2.0
 - Topics: fine-tuning, llm
 - Latest release: v0.22.0 (https://github.com/axolotl-ai-cloud/axolotl/releases/tag/v0.22.0)
 - Dates: created: 2023-04-14 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -3057,7 +3057,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/kubeflow/trainer
 - Catalog page: https://awesome-llm.su/en/projects/kubeflow/trainer
 - Description: Distributed AI Model Training and LLM Fine-Tuning on Kubernetes
-- Metadata: stars: 2,316 · forks: 1,193 · open issues: 382 · language: Go · license: Apache-2.0
+- Metadata: stars: 2,316 · forks: 1,194 · open issues: 383 · language: Go · license: Apache-2.0
 - Topics: ai, distributed, fine-tuning, gpu, huggingface, jax, kubeflow, kubernetes, llm, machine-learning, mlops, python, pytorch, tensorflow, xgboost
 - Latest release: v2.4.0 (https://github.com/kubeflow/trainer/releases/tag/v2.4.0)
 - Dates: created: 2017-06-28 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3212,16 +3212,6 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - Latest release: v0.1.51 (https://github.com/overmind-core/overmind/releases/tag/v0.1.51)
 - Dates: created: 2026-03-27 · pushed: 2026-12-23 · synced: 2026-12-24
 
-### Juneo-Lab/decision-forge
-
-- GitHub: https://github.com/Juneo-Lab/decision-forge
-- Catalog page: https://awesome-llm.su/en/projects/Juneo-Lab/decision-forge
-- Description: Compile organizational policy into verifiable decision training data.
-- Metadata: stars: 808 · forks: 38 · open issues: 34 · language: Python · license: Apache-2.0
-- Topics: ai-agents, data-provenance, decision-data, fine-tuning, llm, policy-as-code, python, synthetic-data, training-data
-- Latest release: v0.4.0 (https://github.com/Juneo-Lab/decision-forge/releases/tag/v0.4.0)
-- Dates: created: 2026-10-30 · pushed: 2026-12-01 · synced: 2026-12-24
-
 ### DaoyuanLi2816/can-i-finetune-this
 
 - GitHub: https://github.com/DaoyuanLi2816/can-i-finetune-this
@@ -3232,6 +3222,26 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - Latest release: v0.5.0 (https://github.com/DaoyuanLi2816/can-i-finetune-this/releases/tag/v0.5.0)
 - Dates: created: 2026-05-16 · pushed: 2026-12-24 · synced: 2026-12-24
 
+### Juneo-Lab/decision-forge
+
+- GitHub: https://github.com/Juneo-Lab/decision-forge
+- Catalog page: https://awesome-llm.su/en/projects/Juneo-Lab/decision-forge
+- Description: Compile organizational policy into verifiable decision training data.
+- Metadata: stars: 788 · forks: 31 · open issues: 34 · language: Python · license: Apache-2.0
+- Topics: ai-agents, data-provenance, decision-data, fine-tuning, llm, policy-as-code, python, synthetic-data, training-data
+- Latest release: v0.4.0 (https://github.com/Juneo-Lab/decision-forge/releases/tag/v0.4.0)
+- Dates: created: 2026-10-30 · pushed: 2026-12-01 · synced: 2026-12-24
+
+### datamllab/OpenEBFM
+
+- GitHub: https://github.com/datamllab/OpenEBFM
+- Catalog page: https://awesome-llm.su/en/projects/datamllab/OpenEBFM
+- Description: Open-source code for training and scaling up energy-based foundation models.
+- Metadata: stars: 717 · forks: 57 · open issues: 1 · language: Python · license: MIT
+- Topics: ai, climbmix, dclm, energy-based-generation, energy-based-language-models, energy-based-models, fine-tuning, fineweb, foundation-models, language-models, large-language-model, llm, post-training, pre-training, pretraining-model, reinforcement-learning, rl, scaling-law, scaling-laws, sft
+- Latest release: none
+- Dates: created: 2026-09-21 · pushed: 2026-12-12 · synced: 2026-12-24
+
 ### agentscope-ai/Trinity-RFT
 
 - GitHub: https://github.com/agentscope-ai/Trinity-RFT
@@ -3241,16 +3251,6 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - Topics: agent, llm, rlhf
 - Latest release: v0.6.0 (https://github.com/agentscope-ai/Trinity-RFT/releases/tag/v0.6.0)
 - Dates: created: 2025-04-09 · pushed: 2026-10-08 · synced: 2026-12-24
-
-### datamllab/OpenEBFM
-
-- GitHub: https://github.com/datamllab/OpenEBFM
-- Catalog page: https://awesome-llm.su/en/projects/datamllab/OpenEBFM
-- Description: Open-source code for training and scaling up energy-based foundation models.
-- Metadata: stars: 715 · forks: 57 · open issues: 1 · language: Python · license: MIT
-- Topics: ai, climbmix, dclm, energy-based-generation, energy-based-language-models, energy-based-models, fine-tuning, fineweb, foundation-models, language-models, large-language-model, llm, post-training, pre-training, pretraining-model, reinforcement-learning, rl, scaling-law, scaling-laws, sft
-- Latest release: none
-- Dates: created: 2026-09-21 · pushed: 2026-12-12 · synced: 2026-12-24
 
 ### anasfik/openai
 
@@ -3267,7 +3267,7 @@ Category page: https://awesome-llm.su/en/categories/training-fine-tuning
 - GitHub: https://github.com/lukaszliniewicz/Pandrator
 - Catalog page: https://awesome-llm.su/en/projects/lukaszliniewicz/Pandrator
 - Description: Turn PDFs and EPUBs into audiobooks; subtitles or videos into dubbed videos (including translation), and more. For free. Pandrator uses local models, including voice-cloning (instant, RVC-enhanced, XTTS fine-tuning) and LLM processing. It aspires to be a user-friendly app with a GUI, an installer and all-in-one packages.
-- Metadata: stars: 663 · forks: 54 · open issues: 4 · language: Python · license: MIT
+- Metadata: stars: 663 · forks: 54 · open issues: 5 · language: Python · license: MIT
 - Topics: audiobook, audiobook-creator, audiobook-maker, chatterbox, dubbing, dubbing-ai, kokoro, pdf-to-audio, rvc, silero, subtitle-to-speech, subtitle-to-voice, text-processing, text-to-speech, voice-clone, voice-cloning, voiceover, voxtral, xtts, xttsv2
 - Latest release: v.0.20.4 (https://github.com/lukaszliniewicz/Pandrator/releases/tag/v.0.20.4)
 - Dates: created: 2024-03-20 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3372,7 +3372,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/ollama/ollama
 - Catalog page: https://awesome-llm.su/en/projects/ollama/ollama
 - Description: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- Metadata: stars: 191,228 · forks: 19,852 · open issues: 5,344 · language: Go · license: MIT · featured: yes
+- Metadata: stars: 191,241 · forks: 19,848 · open issues: 5,342 · language: Go · license: MIT · featured: yes
 - Topics: deepseek, gemma, glm, go, golang, gpt-oss, llama, llm, llms, minimax, mistral, muse, ollama, qwen
 - Latest release: v0.40.25 (https://github.com/ollama/ollama/releases/tag/v0.40.25)
 - Dates: created: 2023-06-26 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3402,7 +3402,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/nomic-ai/gpt4all
 - Catalog page: https://awesome-llm.su/en/projects/nomic-ai/gpt4all
 - Description: GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.
-- Metadata: stars: 77,337 · forks: 8,240 · open issues: 774 · language: C++ · license: MIT
+- Metadata: stars: 77,337 · forks: 8,239 · open issues: 774 · language: C++ · license: MIT
 - Topics: ai-chat, llm-inference
 - Latest release: v3.10.0 (https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0)
 - Dates: created: 2023-03-27 · pushed: 2025-05-27 · synced: 2026-12-24
@@ -3421,7 +3421,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/janhq/jan
 - Catalog page: https://awesome-llm.su/en/projects/janhq/jan
 - Description: Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
-- Metadata: stars: 46,848 · forks: 3,372 · open issues: 639 · language: Rust · license: Other
+- Metadata: stars: 46,849 · forks: 3,372 · open issues: 639 · language: Rust · license: Other
 - Topics: chatgpt, gpt, llamacpp, llm, localai, open-source, self-hosted, tauri
 - Latest release: v0.8.8 (https://github.com/janhq/jan/releases/tag/v0.8.8)
 - Dates: created: 2023-08-17 · pushed: 2026-11-23 · synced: 2026-12-24
@@ -3491,7 +3491,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/tisfeng/Easydict
 - Catalog page: https://awesome-llm.su/en/projects/tisfeng/Easydict
 - Description: 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.
-- Metadata: stars: 15,723 · forks: 856 · open issues: 213 · language: Swift · license: GPL-3.0
+- Metadata: stars: 15,725 · forks: 856 · open issues: 213 · language: Swift · license: GPL-3.0
 - Topics: ai-translation, codex, deepl, deepseek, dictionary, gemini, google, macos, mdict, ocr, ollama, openai, shortcuts, translate, translator, youdao
 - Latest release: 2.30.0 (https://github.com/tisfeng/Easydict/releases/tag/2.30.0)
 - Dates: created: 2022-11-15 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3541,10 +3541,10 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/LearningCircuit/local-deep-research
 - Catalog page: https://awesome-llm.su/en/projects/LearningCircuit/local-deep-research
 - Description: ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.
-- Metadata: stars: 9,877 · forks: 1,060 · open issues: 2,603 · language: Python · license: MIT
+- Metadata: stars: 9,876 · forks: 1,060 · open issues: 2,604 · language: Python · license: MIT
 - Topics: academia, anthropic, arxiv, brave, deep-research, encryption, home-automation, homeserver, local, local-deep-research, local-llm, mistral, ollama, openai, pubmed, research, research-tool, retrieval-augmented-generation, searxng, self-hosted
 - Latest release: v2.1.0 (https://github.com/LearningCircuit/local-deep-research/releases/tag/v2.1.0)
-- Dates: created: 2025-02-09 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2025-02-09 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### Osmantic/ODS
 
@@ -3621,7 +3621,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/lemonade-sdk/lemonade
 - Catalog page: https://awesome-llm.su/en/projects/lemonade-sdk/lemonade
 - Description: Lemonade helps users discover and run local AI apps by serving optimized LLMs right from their own GPUs and NPUs. Join our discord: https://discord.gg/5xXzkMu8Zk
-- Metadata: stars: 6,511 · forks: 614 · open issues: 722 · language: C++ · license: Apache-2.0
+- Metadata: stars: 6,512 · forks: 613 · open issues: 722 · language: C++ · license: Apache-2.0
 - Topics: ai, amd, genai, gpu, llama, llm, llm-inference, local-server, mcp, mcp-server, mistral, npu, onnxruntime, openai-api, qwen, radeon, rocm, ryzen, vulkan
 - Latest release: v2026.52.0 (https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.52.0)
 - Dates: created: 2025-05-15 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3691,7 +3691,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/AtomicBot-ai/Atomic-Chat
 - Catalog page: https://awesome-llm.su/en/projects/AtomicBot-ai/Atomic-Chat
 - Description: Atomic is a Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.
-- Metadata: stars: 4,336 · forks: 433 · open issues: 140 · language: TypeScript · license: Other
+- Metadata: stars: 4,352 · forks: 434 · open issues: 140 · language: TypeScript · license: Other
 - Topics: ai-chat, ai-tools, apple-silicon, chatgpt, deepseek, desktop-app, gemma, gguf, gpt-oss, llamacpp, llm, llm-inference, local-ai, local-first, local-llm, mcp, mlx, open-source, qwen, self-hosted
 - Latest release: v2.7.3 (https://github.com/AtomicBot-ai/Atomic-Chat/releases/tag/v2.7.3)
 - Dates: created: 2026-03-31 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -3701,7 +3701,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/raullenchai/Rapid-MLX
 - Catalog page: https://awesome-llm.su/en/projects/raullenchai/Rapid-MLX
 - Description: Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.
-- Metadata: stars: 4,290 · forks: 447 · open issues: 23 · language: Python · license: Apache-2.0
+- Metadata: stars: 4,291 · forks: 447 · open issues: 22 · language: Python · license: Apache-2.0
 - Topics: anthropic-api, apple-silicon, claude-code, coding-agents, continuous-batching, inference-server, llm-inference, llm-server, lm-studio-alternative, local-ai, local-llm, macos, mcp, mlx, mlx-lm, ollama-alternative, omlx-alternative, openai-compatible, speculative-decoding, tool-calling
 - Latest release: v1.2.3 (https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.2.3)
 - Dates: created: 2026-02-25 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3741,7 +3741,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/iamajmeena/neonclipping
 - Catalog page: https://awesome-llm.su/en/projects/iamajmeena/neonclipping
 - Description: Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
-- Metadata: stars: 3,769 · forks: 279 · open issues: 99 · language: Python · license: AGPL-3.0
+- Metadata: stars: 3,775 · forks: 279 · open issues: 99 · language: Python · license: AGPL-3.0
 - Topics: ai-video-clipper, clipping, faster-whisper, ffmpeg, gameplay-clipper, local-llm, ollama, open-source-video-editor, opusclip-alternative, shorts, twitch-clips, vertical-video, video, whisper, youtube-shorts-generator, yt-dlp
 - Latest release: v1.1.0 (https://github.com/iamajmeena/neonclipping/releases/tag/v1.1.0)
 - Dates: created: 2026-11-19 · pushed: 2026-12-06 · synced: 2026-12-24
@@ -3751,7 +3751,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/edison7009/EchoBird
 - Catalog page: https://awesome-llm.su/en/projects/edison7009/EchoBird
 - Description: All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and quotas, smart model routing with auto-failover, voice input, and run local LLMs. Bonus: a Token Pet that grows as you use AI.
-- Metadata: stars: 3,639 · forks: 410 · open issues: 405 · language: TypeScript · license: MIT
+- Metadata: stars: 3,639 · forks: 411 · open issues: 405 · language: TypeScript · license: MIT
 - Topics: agent, agentic-ai, agents, ai-assistants, ai-tools, all-in-one, chatgpt, claude-code, codex-cli, deepseek-harness-plugin, dsh-plugins, kimi-code, openclaw, opencode, rust, zcode
 - Latest release: v6.5.8 (https://github.com/edison7009/EchoBird/releases/tag/v6.5.8)
 - Dates: created: 2026-02-15 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3761,7 +3761,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant
 - Catalog page: https://awesome-llm.su/en/projects/Natively-AI-assistant/natively-cluely-ai-assistant
 - Description: Natively: open-source real-time AI meeting assistant, interview copilot and note taker for Mac and Windows. No bot in the call. Free with your own API keys (BYOK) or local models. Best alternative to Cluely, Final Round AI, Interview Coder, Parakeet AI, LockedIn AI, Verve AI, Sensei AI, Granola, Otter, Fathom, Fireflies, Jamie, Krisp and Hedy AI.
-- Metadata: stars: 3,586 · forks: 761 · open issues: 96 · language: JavaScript · license: Other
+- Metadata: stars: 3,586 · forks: 762 · open issues: 96 · language: JavaScript · license: Other
 - Topics: ai, ai-agent, ai-assistant, ai-tools, cheating, claude-code, claude-skills, cluely, cluely-alternative, final-round-ai, interview, interview-assistant, interview-coder-alternative, interview-copilot, interviewcoder, llm, meeting-assistant, note-taking, open-source, parakeet-ai-alternative
 - Latest release: v3.3.1 (https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant/releases/tag/v3.3.1)
 - Dates: created: 2026-01-27 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3771,7 +3771,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/aoci-spec/aoci-code
 - Catalog page: https://awesome-llm.su/en/projects/aoci-spec/aoci-code
 - Description: A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
-- Metadata: stars: 3,409 · forks: 305 · open issues: 22 · language: Go · license: Other
+- Metadata: stars: 3,410 · forks: 305 · open issues: 22 · language: Go · license: Other
 - Topics: agent-memory, agents-md, ai-coding, ai-context, claude-code, code-indexing, code-intelligence, codex, coding-agent, context-engineering, cursor, database-schema, golang, llm, local-first, mcp, mcp-server, model-context-protocol, opencode, repo-map
 - Latest release: v0.2.6 (https://github.com/aoci-spec/aoci-code/releases/tag/v0.2.6)
 - Dates: created: 2026-08-08 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -3801,7 +3801,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/ddalcu/mlx-serve
 - Catalog page: https://awesome-llm.su/en/projects/ddalcu/mlx-serve
 - Description: Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.
-- Metadata: stars: 2,965 · forks: 340 · open issues: 87 · language: Zig · license: Other
+- Metadata: stars: 2,969 · forks: 340 · open issues: 88 · language: Zig · license: Other
 - Topics: agent, anthropic-api, apple-silicon, claude-code, deepseek-v4, diffusion, gguf, image-generation, inference, llm, local-llm, macos, macos-app, mlx, openai-api, tool-calling, video-generation, voice-agent, voice-cloning, zig
 - Latest release: v26.12.6 (https://github.com/ddalcu/mlx-serve/releases/tag/v26.12.6)
 - Dates: created: 2026-02-17 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3817,7 +3817,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/langfuse/langfuse
 - Catalog page: https://awesome-llm.su/en/projects/langfuse/langfuse
 - Description: 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.
-- Metadata: stars: 38,996 · forks: 4,522 · open issues: 1,477 · language: TypeScript · license: Other
+- Metadata: stars: 39,001 · forks: 4,522 · open issues: 1,481 · language: TypeScript · license: Other
 - Topics: ai-gateway, analytics, evaluation, gateway, langchain, large-language-models, llama-index, llm, llm-evaluation, llm-gateway, llm-observability, llmops, monitoring, observability, open-source, openai, playground, prompt-engineering, prompt-management, self-hosted
 - Latest release: v4.104.0 (https://github.com/langfuse/langfuse/releases/tag/v4.104.0)
 - Dates: created: 2023-05-18 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3827,7 +3827,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/mlflow/mlflow
 - Catalog page: https://awesome-llm.su/en/projects/mlflow/mlflow
 - Description: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.
-- Metadata: stars: 29,686 · forks: 6,811 · open issues: 1,289 · language: Python · license: Apache-2.0
+- Metadata: stars: 29,841 · forks: 6,815 · open issues: 1,292 · language: Python · license: Apache-2.0
 - Topics: agentops, agents, ai, ai-governance, apache-spark, evaluation, langchain, llm-evaluation, llm-observability, llmops, machine-learning, mlflow, mlops, model-management, observability, open-source, openai, prompt-engineering, self-hosted, tracing
 - Latest release: v3.19.0 (https://github.com/mlflow/mlflow/releases/tag/v3.19.0)
 - Dates: created: 2018-06-05 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3837,7 +3837,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/promptfoo/promptfoo
 - Catalog page: https://awesome-llm.su/en/projects/promptfoo/promptfoo
 - Description: Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.
-- Metadata: stars: 28,782 · forks: 3,122 · open issues: 1,259 · language: TypeScript · license: MIT
+- Metadata: stars: 28,788 · forks: 3,123 · open issues: 1,260 · language: TypeScript · license: MIT
 - Topics: ci, ci-cd, cicd, evaluation, evaluation-framework, llm, llm-eval, llm-evaluation, llm-evaluation-framework, llmops, pentesting, prompt-engineering, prompt-testing, prompts, rag, red-teaming, testing, vulnerability-scanners
 - Latest release: 0.128.0 (https://github.com/promptfoo/promptfoo/releases/tag/0.128.0)
 - Dates: created: 2023-04-28 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3847,7 +3847,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/comet-ml/opik
 - Catalog page: https://awesome-llm.su/en/projects/comet-ml/opik
 - Description: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
-- Metadata: stars: 23,704 · forks: 2,082 · open issues: 186 · language: Java · license: Apache-2.0
+- Metadata: stars: 23,708 · forks: 2,083 · open issues: 188 · language: Java · license: Apache-2.0
 - Topics: evaluation, langchain, llama-index, llm, llm-evaluation, llm-observability, llmops, open-source, openai, playground, prompt-engineering
 - Latest release: 2.5.15 (https://github.com/comet-ml/opik/releases/tag/2.5.15)
 - Dates: created: 2023-05-10 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3867,7 +3867,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/confident-ai/deepeval
 - Catalog page: https://awesome-llm.su/en/projects/confident-ai/deepeval
 - Description: The LLM Evaluation Framework
-- Metadata: stars: 20,446 · forks: 2,531 · open issues: 1,251 · language: Python · license: Apache-2.0
+- Metadata: stars: 20,448 · forks: 2,533 · open issues: 1,253 · language: Python · license: Apache-2.0
 - Topics: evaluation-framework, evaluation-metrics, llm-evaluation, llm-evaluation-framework, llm-evaluation-metrics, python
 - Latest release: python-v4.2.4 (https://github.com/confident-ai/deepeval/releases/tag/python-v4.2.4)
 - Dates: created: 2023-08-10 · pushed: 2026-12-21 · synced: 2026-12-24
@@ -3877,7 +3877,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/openai/evals
 - Catalog page: https://awesome-llm.su/en/projects/openai/evals
 - Description: Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.
-- Metadata: stars: 19,993 · forks: 3,155 · open issues: 366 · language: Python · license: Other
+- Metadata: stars: 19,995 · forks: 3,156 · open issues: 367 · language: Python · license: Other
 - Latest release: v0.1.1 (https://github.com/openai/evals/releases/tag/v0.1.1)
 - Dates: created: 2023-01-23 · pushed: 2026-12-22 · synced: 2026-12-24
 
@@ -3906,7 +3906,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/Arize-ai/phoenix
 - Catalog page: https://awesome-llm.su/en/projects/Arize-ai/phoenix
 - Description: AI Observability & Evaluation
-- Metadata: stars: 12,781 · forks: 1,437 · open issues: 1,355 · language: Python · license: Other
+- Metadata: stars: 12,785 · forks: 1,437 · open issues: 1,356 · language: Python · license: Other
 - Topics: agents, ai-monitoring, ai-observability, aiengineering, anthropic, datasets, evals, langchain, llamaindex, llm-eval, llm-evaluation, llmops, llms, openai, prompt-engineering, smolagents
 - Latest release: arize-phoenix-v23.3.0 (https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0)
 - Dates: created: 2022-11-09 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -4046,10 +4046,10 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/openlit/openlit
 - Catalog page: https://awesome-llm.su/en/projects/openlit/openlit
 - Description: Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.
-- Metadata: stars: 3,180 · forks: 544 · open issues: 288 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 3,180 · forks: 544 · open issues: 291 · language: TypeScript · license: Apache-2.0
 - Topics: agent-harness, agent-harness-engineering, ai-agents, ai-engineering, ai-observability, claude-code, codex, coding-agent, coding-agents, cursor, genai, gpu-monitoring, llm-evaluation, llm-observability, llmops, observability, open-source, opentelemetry, prompt-management, tracing
-- Latest release: openlit-2.2.0 (https://github.com/openlit/openlit/releases/tag/openlit-2.2.0)
-- Dates: created: 2024-01-23 · pushed: 2026-12-22 · synced: 2026-12-24
+- Latest release: py-1.45.1 (https://github.com/openlit/openlit/releases/tag/py-1.45.1)
+- Dates: created: 2024-01-23 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### ianarawjo/ChainForge
 
@@ -4115,7 +4115,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs
 - Catalog page: https://awesome-llm.su/en/projects/yueliu1999/Awesome-Jailbreak-on-LLMs
 - Description: Awesome-Jailbreak-on-LLMs is a collection of state-of-the-art, novel, exciting jailbreak methods on LLMs. It contains papers, codes, datasets, evaluations, and analyses.
-- Metadata: stars: 2,101 · forks: 256 · open issues: 1 · language: unknown · license: MIT
+- Metadata: stars: 2,101 · forks: 257 · open issues: 1 · language: unknown · license: MIT
 - Topics: ai, jailbreak, llm, llms, privacy, safety, security, vlm, vlms
 - Latest release: none
 - Dates: created: 2024-06-27 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -4125,7 +4125,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/trpc-group/trpc-agent-go
 - Catalog page: https://awesome-llm.su/en/projects/trpc-group/trpc-agent-go
 - Description: A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.
-- Metadata: stars: 1,981 · forks: 354 · open issues: 254 · language: Go · license: Apache-2.0
+- Metadata: stars: 1,983 · forks: 354 · open issues: 254 · language: Go · license: Apache-2.0
 - Topics: a2a, a2a-protocol, ag-ui, agent, agent-framework, ai, ai-agents, evaluation, go, golang, graph-workflows, llm, mcp, model-context-protocol, multi-agent, observability, opentelemetry, rag
 - Latest release: v1.13.0 (https://github.com/trpc-group/trpc-agent-go/releases/tag/v1.13.0)
 - Dates: created: 2025-05-14 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4135,7 +4135,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/VoltAgent/awesome-ai-agent-papers
 - Catalog page: https://awesome-llm.su/en/projects/VoltAgent/awesome-ai-agent-papers
 - Description: A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems.
-- Metadata: stars: 1,951 · forks: 235 · open issues: 7 · language: unknown · license: MIT
+- Metadata: stars: 1,952 · forks: 236 · open issues: 7 · language: unknown · license: MIT
 - Topics: ai-agents, awesome, awesome-list, llm, llm-agents, memory, rag, research-paper
 - Latest release: none
 - Dates: created: 2026-02-10 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -4145,7 +4145,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/vllm-project/guidellm
 - Catalog page: https://awesome-llm.su/en/projects/vllm-project/guidellm
 - Description: Evaluate and Enhance Your LLM Deployments for Real-World Inference Needs
-- Metadata: stars: 1,872 · forks: 325 · open issues: 120 · language: Python · license: Apache-2.0
+- Metadata: stars: 1,873 · forks: 325 · open issues: 120 · language: Python · license: Apache-2.0
 - Latest release: v0.9.0 (https://github.com/vllm-project/guidellm/releases/tag/v0.9.0)
 - Dates: created: 2024-05-29 · pushed: 2026-12-24 · synced: 2026-12-24
 
@@ -4184,7 +4184,7 @@ Category page: https://awesome-llm.su/en/categories/evaluation-observability
 - GitHub: https://github.com/google/adk-js
 - Catalog page: https://awesome-llm.su/en/projects/google/adk-js
 - Description: An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
-- Metadata: stars: 1,555 · forks: 304 · open issues: 197 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 1,560 · forks: 307 · open issues: 197 · language: TypeScript · license: Apache-2.0
 - Topics: agent, agentic, agentic-ai, agents, agents-sdk, ai, ai-agents, aiagentframework, genai, genai-chatbot, llm, llms, multi-agent, multi-agent-systems, multi-agents, multi-agents-collaboration
 - Latest release: integrations-v2.7.0 (https://github.com/google/adk-js/releases/tag/integrations-v2.7.0)
 - Dates: created: 2025-08-14 · pushed: 2026-12-19 · synced: 2026-12-24
@@ -4317,7 +4317,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/BerriAI/litellm
 - Catalog page: https://awesome-llm.su/en/projects/BerriAI/litellm
 - Description: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging \[Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM\]
-- Metadata: stars: 65,630 · forks: 14,345 · open issues: 6,409 · language: Python · license: Other · featured: yes
+- Metadata: stars: 65,642 · forks: 14,350 · open issues: 6,415 · language: Python · license: Other · featured: yes
 - Topics: ai-gateway, anthropic, azure-openai, bedrock, gateway, langchain, litellm, llm, llm-gateway, llmops, mcp-gateway, openai, openai-proxy, rust, rust-ai, vertex-ai
 - Latest release: v1.115.0 (https://github.com/BerriAI/litellm/releases/tag/v1.115.0)
 - Dates: created: 2023-07-27 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4327,10 +4327,10 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/QuantumNous/new-api
 - Catalog page: https://awesome-llm.su/en/projects/QuantumNous/new-api
 - Description: Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
-- Metadata: stars: 54,116 · forks: 13,264 · open issues: 1,325 · language: Go · license: AGPL-3.0
+- Metadata: stars: 54,122 · forks: 13,261 · open issues: 1,325 · language: Go · license: AGPL-3.0
 - Topics: ai-gateway, api-management, claude, deepseek, gemini, llm-gateway, model-routing, newapi, openai, rerank, self-hosted
 - Latest release: v1.0.0-rc.53 (https://github.com/QuantumNous/new-api/releases/tag/v1.0.0-rc.53)
-- Dates: created: 2023-11-10 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2023-11-10 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### casdoor/casdoor
 
@@ -4347,7 +4347,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/Portkey-AI/gateway
 - Catalog page: https://awesome-llm.su/en/projects/Portkey-AI/gateway
 - Description: A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.
-- Metadata: stars: 13,556 · forks: 1,450 · open issues: 404 · language: TypeScript · license: MIT
+- Metadata: stars: 13,557 · forks: 1,451 · open issues: 405 · language: TypeScript · license: MIT
 - Topics: ai-gateway, gateway, generative-ai, hacktoberfest, langchain, llm, llm-gateway, llmops, llms, mcp, mcp-client, mcp-gateway, mcp-servers, model-router, openai
 - Latest release: v1.15.2 (https://github.com/Portkey-AI/gateway/releases/tag/v1.15.2)
 - Dates: created: 2023-08-23 · pushed: 2026-11-20 · synced: 2026-12-24
@@ -4367,7 +4367,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/maximhq/bifrost
 - Catalog page: https://awesome-llm.su/en/projects/maximhq/bifrost
 - Description: Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.
-- Metadata: stars: 10,640 · forks: 1,816 · open issues: 1,893 · language: Go · license: Apache-2.0
+- Metadata: stars: 10,644 · forks: 1,816 · open issues: 1,894 · language: Go · license: Apache-2.0
 - Topics: agent-gateway, ai-gateway, ai-governance, api-gateway, claude-code, coding-agents, failover, gateway, guardrails, llm-cost, llm-gateway, llm-observability, llm-proxy, llm-router, load-balancing, mcp-gateway, model-context-protocol, model-router, openai-compatible, semantic-cache
 - Latest release: ent-v2.9.2-base (https://github.com/maximhq/bifrost/releases/tag/ent-v2.9.2-base)
 - Dates: created: 2025-03-19 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4417,7 +4417,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/vllm-project/semantic-router
 - Catalog page: https://awesome-llm.su/en/projects/vllm-project/semantic-router
 - Description: An open, programmable decision layer for models and compute.
-- Metadata: stars: 6,885 · forks: 1,270 · open issues: 893 · language: Go · license: Apache-2.0
+- Metadata: stars: 6,887 · forks: 1,271 · open issues: 911 · language: Go · license: Apache-2.0
 - Topics: ai-gateway, guardrails, inference, kubernetes, llm, llmrouter, mixture-of-models, pytorch, semantic-router, transformer, vllm
 - Latest release: v0.5.0 (https://github.com/vllm-project/semantic-router/releases/tag/v0.5.0)
 - Dates: created: 2025-08-26 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4427,7 +4427,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/lm-sys/RouteLLM
 - Catalog page: https://awesome-llm.su/en/projects/lm-sys/RouteLLM
 - Description: A framework for serving and evaluating LLM routers - save LLM costs without compromising quality
-- Metadata: stars: 5,798 · forks: 469 · open issues: 43 · language: Python · license: Apache-2.0
+- Metadata: stars: 5,799 · forks: 469 · open issues: 43 · language: Python · license: Apache-2.0
 - Latest release: none
 - Dates: created: 2024-06-03 · pushed: 2024-08-10 · synced: 2026-12-24
 
@@ -4655,7 +4655,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/yolorouter/yolorouter
 - Catalog page: https://awesome-llm.su/en/projects/yolorouter/yolorouter
 - Description: A self-hosted, OpenAI-compatible LLM gateway with multi-provider failover, key rotation, and a built-in admin console.
-- Metadata: stars: 443 · forks: 7 · open issues: 2 · language: Go · license: Apache-2.0
+- Metadata: stars: 444 · forks: 7 · open issues: 2 · language: Go · license: Apache-2.0
 - Topics: ai-gateway, api-key-management, claude-code-proxy, litellm-alternative, literouter, llm-gateway, llm-proxy, llm-router, load-balancing, openai-proxy
 - Latest release: v0.3.2 (https://github.com/yolorouter/yolorouter/releases/tag/v0.3.2)
 - Dates: created: 2026-07-21 · pushed: 2026-12-11 · synced: 2026-12-24
@@ -4665,7 +4665,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/yanstd888/9routerx
 - Catalog page: https://awesome-llm.su/en/projects/yanstd888/9routerx
 - Description: Self-hosted LLM gateway in one Go binary: 416 providers, 248 free models. Use Claude Code, Cursor, Codex & Cline: auto-failover, token saver, reversible compaction, per-key budgets. 9Router / LiteLLM alternative.
-- Metadata: stars: 413 · forks: 209 · open issues: 5 · language: Go · license: MIT
+- Metadata: stars: 413 · forks: 209 · open issues: 3 · language: Go · license: MIT
 - Topics: 9router, ai-agents, ai-gateway, anthropic, claude-code, cline, codex, cursor, free-ai, gemini, golang, litellm-alternative, llm-gateway, llm-router, mcp-server, openai-proxy, openrouter-alternative, prompt-compression, semantic-cache, token-saver
 - Latest release: v1.12.0 (https://github.com/yanstd888/9routerx/releases/tag/v1.12.0)
 - Dates: created: 2026-11-07 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4675,7 +4675,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/tingly-dev/tingly-box
 - Catalog page: https://awesome-llm.su/en/projects/tingly-dev/tingly-box
 - Description: Your Intelligence, Orchestrated. Any Model, Any Agent, Any One.
-- Metadata: stars: 393 · forks: 62 · open issues: 214 · language: Go · license: MPL-2.0
+- Metadata: stars: 394 · forks: 62 · open issues: 214 · language: Go · license: MPL-2.0
 - Topics: claude-code, design, gateway, golang, harness, llm, projects, remote-control
 - Latest release: v2.261214.0 (https://github.com/tingly-dev/tingly-box/releases/tag/v2.261214.0)
 - Dates: created: 2025-11-21 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4735,7 +4735,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/LeenHawk/gproxy
 - Catalog page: https://awesome-llm.su/en/projects/LeenHawk/gproxy
 - Description: gproxy is a Rust-based multi-channel LLM proxy that exposes OpenAI / Claude / Gemini-style APIs through a unified gateway, with a built-in admin console, user/key management, and request/usage auditing.
-- Metadata: stars: 327 · forks: 59 · open issues: 1 · language: Rust · license: AGPL-3.0
+- Metadata: stars: 328 · forks: 59 · open issues: 1 · language: Rust · license: AGPL-3.0
 - Topics: claude, gemini, gpt, llm-proxy
 - Latest release: v4.3.6 (https://github.com/LeenHawk/gproxy/releases/tag/v4.3.6)
 - Dates: created: 2026-02-01 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -4801,17 +4801,17 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/f/prompts.chat
 - Catalog page: https://awesome-llm.su/en/projects/f/prompts.chat
 - Description: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-- Metadata: stars: 180,728 · forks: 22,905 · open issues: 122 · language: MDX · license: Other
+- Metadata: stars: 180,739 · forks: 22,907 · open issues: 123 · language: MDX · license: Other
 - Topics: ai, artificial-intelligence, awesome-list, chatgpt, chatgpt-prompts, claude, gemini, gpt, gpt-4, llm, machine-learning, nextjs, open-source, openai, prompt-engineering, prompts, prompts-chat, typescript
 - Latest release: none
-- Dates: created: 2022-12-05 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2022-12-05 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### headroomlabs-ai/headroom
 
 - GitHub: https://github.com/headroomlabs-ai/headroom
 - Catalog page: https://awesome-llm.su/en/projects/headroomlabs-ai/headroom
 - Description: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
-- Metadata: stars: 82,524 · forks: 6,558 · open issues: 424 · language: Python · license: Apache-2.0
+- Metadata: stars: 82,531 · forks: 6,555 · open issues: 425 · language: Python · license: Apache-2.0
 - Topics: agent, ai, anthropic, claude-code, compression, context-engineering, context-window, cursor, fastapi, langchain, llm, mcp, openai, prompt-engineering, proxy, python, rag, token-optimization, tokens, typescript
 - Latest release: v0.46.0 (https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0)
 - Dates: created: 2026-01-07 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4821,7 +4821,7 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/dair-ai/Prompt-Engineering-Guide
 - Catalog page: https://awesome-llm.su/en/projects/dair-ai/Prompt-Engineering-Guide
 - Description: 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
-- Metadata: stars: 80,989 · forks: 8,841 · open issues: 301 · language: MDX · license: MIT
+- Metadata: stars: 80,990 · forks: 8,839 · open issues: 301 · language: MDX · license: MIT
 - Topics: agent, agents, ai-agents, chatgpt, deep-learning, generative-ai, language-model, llms, openai, prompt-engineering, rag
 - Latest release: none
 - Dates: created: 2022-12-16 · pushed: 2026-03-11 · synced: 2026-12-24
@@ -4831,7 +4831,7 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/linshenkx/prompt-optimizer
 - Catalog page: https://awesome-llm.su/en/projects/linshenkx/prompt-optimizer
 - Description: An AI prompt optimizer for writing better prompts and getting better AI results.
-- Metadata: stars: 44,028 · forks: 4,914 · open issues: 1 · language: TypeScript · license: Other
+- Metadata: stars: 44,036 · forks: 4,915 · open issues: 1 · language: TypeScript · license: Other
 - Topics: ai-prompts, ai-tools, llm, prompt, prompt-engineering, prompt-optimization, prompt-optimizer, prompt-testing, prompt-toolkit, prompt-tuning
 - Latest release: v2.19.4 (https://github.com/linshenkx/prompt-optimizer/releases/tag/v2.19.4)
 - Dates: created: 2025-02-12 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -4841,7 +4841,7 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/stanfordnlp/dspy
 - Catalog page: https://awesome-llm.su/en/projects/stanfordnlp/dspy
 - Description: DSPy: The framework for programming—not prompting—language models
-- Metadata: stars: 39,639 · forks: 3,653 · open issues: 978 · language: Python · license: MIT
+- Metadata: stars: 39,640 · forks: 3,652 · open issues: 978 · language: Python · license: MIT
 - Latest release: 3.5.1 (https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
 - Dates: created: 2023-01-09 · pushed: 2026-12-23 · synced: 2026-12-24
 
@@ -4850,7 +4850,7 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/humanlayer/12-factor-agents
 - Catalog page: https://awesome-llm.su/en/projects/humanlayer/12-factor-agents
 - Description: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
-- Metadata: stars: 27,791 · forks: 2,091 · open issues: 29 · language: TypeScript · license: Other
+- Metadata: stars: 27,792 · forks: 2,090 · open issues: 29 · language: TypeScript · license: Other
 - Topics: 12-factor, 12-factor-agents, agents, ai, context-window, framework, llms, memory, orchestration, prompt-engineering, rag
 - Latest release: none
 - Dates: created: 2025-03-30 · pushed: 2025-09-21 · synced: 2026-12-24
@@ -4879,7 +4879,7 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/dottxt-ai/outlines
 - Catalog page: https://awesome-llm.su/en/projects/dottxt-ai/outlines
 - Description: Structured Outputs
-- Metadata: stars: 16,066 · forks: 937 · open issues: 228 · language: Python · license: Apache-2.0
+- Metadata: stars: 16,067 · forks: 937 · open issues: 228 · language: Python · license: Apache-2.0
 - Topics: cfg, generative-ai, json, llms, prompt-engineering, regex, structured-generation, symbolic-ai
 - Latest release: 1.3.3 (https://github.com/dottxt-ai/outlines/releases/tag/1.3.3)
 - Dates: created: 2023-03-17 · pushed: 2026-12-01 · synced: 2026-12-24
@@ -4919,7 +4919,7 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - GitHub: https://github.com/gepa-ai/gepa
 - Catalog page: https://awesome-llm.su/en/projects/gepa-ai/gepa
 - Description: Optimize prompts, code, and more with AI-powered Reflective Optimization
-- Metadata: stars: 7,951 · forks: 680 · open issues: 215 · language: Jupyter Notebook · license: MIT
+- Metadata: stars: 7,953 · forks: 679 · open issues: 215 · language: Jupyter Notebook · license: MIT
 - Topics: agent-skills, coding-agent, discovery, distributed-evolutionary-algorithms, evolutionary-algorithms, genetic-algorithm, harness, harness-ai, harness-engineering, iterative-methods, iterative-refinement, llm-agents, llm-evaluation, optimization, optimization-algorithms, optimizer, prompt-engineering, prompt-optimization
 - Latest release: v0.1.4 (https://github.com/gepa-ai/gepa/releases/tag/v0.1.4)
 - Dates: created: 2025-08-05 · pushed: 2026-12-14 · synced: 2026-12-24
@@ -5114,6 +5114,16 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - Latest release: none
 - Dates: created: 2026-12-09 · pushed: 2026-12-15 · synced: 2026-12-24
 
+### komarov-brian52/helicone
+
+- GitHub: https://github.com/komarov-brian52/helicone
+- Catalog page: https://awesome-llm.su/en/projects/komarov-brian52/helicone
+- Description: Helicone gives engineering teams an observability layer for LLM applications, with request logging and prompt tracing to monitor model traffic. Runs as a Windows proxy.
+- Metadata: stars: 114 · forks: 0 · open issues: 0 · language: Rust · license: Other
+- Topics: analytics, evaluation, gpt, helicone, helicone-alternative, helicone-comparison, helicone-desktop, helicone-features, helicone-pc, helicone-portable, helicone-premium, helicone-review, helicone-tutorial, helicone-ultimate, helicone-windows, langchain, llama-index, playground, self-hosted, ycombinator
+- Latest release: none
+- Dates: created: 2026-12-22 · pushed: 2026-12-23 · synced: 2026-12-24
+
 ### 8hjkkwikl8/ai-portfolio
 
 - GitHub: https://github.com/8hjkkwikl8/ai-portfolio
@@ -5141,16 +5151,6 @@ Category page: https://awesome-llm.su/en/categories/prompt-orchestration
 - Description: Freeplay AI; prompt evaluation and debugging platform for LLM apps; regression test suites, human review workflows and trace-based session analysis. AI product and engineering teams.
 - Metadata: stars: 100 · forks: 0 · open issues: 0 · language: Rust · license: Other
 - Topics: custom-firmware, freeplay, freeplay-ai, freeplay-ai-desktop, freeplay-ai-pc, freeplay-ai-plugin, freeplay-ai-pro, freeplay-ai-review, freeplay-ai-tutorial, freeplay-ai-windows, freeplay-ai-windows-11, game-server, images, ios, mac, polyend, rocket-league, srcds, streaming, synthesizer
-- Latest release: none
-- Dates: created: 2026-12-22 · pushed: 2026-12-23 · synced: 2026-12-24
-
-### komarov-brian52/helicone
-
-- GitHub: https://github.com/komarov-brian52/helicone
-- Catalog page: https://awesome-llm.su/en/projects/komarov-brian52/helicone
-- Description: Helicone gives engineering teams an observability layer for LLM applications, with request logging and prompt tracing to monitor model traffic. Runs as a Windows proxy.
-- Metadata: stars: 100 · forks: 0 · open issues: 0 · language: Rust · license: Other
-- Topics: analytics, evaluation, gpt, helicone, helicone-alternative, helicone-comparison, helicone-desktop, helicone-features, helicone-pc, helicone-portable, helicone-premium, helicone-review, helicone-tutorial, helicone-ultimate, helicone-windows, langchain, llama-index, playground, self-hosted, ycombinator
 - Latest release: none
 - Dates: created: 2026-12-22 · pushed: 2026-12-23 · synced: 2026-12-24
 
@@ -5195,7 +5195,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/n8n-io/n8n
 - Catalog page: https://awesome-llm.su/en/projects/n8n-io/n8n
 - Description: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-- Metadata: stars: 215,224 · forks: 61,970 · open issues: 1,167 · language: TypeScript · license: Other
+- Metadata: stars: 215,270 · forks: 61,975 · open issues: 1,169 · language: TypeScript · license: Other
 - Topics: ai, apis, automation, cli, data-flow, development, integration-framework, integrations, ipaas, low-code, low-code-platform, mcp, mcp-client, mcp-server, n8n, no-code, self-hosted, typescript, workflow, workflow-automation
 - Latest release: n8n@3.7.5 (https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5)
 - Dates: created: 2019-06-22 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5205,7 +5205,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/langgenius/dify
 - Catalog page: https://awesome-llm.su/en/projects/langgenius/dify
 - Description: Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.
-- Metadata: stars: 163,615 · forks: 25,954 · open issues: 1,722 · language: Python · license: Other · featured: yes
+- Metadata: stars: 163,623 · forks: 25,955 · open issues: 1,722 · language: Python · license: Other · featured: yes
 - Topics: agent, agentic-ai, agentic-framework, agentic-workflow, ai, automation, claude, deepseek, genai, gpt, llm, low-code, mcp, nextjs, no-code, openai, python, skills, workflow
 - Latest release: 1.21.0 (https://github.com/langgenius/dify/releases/tag/1.21.0)
 - Dates: created: 2023-04-12 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5215,7 +5215,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/langflow-ai/langflow
 - Catalog page: https://awesome-llm.su/en/projects/langflow-ai/langflow
 - Description: Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
-- Metadata: stars: 157,463 · forks: 10,538 · open issues: 1,578 · language: Python · license: MIT
+- Metadata: stars: 157,464 · forks: 10,535 · open issues: 1,578 · language: Python · license: MIT
 - Topics: agents, chatgpt, generative-ai, large-language-models, multiagent, react-flow
 - Latest release: v1.14.1 (https://github.com/langflow-ai/langflow/releases/tag/v1.14.1)
 - Dates: created: 2023-02-08 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5225,7 +5225,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/ToolJet/ToolJet
 - Catalog page: https://awesome-llm.su/en/projects/ToolJet/ToolJet
 - Description: Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀
-- Metadata: stars: 41,406 · forks: 5,534 · open issues: 1,007 · language: HTML · license: AGPL-3.0
+- Metadata: stars: 41,407 · forks: 5,532 · open issues: 1,009 · language: HTML · license: AGPL-3.0
 - Topics: ai-app-builder, docker, internal-applications, internal-project, internal-tool, internal-tools, javascript, kubernetes, low-code, low-code-development-platform, low-code-framework, no-code, nodejs, reactjs, self-hosted, typescript, web-development-tools, workflow-automation
 - Latest release: v4.0.17-lts (https://github.com/ToolJet/ToolJet/releases/tag/v4.0.17-lts)
 - Dates: created: 2021-03-30 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5235,7 +5235,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/Budibase/budibase
 - Catalog page: https://awesome-llm.su/en/projects/Budibase/budibase
 - Description: AI agents, automations and apps that run your operations. Model agnostic.
-- Metadata: stars: 28,488 · forks: 2,244 · open issues: 322 · language: TypeScript · license: Other
+- Metadata: stars: 28,488 · forks: 2,243 · open issues: 322 · language: TypeScript · license: Other
 - Topics: ai-agents, ai-agents-automation, ai-app-builder-free, ai-applications, case-management, crud-app, data-apps, enterprise-solutions, internal-tools, it-workflows, low-code, no-code-platform, open-source, process-automation, requests, service-management, sql-gui, workflow-apps, workflow-automation, workflow-engine
 - Latest release: v4.6.0 (https://github.com/Budibase/budibase/releases/tag/v4.6.0)
 - Dates: created: 2019-06-07 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -5245,17 +5245,17 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/activepieces/activepieces
 - Catalog page: https://awesome-llm.su/en/projects/activepieces/activepieces
 - Description: AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
-- Metadata: stars: 26,273 · forks: 4,734 · open issues: 1,026 · language: TypeScript · license: Other
+- Metadata: stars: 26,274 · forks: 4,734 · open issues: 1,024 · language: TypeScript · license: Other
 - Topics: ai-agent, ai-agent-tools, ai-agents, ai-agents-framework, mcp, mcp-server, mcp-tools, mcps, n8n-alternative, no-code-automation, workflow, workflow-automation, workflows
 - Latest release: 0.95.0 (https://github.com/activepieces/activepieces/releases/tag/0.95.0)
-- Dates: created: 2022-12-03 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2022-12-03 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### nocobase/nocobase
 
 - GitHub: https://github.com/nocobase/nocobase
 - Catalog page: https://awesome-llm.su/en/projects/nocobase/nocobase
 - Description: NocoBase is the open-source foundation for building business software with AI. With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
-- Metadata: stars: 25,364 · forks: 3,004 · open issues: 297 · language: TypeScript · license: Other
+- Metadata: stars: 25,367 · forks: 3,004 · open issues: 304 · language: TypeScript · license: Other
 - Topics: admin-dashboard, agent-harness, agent-orchestration, ai-governance, ai-tools, coding-agent, crm, deepseek-harness, dsh, dsh-plugin, internal-tools, low-code, multi-agent, no-code, opencode, project-management, vibe-coding, workflow-automation, workflow-engine, workflows
 - Latest release: v2.2.53 (https://github.com/nocobase/nocobase/releases/tag/v2.2.53)
 - Dates: created: 2020-10-24 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5275,7 +5275,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/coze-dev/coze-studio
 - Catalog page: https://awesome-llm.su/en/projects/coze-dev/coze-studio
 - Description: An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.
-- Metadata: stars: 21,866 · forks: 3,146 · open issues: 584 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 21,867 · forks: 3,145 · open issues: 584 · language: TypeScript · license: Apache-2.0
 - Topics: agent, agent-platform, ai-plugins, chatbot, chatbot-framework, coze, coze-platform, generative-ai, go, kouzi, low-code-ai, multimodel-ai, no-code, rag, studio, typescript, workflow
 - Latest release: v0.5.1 (https://github.com/coze-dev/coze-studio/releases/tag/v0.5.1)
 - Dates: created: 2025-06-26 · pushed: 2026-07-29 · synced: 2026-12-24
@@ -5285,7 +5285,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/triggerdotdev/trigger.dev
 - Catalog page: https://awesome-llm.su/en/projects/triggerdotdev/trigger.dev
 - Description: Trigger.dev – build and deploy durable AI agents and workflows
-- Metadata: stars: 17,010 · forks: 1,582 · open issues: 311 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 17,011 · forks: 1,584 · open issues: 311 · language: TypeScript · license: Apache-2.0
 - Topics: ai, ai-agent-framework, ai-agents, automation, background-jobs, mcp, mcp-server, nextjs, orchestration, scheduler, serverless, workflow-automation, workflows
 - Latest release: v4.9.10 (https://github.com/triggerdotdev/trigger.dev/releases/tag/v4.9.10)
 - Dates: created: 2022-11-30 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -5295,7 +5295,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/bytedance/flowgram.ai
 - Catalog page: https://awesome-llm.su/en/projects/bytedance/flowgram.ai
 - Description: FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
-- Metadata: stars: 8,661 · forks: 804 · open issues: 124 · language: TypeScript · license: MIT
+- Metadata: stars: 8,662 · forks: 804 · open issues: 124 · language: TypeScript · license: MIT
 - Topics: ai, automation, coze, data-flow, diagram, flow, flowchart, graph, integration-framework, javascript, no-code, node-based-ui, react, typescript, typescript-library, visualization, workflow, workflow-automation
 - Latest release: v1.0.16 (https://github.com/bytedance/flowgram.ai/releases/tag/v1.0.16)
 - Dates: created: 2025-02-17 · pushed: 2026-12-15 · synced: 2026-12-24
@@ -5595,7 +5595,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/hajdu-patrik/trirouter
 - Catalog page: https://awesome-llm.su/en/projects/hajdu-patrik/trirouter
 - Description: AI-powered multi-model workspace and routing system for Claude, Codex and other LLM agents. Provides intelligent prompt routing, agent orchestration, evaluation workflows, CLI integrations, MCP tooling and developer productivity automation.
-- Metadata: stars: 128 · forks: 0 · open issues: 1 · language: Python · license: Other
+- Metadata: stars: 127 · forks: 0 · open issues: 1 · language: Python · license: Other
 - Topics: ai, ai-agents, antigravity, chatgpt, claude, claude-code, codex, gemini
 - Latest release: none
 - Dates: created: 2026-09-23 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -5645,7 +5645,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/generalbots/generalbots
 - Catalog page: https://awesome-llm.su/en/projects/generalbots/generalbots
 - Description: Multi-agent AI platform for autonomous agents, agentic AI orchestration and LLM workflow automation. 80 self-hosted apps - Chat, CRM, Mail, Drive, Calendar, Advanced RAG. Open source, built in Rust.
-- Metadata: stars: 109 · forks: 50 · open issues: 251 · language: Rust · license: MIT
+- Metadata: stars: 109 · forks: 50 · open issues: 216 · language: Rust · license: MIT
 - Topics: agentic-ai, ai-agents, ai-orchestration, ai-platform, autonomous-agents, bots, chatbot, crm, enterprise-ai, general-bots, graph-rag, llm, llm-orchestration, mcp, multi-agent, open-source, rag, rust, self-hosted, whatsapp
 - Latest release: gblite-v1.1.0 (https://github.com/generalbots/generalbots/releases/tag/gblite-v1.1.0)
 - Dates: created: 2018-04-16 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5665,7 +5665,7 @@ Category page: https://awesome-llm.su/en/categories/workflow-automation
 - GitHub: https://github.com/nika-open/nika
 - Catalog page: https://awesome-llm.su/en/projects/nika-open/nika
 - Description: Intent as Code: say what you want done, keep it as a file. Checked before it runs, run with the model you choose, proven afterwards. Rust engine, CLI/TUI and TypeScript SDK. AGPL-3.0 🦋
-- Metadata: stars: 104 · forks: 7 · open issues: 252 · language: Rust · license: Apache-2.0
+- Metadata: stars: 104 · forks: 7 · open issues: 254 · language: Rust · license: Apache-2.0
 - Topics: agents, ai, ai-agents, ai-workflows, automation, cli, dag, developer-tools, devops, llm, local-ai, mcp, ollama, rust, self-hosted, structured-output, workflow, workflow-automation, workflow-engine, yaml
 - Latest release: v0.129.0 (https://github.com/nika-open/nika/releases/tag/v0.129.0)
 - Dates: created: 2026-01-02 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -5741,7 +5741,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/openai/codex
 - Catalog page: https://awesome-llm.su/en/projects/openai/codex
 - Description: Coding agent that runs in your terminal
-- Metadata: stars: 139,811 · forks: 22,147 · open issues: 30,758 · language: Rust · license: Apache-2.0
+- Metadata: stars: 139,841 · forks: 22,149 · open issues: 30,787 · language: Rust · license: Apache-2.0
 - Latest release: rust-v0.180.0 (https://github.com/openai/codex/releases/tag/rust-v0.180.0)
 - Dates: created: 2025-04-13 · pushed: 2026-12-24 · synced: 2026-12-24
 
@@ -5799,7 +5799,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/google-gemini/gemini-cli
 - Catalog page: https://awesome-llm.su/en/projects/google-gemini/gemini-cli
 - Description: An open-source AI agent that brings the power of Gemini directly into your terminal.
-- Metadata: stars: 110,218 · forks: 15,203 · open issues: 910 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 110,218 · forks: 15,202 · open issues: 911 · language: TypeScript · license: Apache-2.0
 - Topics: ai, ai-agents, cli, gemini, gemini-api, mcp-client, mcp-server
 - Latest release: v0.74.1 (https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1)
 - Dates: created: 2025-04-17 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5839,7 +5839,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/cline/cline
 - Catalog page: https://awesome-llm.su/en/projects/cline/cline
 - Description: Autonomous coding agent as an SDK, IDE extension, or CLI assistant.
-- Metadata: stars: 72,326 · forks: 8,226 · open issues: 1,927 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 72,326 · forks: 8,227 · open issues: 1,928 · language: TypeScript · license: Apache-2.0
 - Latest release: v4.1.30 (https://github.com/cline/cline/releases/tag/v4.1.30)
 - Dates: created: 2024-07-06 · pushed: 2026-12-23 · synced: 2026-12-24
 
@@ -5848,7 +5848,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/openinterpreter/openinterpreter
 - Catalog page: https://awesome-llm.su/en/projects/openinterpreter/openinterpreter
 - Description: A coding agent for open models like Kimi K3.1 and GLM 5.3
-- Metadata: stars: 69,124 · forks: 5,959 · open issues: 39 · language: Rust · license: Apache-2.0
+- Metadata: stars: 69,123 · forks: 5,958 · open issues: 39 · language: Rust · license: Apache-2.0
 - Topics: acp, coding-agent, deepseek, kimi, python, qwen, rust
 - Latest release: rust-v0.0.71 (https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71)
 - Dates: created: 2023-07-14 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -5858,7 +5858,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/aaif-goose/goose
 - Catalog page: https://awesome-llm.su/en/projects/aaif-goose/goose
 - Description: an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-- Metadata: stars: 58,150 · forks: 6,836 · open issues: 671 · language: Rust · license: Apache-2.0
+- Metadata: stars: 58,157 · forks: 6,836 · open issues: 672 · language: Rust · license: Apache-2.0
 - Topics: acp, ai, ai-agents, mcp
 - Latest release: v1.64.0 (https://github.com/aaif-goose/goose/releases/tag/v1.64.0)
 - Dates: created: 2024-08-23 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5878,7 +5878,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/Aider-AI/aider
 - Catalog page: https://awesome-llm.su/en/projects/Aider-AI/aider
 - Description: aider is AI pair programming in your terminal
-- Metadata: stars: 50,584 · forks: 5,204 · open issues: 2,081 · language: Python · license: Apache-2.0 · featured: yes
+- Metadata: stars: 50,586 · forks: 5,204 · open issues: 2,081 · language: Python · license: Apache-2.0 · featured: yes
 - Topics: anthropic, chatgpt, claude-3, cli, command-line, gemini, gpt-3, gpt-35-turbo, gpt-4, gpt-4o, llama, openai, sonnet
 - Latest release: v0.86.0 (https://github.com/Aider-AI/aider/releases/tag/v0.86.0)
 - Dates: created: 2023-05-09 · pushed: 2026-05-22 · synced: 2026-12-24
@@ -5918,7 +5918,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/codewhale-hq/Codewhale
 - Catalog page: https://awesome-llm.su/en/projects/codewhale-hq/Codewhale
 - Description: Open-source agent for terminal, web, and desktop. Contributions always welcome!
-- Metadata: stars: 41,312 · forks: 3,609 · open issues: 123 · language: Rust · license: MIT
+- Metadata: stars: 41,313 · forks: 3,611 · open issues: 116 · language: Rust · license: MIT
 - Topics: agent-client-protocol, agent-orchestration, ai-agent, ai-coding, cli, coding-agent, deepseek, developer-tools, llm, local-llm, mcp, multi-agent, ollama, open-source, openai-compatible, rust, terminal, tui
 - Latest release: v0.10.5 (https://github.com/codewhale-hq/Codewhale/releases/tag/v0.10.5)
 - Dates: created: 2026-01-19 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5938,10 +5938,10 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/continuedev/continue
 - Catalog page: https://awesome-llm.su/en/projects/continuedev/continue
 - Description: open-source coding agent
-- Metadata: stars: 36,726 · forks: 5,650 · open issues: 904 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 36,727 · forks: 5,651 · open issues: 904 · language: TypeScript · license: Apache-2.0
 - Topics: agent, ai, cli, developer-tools, open-source
 - Latest release: v2.0.0-vscode (https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode)
-- Dates: created: 2023-05-24 · pushed: 2026-12-20 · synced: 2026-12-24
+- Dates: created: 2023-05-24 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### AgriciDaniel/claude-seo
 
@@ -5968,7 +5968,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/QwenLM/qwen-code
 - Catalog page: https://awesome-llm.su/en/projects/QwenLM/qwen-code
 - Description: Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
-- Metadata: stars: 31,547 · forks: 3,657 · open issues: 2,667 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 31,549 · forks: 3,657 · open issues: 2,661 · language: TypeScript · license: Apache-2.0
 - Topics: agentic, ai, ai-agent, ai-coding, cli, coding-agent, developer-tools, llm, mcp, qwen, terminal, typescript
 - Latest release: sdk-typescript-v0.1.60 (https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.60)
 - Dates: created: 2025-06-26 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5978,7 +5978,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/nanocoai/nanoclaw
 - Catalog page: https://awesome-llm.su/en/projects/nanocoai/nanoclaw
 - Description: Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
-- Metadata: stars: 31,350 · forks: 12,529 · open issues: 1,075 · language: TypeScript · license: MIT
+- Metadata: stars: 31,349 · forks: 12,529 · open issues: 1,075 · language: TypeScript · license: MIT
 - Topics: ai-agents, ai-assistant, claude-code, claude-skills, codex, cursor, docker, openclaw, opencode, self-hosted
 - Latest release: v2026.11.0 (https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0)
 - Dates: created: 2026-01-31 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -5988,7 +5988,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/rohitg00/agentmemory
 - Catalog page: https://awesome-llm.su/en/projects/rohitg00/agentmemory
 - Description: #1 Persistent memory for AI coding agents based on real-world benchmarks
-- Metadata: stars: 31,071 · forks: 2,788 · open issues: 292 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 31,080 · forks: 2,788 · open issues: 292 · language: TypeScript · license: Apache-2.0
 - Topics: agentmemory, agents, ai, claude, claudecode, codex, copilot, cursor, dsh-plugin, genai, harness, hermes, memory, omp, openclaw, opencode, orca-plugin, pi, rex-plugin
 - Latest release: v0.9.40 (https://github.com/rohitg00/agentmemory/releases/tag/v0.9.40)
 - Dates: created: 2026-02-25 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -5998,7 +5998,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/charmbracelet/crush
 - Catalog page: https://awesome-llm.su/en/projects/charmbracelet/crush
 - Description: Glamourous agentic coding for all 💘
-- Metadata: stars: 29,831 · forks: 2,445 · open issues: 623 · language: Go · license: Other
+- Metadata: stars: 29,832 · forks: 2,444 · open issues: 623 · language: Go · license: Other
 - Topics: agentic-ai, ai, llms, ravishing
 - Latest release: v1.1.0 (https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
 - Dates: created: 2025-05-21 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -6008,7 +6008,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/manaflow-ai/cmux
 - Catalog page: https://awesome-llm.su/en/projects/manaflow-ai/cmux
 - Description: Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
-- Metadata: stars: 29,298 · forks: 2,779 · open issues: 16,272 · language: Swift · license: Other
+- Metadata: stars: 29,302 · forks: 2,780 · open issues: 16,295 · language: Swift · license: Other
 - Topics: amp, claude-code, cli, codex, coding-agents, gemini, ghostty, macos, multiplexer, multitasking, opencode, organization, parallel-agents, programmability, terminal, terminal-multiplexer, tmux, workspace-manager
 - Latest release: v0.65.2.2 (https://github.com/manaflow-ai/cmux/releases/tag/v0.65.2.2)
 - Dates: created: 2026-01-28 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -6018,7 +6018,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/onlook-dev/onlook
 - Catalog page: https://awesome-llm.su/en/projects/onlook-dev/onlook
 - Description: The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.
-- Metadata: stars: 28,586 · forks: 2,259 · open issues: 59 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 28,590 · forks: 2,259 · open issues: 59 · language: TypeScript · license: Apache-2.0
 - Topics: ai, astryx, claude-code, codex, cursor, design, design-system, design-to-code, design-tool, figma, frontend, ide, react, styled-components, typescript, ui, vibe-coding, vibecoding, visual-engineering
 - Latest release: v2.0.2 (https://github.com/onlook-dev/onlook/releases/tag/v2.0.2)
 - Dates: created: 2024-06-25 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -6028,7 +6028,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/Kilo-Org/kilocode
 - Catalog page: https://awesome-llm.su/en/projects/Kilo-Org/kilocode
 - Description: Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
-- Metadata: stars: 28,396 · forks: 3,495 · open issues: 1,215 · language: TypeScript · license: MIT
+- Metadata: stars: 28,398 · forks: 3,495 · open issues: 1,212 · language: TypeScript · license: MIT
 - Topics: ai, ai-age, ai-coding, ai-developer-tools, chatgpt, claude, cli, gemini, jetbrains, sonnet, vscode, vscode-extension
 - Latest release: v7.11.3 (https://github.com/Kilo-Org/kilocode/releases/tag/v7.11.3)
 - Dates: created: 2025-03-10 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -6038,7 +6038,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/1jehuang/jcode
 - Catalog page: https://awesome-llm.su/en/projects/1jehuang/jcode
 - Description: High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-- Metadata: stars: 23,975 · forks: 2,792 · open issues: 1,257 · language: Rust · license: MIT
+- Metadata: stars: 23,982 · forks: 2,794 · open issues: 1,258 · language: Rust · license: MIT
 - Topics: ai, ai-agent, ai-coding-agent, claude, cli, coding-agent, llm, mcp, openai, rust, terminal, tui
 - Latest release: v1.11.7 (https://github.com/1jehuang/jcode/releases/tag/v1.11.7)
 - Dates: created: 2026-01-05 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -6068,7 +6068,7 @@ Category page: https://awesome-llm.su/en/categories/coding-dev-tools
 - GitHub: https://github.com/jnMetaCode/agency-agents-zh
 - Catalog page: https://awesome-llm.su/en/projects/jnMetaCode/agency-agents-zh
 - Description: 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。
-- Metadata: stars: 22,921 · forks: 3,637 · open issues: 4 · language: Shell · license: MIT
+- Metadata: stars: 22,927 · forks: 3,637 · open issues: 4 · language: Shell · license: MIT
 - Topics: agency-orchestrator, agent-definitions, ai-agents, ai-roles, chinese, claude, claude-code, copilot-agent, cursor-rules, deepseek, hermes-agent, llm, multi-agent, no-code, prompt-engineering, qwen, system-prompt, workbuddy, workflow
 - Latest release: v1.2.6 (https://github.com/jnMetaCode/agency-agents-zh/releases/tag/v1.2.6)
 - Dates: created: 2026-03-06 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -6528,7 +6528,7 @@ Category page: https://awesome-llm.su/en/categories/multimodal-generation
 - GitHub: https://github.com/foxhui/WebAI2API
 - Catalog page: https://awesome-llm.su/en/projects/foxhui/WebAI2API
 - Description: WebAI2API: 基于 Camoufox 的网页 AI 转 API 工具，支持 LMArena/Gemini等，多窗口并发与账号隔离。 | Web AI to OpenAI API via Camoufox. Supports LMArena/Gemini and more, multi-window concurrency & account isolation.
-- Metadata: stars: 1,443 · forks: 359 · open issues: 44 · language: JavaScript · license: MIT
+- Metadata: stars: 1,444 · forks: 359 · open issues: 44 · language: JavaScript · license: MIT
 - Topics: ai-tools, browser-automation, generative-ai, image-generation, openai-api, text-generation, text-to-image, web-scraping
 - Latest release: none
 - Dates: created: 2025-11-23 · pushed: 2026-07-10 · synced: 2026-12-24
@@ -7050,7 +7050,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/buxuku/SmartSub
 - Catalog page: https://awesome-llm.su/en/projects/buxuku/SmartSub
 - Description: 视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.
-- Metadata: stars: 6,415 · forks: 527 · open issues: 85 · language: TypeScript · license: MIT
+- Metadata: stars: 6,417 · forks: 527 · open issues: 85 · language: TypeScript · license: MIT
 - Topics: deepseek, faster-whisper, fireredasr, funasr, ollama, openai, qwen3-asr, sherpa-onnx, subtitle, translate, whisper, whisper-cpp
 - Latest release: v3.13.0 (https://github.com/buxuku/SmartSub/releases/tag/v3.13.0)
 - Dates: created: 2024-05-21 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -7060,7 +7060,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/denizsafak/abogen
 - Catalog page: https://awesome-llm.su/en/projects/denizsafak/abogen
 - Description: Generate audiobooks from EPUBs, PDFs and text with synchronized captions.
-- Metadata: stars: 6,355 · forks: 525 · open issues: 59 · language: Python · license: MIT
+- Metadata: stars: 6,355 · forks: 525 · open issues: 60 · language: Python · license: MIT
 - Topics: audiobook, audiobooks, content-creation, content-creator, ebook, epub, epub-converter, kokoro, kokoro-82m, kokoro-tts, llm, media-generation, narrator, speech-synthesis, subtitles, text-to-audio, text-to-speech, tts, voice-conversion, voice-synthesis
 - Latest release: v1.3.1 (https://github.com/denizsafak/abogen/releases/tag/v1.3.1)
 - Dates: created: 2025-04-24 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -7080,7 +7080,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/liuzhao1225/YouDub-Desktop
 - Catalog page: https://awesome-llm.su/en/projects/liuzhao1225/YouDub-Desktop
 - Description: Open-source AI video localization and dubbing for YouTube/Bilibili: speech recognition, subtitle translation, voice cloning, audio mixing and rendering. 开源 AI 视频翻译配音工具。
-- Metadata: stars: 6,035 · forks: 652 · open issues: 4 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 6,036 · forks: 652 · open issues: 4 · language: TypeScript · license: Apache-2.0
 - Topics: ai-dubbing, ai-video-translation, bilibili, demucs, fastapi, ffmpeg, multilingual-video, nextjs, open-source, python, speech-to-text, subtitle-translation, text-to-speech, video-localization, video-translation, voice-cloning, voxcpm, whisper, youtube, youtube-translator
 - Latest release: v0.1.8 (https://github.com/liuzhao1225/YouDub-Desktop/releases/tag/v0.1.8)
 - Dates: created: 2023-12-26 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -7090,7 +7090,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/remsky/Kokoro-FastAPI
 - Catalog page: https://awesome-llm.su/en/projects/remsky/Kokoro-FastAPI
 - Description: Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI
-- Metadata: stars: 5,830 · forks: 976 · open issues: 33 · language: Python · license: Apache-2.0
+- Metadata: stars: 5,832 · forks: 976 · open issues: 33 · language: Python · license: Apache-2.0
 - Topics: fastapi, kokoro, kokoro-82m, kokoro-tts, multi-speaker-tts, mutilingual-audio, openai-compatible-api, openwebui, pytorch, read-along, realtime-api, sillytavern, ssml, text-to-speech, tts, tts-api, tts-captions, tts-generation, voice-clone-tool, websockets
 - Latest release: v0.10.0 (https://github.com/remsky/Kokoro-FastAPI/releases/tag/v0.10.0)
 - Dates: created: 2024-12-30 · pushed: 2026-12-01 · synced: 2026-12-24
@@ -7110,7 +7110,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/pollinations/pollinations
 - Catalog page: https://awesome-llm.su/en/projects/pollinations/pollinations
 - Description: Your Friendly Open-Source Gen-AI Platform
-- Metadata: stars: 5,397 · forks: 1,300 · open issues: 617 · language: TypeScript · license: MIT
+- Metadata: stars: 5,397 · forks: 1,300 · open issues: 618 · language: TypeScript · license: MIT
 - Topics: ai-agents, ai-api, generative-ai, image-generation, javascript, llm, mcp, open-source, openai-compatible, python, sdk, text-generation, text-to-speech, typescript, video-generation
 - Latest release: news-archive-2026-10-18 (https://github.com/pollinations/pollinations/releases/tag/news-archive-2026-10-18)
 - Dates: created: 2021-04-15 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -7120,7 +7120,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/AhmadHassan-BTed/B
 - Catalog page: https://awesome-llm.su/en/projects/AhmadHassan-BTed/B
 - Description: An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX voice synthesis, active window tracking, and a dynamic floating UI with reactive facial expressions.
-- Metadata: stars: 5,120 · forks: 4 · open issues: 0 · language: Python · license: MIT
+- Metadata: stars: 5,119 · forks: 4 · open issues: 0 · language: Python · license: MIT
 - Topics: ai, ai-agent, ai-companion, artificial-intelligence, autonomous-agent, computer-vision, desktop-assistant, llm, onnx, python, speech-to-text, text-to-speech
 - Latest release: none
 - Dates: created: 2026-05-02 · pushed: 2026-07-07 · synced: 2026-12-24
@@ -7130,7 +7130,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/0xShug0/audio.cpp
 - Catalog page: https://awesome-llm.su/en/projects/0xShug0/audio.cpp
 - Description: An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.
-- Metadata: stars: 5,062 · forks: 669 · open issues: 15 · language: C++ · license: Other
+- Metadata: stars: 5,072 · forks: 671 · open issues: 15 · language: C++ · license: Other
 - Topics: ace-music, ai, amd-gpu, apple-silicon, asr, audio, cpp, ggml, minimax-music3, music-generation, speech-analysis, speech-to-speech, speech-to-text, text-to-speech, tts, voice-ai, voice-cloning, voice-conversion, vulkan, yue2
 - Latest release: v0.9.9 (https://github.com/0xShug0/audio.cpp/releases/tag/v0.9.9)
 - Dates: created: 2026-06-23 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -7140,7 +7140,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/MoonInTheRiver/DiffSinger
 - Catalog page: https://awesome-llm.su/en/projects/MoonInTheRiver/DiffSinger
 - Description: DiffSinger: Singing Voice Synthesis via Shallow Diffusion Mechanism (SVS & TTS); AAAI 2022; Official code
-- Metadata: stars: 4,939 · forks: 836 · open issues: 52 · language: Python · license: MIT
+- Metadata: stars: 4,940 · forks: 836 · open issues: 52 · language: Python · license: MIT
 - Topics: aaai2022, diffusion-model, diffusion-speedup, midi, singing-synthesis, singing-voice, singing-voice-database, singing-voice-synthesis, speech-synthesis, text-to-speech, tts
 - Latest release: pretrain-model (https://github.com/MoonInTheRiver/DiffSinger/releases/tag/pretrain-model)
 - Dates: created: 2021-12-17 · pushed: 2026-07-24 · synced: 2026-12-24
@@ -7180,7 +7180,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/IAHispano/Applio
 - Catalog page: https://awesome-llm.su/en/projects/IAHispano/Applio
 - Description: A simple, high-quality voice conversion tool focused on ease of use and performance.
-- Metadata: stars: 4,225 · forks: 671 · open issues: 29 · language: Python · license: MIT
+- Metadata: stars: 4,224 · forks: 671 · open issues: 29 · language: Python · license: MIT
 - Topics: ai, applio, pytorch, rvc, speech, speech-to-speech, text-to-speech, tts, vc, vits, voice, voice-clone, voice-cloning, voice-conversion
 - Latest release: 3.7.2 (https://github.com/IAHispano/Applio/releases/tag/3.7.2)
 - Dates: created: 2023-08-07 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -7200,7 +7200,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/pnnbao97/VieNeu-TTS
 - Catalog page: https://awesome-llm.su/en/projects/pnnbao97/VieNeu-TTS
 - Description: Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt
-- Metadata: stars: 3,991 · forks: 1,174 · open issues: 7 · language: Python · license: Apache-2.0
+- Metadata: stars: 3,994 · forks: 1,174 · open issues: 7 · language: Python · license: Apache-2.0
 - Topics: deep-learning, on-device-ml, real-time, speech-synthesis, text-to-speech, tts, vietnamese, vietnamese-language
 - Latest release: app-v0.19.8 (https://github.com/pnnbao97/VieNeu-TTS/releases/tag/app-v0.19.8)
 - Dates: created: 2025-10-28 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -7210,7 +7210,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/FluidInference/FluidAudio
 - Catalog page: https://awesome-llm.su/en/projects/FluidInference/FluidAudio
 - Description: Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
-- Metadata: stars: 3,453 · forks: 582 · open issues: 14 · language: Swift · license: Apache-2.0
+- Metadata: stars: 3,454 · forks: 582 · open issues: 14 · language: Swift · license: Apache-2.0
 - Topics: ane, asr, audio, automatic-speech-recognition, avfoundation, coreml, ios, macos, nvidia, parakeet, real-time, speaker-diarization, speaker-embedding, speaker-identification, speaker-recognition, speech-to-text, swift, vad, voice-activity-detection
 - Latest release: v0.18.8 (https://github.com/FluidInference/FluidAudio/releases/tag/v0.18.8)
 - Dates: created: 2025-06-21 · pushed: 2026-12-20 · synced: 2026-12-24
@@ -7220,7 +7220,7 @@ Category page: https://awesome-llm.su/en/categories/voice-audio
 - GitHub: https://github.com/QwenAudio/qwen-audio-agent
 - Catalog page: https://awesome-llm.su/en/projects/QwenAudio/qwen-audio-agent
 - Description: A realtime voice runtime that keeps Agents talking, working, and present. Real-time Voice Runtime for AI Agents
-- Metadata: stars: 3,428 · forks: 384 · open issues: 13 · language: JavaScript · license: Apache-2.0
+- Metadata: stars: 3,429 · forks: 384 · open issues: 13 · language: JavaScript · license: Apache-2.0
 - Topics: acp, agent, agentic-ai, ai-coding, claude-code, codex, developer-tools, opencode, speech-recognition, text-to-speech, voice-agent, voice-ai, voice-chat
 - Latest release: v2.2.0 (https://github.com/QwenAudio/qwen-audio-agent/releases/tag/v2.2.0)
 - Dates: created: 2026-07-27 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -7613,7 +7613,7 @@ Category page: https://awesome-llm.su/en/categories/search-vector-data
 - GitHub: https://github.com/zilliztech/VectorDBBench
 - Catalog page: https://awesome-llm.su/en/projects/zilliztech/VectorDBBench
 - Description: Benchmark for vector databases.
-- Metadata: stars: 1,211 · forks: 470 · open issues: 164 · language: Python · license: MIT
+- Metadata: stars: 1,211 · forks: 468 · open issues: 164 · language: Python · license: MIT
 - Topics: benchmark, cost-effectiveness, performance, vector-database, vector-search, vectordb
 - Latest release: v2.0.0 (https://github.com/zilliztech/VectorDBBench/releases/tag/v2.0.0)
 - Dates: created: 2023-05-10 · pushed: 2026-12-10 · synced: 2026-12-24
@@ -7643,10 +7643,10 @@ Category page: https://awesome-llm.su/en/categories/search-vector-data
 - GitHub: https://github.com/orneryd/NornicDB
 - Catalog page: https://awesome-llm.su/en/projects/orneryd/NornicDB
 - Description: Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Uses Neo4j Bolt/Cypher and qdrant's gRPC while adding intelligent features like schemas, temporal constraints, managed embeddings, reranking+llm, GPU accel, asOf reads, Policy-based Memory Decay, and MCP server.
-- Metadata: stars: 948 · forks: 60 · open issues: 13 · language: Go · license: MIT
+- Metadata: stars: 948 · forks: 60 · open issues: 16 · language: Go · license: MIT
 - Topics: bolt, cypher, database, enterprise-solutions, golang, graph-rag, graphql, hnsw, local-llm, mcp-server, memoryos, mvcc, neo4j, openai-api, qdrant-vector-database, snapshot-isolation, tlp, vector-database, vector-search
 - Latest release: v1.5.5 (https://github.com/orneryd/NornicDB/releases/tag/v1.5.5)
-- Dates: created: 2025-12-06 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2025-12-06 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### epsilla-cloud/vectordb
 
@@ -8635,7 +8635,7 @@ Category page: https://awesome-llm.su/en/categories/open-models-research
 - GitHub: https://github.com/Armur-Ai/Pentest-Swarm-AI
 - Catalog page: https://awesome-llm.su/en/projects/Armur-Ai/Pentest-Swarm-AI
 - Description: Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.
-- Metadata: stars: 3,817 · forks: 760 · open issues: 23 · language: Go · license: AGPL-3.0
+- Metadata: stars: 3,818 · forks: 760 · open issues: 23 · language: Go · license: AGPL-3.0
 - Topics: agentic-ai, ai-agents, ai-pentesting, ai-security, api-security, appsec, autonomous-pentesting, bug-bounty, cybersecurity, golang, graphql-security, llm-agents, multi-agent-systems, offensive-security, ollama, owasp, penetration-testing, pentesting, red-team, vulnerability-scanner
 - Latest release: v0.3.7 (https://github.com/Armur-Ai/Pentest-Swarm-AI/releases/tag/v0.3.7)
 - Dates: created: 2024-03-26 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -8655,7 +8655,7 @@ Category page: https://awesome-llm.su/en/categories/open-models-research
 - GitHub: https://github.com/AtomicBot-ai/atomic-agent
 - Catalog page: https://awesome-llm.su/en/projects/AtomicBot-ai/atomic-agent
 - Description: Atomic Agent is a local-first AI agent. Runs open-weight models on your own machine via llama.cpp.
-- Metadata: stars: 3,664 · forks: 314 · open issues: 38 · language: TypeScript · license: MIT
+- Metadata: stars: 3,664 · forks: 315 · open issues: 38 · language: TypeScript · license: MIT
 - Topics: agents, ai-agent, browser-automation, cli, gbnf, gguf, hermes-agent, llama-cpp, llm, local-ai-agent, local-first, local-llm, mcp, nodejs, openai, openclaw, playwright, tui, typescript
 - Latest release: v0.12.0 (https://github.com/AtomicBot-ai/atomic-agent/releases/tag/v0.12.0)
 - Dates: created: 2026-04-21 · pushed: 2026-12-18 · synced: 2026-12-24
@@ -8675,7 +8675,7 @@ Category page: https://awesome-llm.su/en/categories/open-models-research
 - GitHub: https://github.com/JosssphZhou/poki
 - Catalog page: https://awesome-llm.su/en/projects/JosssphZhou/poki
 - Description: Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.
-- Metadata: stars: 2,917 · forks: 401 · open issues: 274 · language: Swift · license: AGPL-3.0
+- Metadata: stars: 2,918 · forks: 402 · open issues: 274 · language: Swift · license: AGPL-3.0
 - Topics: ai-agents, ai-assistant, automation, claude-code, computer-use, gui-agent, ios, ios-app, iphone, llm, mcp, mobile-agent, model-context-protocol, open-source, phone-agent, swift, voice-assistant
 - Latest release: app-0.5.5 (https://github.com/JosssphZhou/poki/releases/tag/app-0.5.5)
 - Dates: created: 2026-11-05 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -8685,7 +8685,7 @@ Category page: https://awesome-llm.su/en/categories/open-models-research
 - GitHub: https://github.com/Nano-Collective/nanocoder
 - Catalog page: https://awesome-llm.su/en/projects/Nano-Collective/nanocoder
 - Description: An open coding agent for your terminal, built by a community collective rather than a company. Bring your own model, keep your code on your machine, and owe nothing to anyone.
-- Metadata: stars: 2,618 · forks: 527 · open issues: 293 · language: TypeScript · license: Other
+- Metadata: stars: 2,621 · forks: 528 · open issues: 293 · language: TypeScript · license: Other
 - Topics: ai, ai-agents, ai-coding, coding-agents, llm, llm-inference, ollama, openai, openrouter
 - Latest release: v1.32.0 (https://github.com/Nano-Collective/nanocoder/releases/tag/v1.32.0)
 - Dates: created: 2025-07-30 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -9295,7 +9295,7 @@ Category page: https://awesome-llm.su/en/categories/learning-community
 - GitHub: https://github.com/study8677/awesome-architecture
 - Catalog page: https://awesome-llm.su/en/projects/study8677/awesome-architecture
 - Description: 🧭 The System Design Primer for the AI Era: 40 bilingual tutorials, 31 real-system architecture maps (incl. Claude Code, Codex, RAG, Agents), and 6 end-to-end cases.
-- Metadata: stars: 2,637 · forks: 333 · open issues: 43 · language: JavaScript · license: MIT
+- Metadata: stars: 2,638 · forks: 333 · open issues: 41 · language: JavaScript · license: MIT
 - Topics: ai-agents, ai-coding, ai-native, architecture-patterns, awesome, awesome-list, backend, claude-code, design-patterns, distributed-systems, interview-preparation, learning-resources, llm, microservices, rag, scalability, software-architecture, software-engineering, system-design, system-design-interview
 - Latest release: none
 - Dates: created: 2026-05-23 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -9345,7 +9345,7 @@ Category page: https://awesome-llm.su/en/categories/learning-community
 - GitHub: https://github.com/XiaomingX/indie-hacker-tools-plus
 - Catalog page: https://awesome-llm.su/en/projects/XiaomingX/indie-hacker-tools-plus
 - Description: 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀
-- Metadata: stars: 2,087 · forks: 241 · open issues: 218 · language: unknown · license: Apache-2.0
+- Metadata: stars: 2,087 · forks: 241 · open issues: 219 · language: unknown · license: Apache-2.0
 - Topics: agent, ai, awesome, awesome-list, awesome-lists, aws, azure, cloudflare, github, hacker, indiehacker, llm, nextjs, shadcn
 - Latest release: none
 - Dates: created: 2024-11-13 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -9510,7 +9510,7 @@ Category page: https://awesome-llm.su/en/categories/learning-community
 - GitHub: https://github.com/duriantaco/skylos
 - Catalog page: https://awesome-llm.su/en/projects/duriantaco/skylos
 - Description: Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that don't exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Runs locally, no account. Depth varies by language and check: see the docs.
-- Metadata: stars: 967 · forks: 81 · open issues: 14 · language: Python · license: Apache-2.0
+- Metadata: stars: 967 · forks: 81 · open issues: 13 · language: Python · license: Apache-2.0
 - Topics: ai-agent-security, ai-generated-code, claude-code, claude-code-hooks, code-security, coding-agents, dead-code, devsecops, mcp-security, python, quality-gate, reward-hacking, sast, secret-scanning, security-scanner, slopsquatting, static-analysis, supply-chain-security, taint-analysis, typescript
 - Latest release: v5.13.0 (https://github.com/duriantaco/skylos/releases/tag/v5.13.0)
 - Dates: created: 2025-04-28 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -9984,7 +9984,7 @@ Category page: https://awesome-llm.su/en/categories/learning-community
 - GitHub: https://github.com/facebookresearch/surround
 - Catalog page: https://awesome-llm.su/en/projects/facebookresearch/surround
 - Description: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning
-- Metadata: stars: 137 · forks: 7 · open issues: 2 · language: Python · license: Other
+- Metadata: stars: 138 · forks: 7 · open issues: 2 · language: Python · license: Other
 - Latest release: none
 - Dates: created: 2026-12-09 · pushed: 2026-12-17 · synced: 2026-12-24
 
@@ -10195,7 +10195,7 @@ Category page: https://awesome-llm.su/en/categories/learning-community
 - GitHub: https://github.com/Intellindust-AI-Lab/H2-DETR
 - Catalog page: https://awesome-llm.su/en/projects/Intellindust-AI-Lab/H2-DETR
 - Description: H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection
-- Metadata: stars: 90 · forks: 11 · open issues: 5 · language: Python · license: Other
+- Metadata: stars: 91 · forks: 11 · open issues: 5 · language: Python · license: Other
 - Topics: detr, instance-segmentation, object-detection, real-time
 - Latest release: none
 - Dates: created: 2026-12-09 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -10618,7 +10618,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/Vincentwei1021/video-shotcraft
 - Catalog page: https://awesome-llm.su/en/projects/Vincentwei1021/video-shotcraft
 - Description: AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
-- Metadata: stars: 28,687 · forks: 2,610 · open issues: 10 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 28,709 · forks: 2,611 · open issues: 10 · language: TypeScript · license: Apache-2.0
 - Topics: agent-skills, ai-agents, ai-video, claude-code, claude-code-skills, claude-skills, codex, motion-design, motion-graphics, product-video, promo-video, remotion, video-generation, video-production
 - Latest release: showcase-media (https://github.com/Vincentwei1021/video-shotcraft/releases/tag/showcase-media)
 - Dates: created: 2026-07-19 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -10628,7 +10628,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/op7418/Humanizer-zh
 - Catalog page: https://awesome-llm.su/en/projects/op7418/Humanizer-zh
 - Description: Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。
-- Metadata: stars: 25,501 · forks: 1,555 · open issues: 36 · language: Python · license: MIT
+- Metadata: stars: 25,514 · forks: 1,555 · open issues: 36 · language: Python · license: MIT
 - Latest release: none
 - Dates: created: 2026-01-19 · pushed: 2026-09-23 · synced: 2026-12-24
 
@@ -10637,7 +10637,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/KKKKhazix/khazix-skills
 - Catalog page: https://awesome-llm.su/en/projects/KKKKhazix/khazix-skills
 - Description: 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
-- Metadata: stars: 24,579 · forks: 2,536 · open issues: 22 · language: Python · license: MIT
+- Metadata: stars: 24,594 · forks: 2,539 · open issues: 22 · language: Python · license: MIT
 - Topics: agent-skills, ai-agents, claude, claude-code, codex, developer-tools, llm, skills, vibe-coding
 - Latest release: v1.4.3 (https://github.com/KKKKhazix/khazix-skills/releases/tag/v1.4.3)
 - Dates: created: 2026-04-06 · pushed: 2026-12-09 · synced: 2026-12-24
@@ -10647,7 +10647,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/teng-lin/notebooklm-py
 - Catalog page: https://awesome-llm.su/en/projects/teng-lin/notebooklm-py
 - Description: Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
-- Metadata: stars: 20,647 · forks: 2,718 · open issues: 27 · language: Python · license: MIT
+- Metadata: stars: 20,647 · forks: 2,719 · open issues: 27 · language: Python · license: MIT
 - Topics: agentic-skill, claude-skills, gemini-notebook, gemini-notebook-api, gemini-notebook-skill, google-notebooklm, notebooklm, notebooklm-api, notebooklm-skill, openclaw-skills, python, python-api, sdk, skills
 - Latest release: v0.8.7 (https://github.com/teng-lin/notebooklm-py/releases/tag/v0.8.7)
 - Dates: created: 2026-01-07 · pushed: 2026-12-20 · synced: 2026-12-24
@@ -10657,7 +10657,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
 - Catalog page: https://awesome-llm.su/en/projects/gamedev-skills/awesome-gamedev-agent-skills
 - Description: Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
-- Metadata: stars: 17,677 · forks: 1,909 · open issues: 26 · language: Python · license: Apache-2.0
+- Metadata: stars: 17,707 · forks: 1,916 · open issues: 26 · language: Python · license: Apache-2.0
 - Topics: agent-skills, awesome-list, bevy, claude-code, codex, cursor, game-dev, game-development, gamedev, gemini-cli, github-copilot, godot, godot-engine, kiro, phaser, roblox, threejs, unity, unity3d, unreal
 - Latest release: v3.1.0 (https://github.com/gamedev-skills/awesome-gamedev-agent-skills/releases/tag/v3.1.0)
 - Dates: created: 2026-06-24 · pushed: 2026-12-20 · synced: 2026-12-24
@@ -10677,7 +10677,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/OrchestratorInc/agent-orchestrator
 - Catalog page: https://awesome-llm.su/en/projects/OrchestratorInc/agent-orchestrator
 - Description: Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ coding agents.
-- Metadata: stars: 16,150 · forks: 2,198 · open issues: 2,581 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 16,157 · forks: 2,199 · open issues: 2,583 · language: TypeScript · license: Apache-2.0
 - Topics: agent-fleet, agent-ide, agent-orchestration, agent-swarm, agentic-coding, ai-agents, ai-coding, claude-code, codex, codex-cli, coding-agents, developer-tools, git-worktrees, mobile, multi-agent, orchestration, orchestrator, parallel-agents, parallel-coding, skills
 - Latest release: v0.16.2 (https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.16.2)
 - Dates: created: 2026-02-13 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -10687,7 +10687,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/genspark-ai/genoffice
 - Catalog page: https://awesome-llm.su/en/projects/genspark-ai/genoffice
 - Description: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
-- Metadata: stars: 15,804 · forks: 2,093 · open issues: 127 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 15,812 · forks: 2,096 · open issues: 129 · language: TypeScript · license: Apache-2.0
 - Topics: ai, ai-agent, claude-code, cli, codex, cursor, docx, excel, libreoffice-alternative, local-first, markdown-editor, microsoft-office-alternative, office-suite, pdf-editor, pdf-to-word, powerpoint, pptx, skills, spreadsheet, xlsx
 - Latest release: v0.15.259 (https://github.com/genspark-ai/genoffice/releases/tag/v0.15.259)
 - Dates: created: 2026-07-31 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -10697,7 +10697,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/Orchestra-Research/AI-Research-SKILLs
 - Catalog page: https://awesome-llm.su/en/projects/Orchestra-Research/AI-Research-SKILLs
 - Description: Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.
-- Metadata: stars: 15,414 · forks: 1,067 · open issues: 33 · language: TeX · license: MIT
+- Metadata: stars: 15,420 · forks: 1,067 · open issues: 33 · language: TeX · license: MIT
 - Topics: ai, ai-research, claude, claude-code, claude-skills, codex, gemini, gpt-5, grpo, huggingface, machine-leanring, megatron, skills, vllm
 - Latest release: v1.7.2 (https://github.com/Orchestra-Research/AI-Research-SKILLs/releases/tag/v1.7.2)
 - Dates: created: 2025-11-03 · pushed: 2026-10-11 · synced: 2026-12-24
@@ -10707,7 +10707,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/patch-gg/pixelfx
 - Catalog page: https://awesome-llm.su/en/projects/patch-gg/pixelfx
 - Description: 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
-- Metadata: stars: 13,901 · forks: 1,726 · open issues: 26 · language: JavaScript · license: MIT
+- Metadata: stars: 13,920 · forks: 1,730 · open issues: 26 · language: JavaScript · license: MIT
 - Topics: agent-skills, animation, canvas, claude-code-plugin, gamedev, pixel-art, sprite-sheet, vfx
 - Latest release: none
 - Dates: created: 2026-10-30 · pushed: 2026-11-13 · synced: 2026-12-24
@@ -10717,7 +10717,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/MengTo/Skills
 - Catalog page: https://awesome-llm.su/en/projects/MengTo/Skills
 - Description: Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
-- Metadata: stars: 13,745 · forks: 1,427 · open issues: 25 · language: HTML · license: MIT
+- Metadata: stars: 13,775 · forks: 1,434 · open issues: 25 · language: HTML · license: MIT
 - Latest release: bw (https://github.com/MengTo/Skills/releases/tag/bw)
 - Dates: created: 2026-02-03 · pushed: 2026-12-21 · synced: 2026-12-24
 
@@ -10726,7 +10726,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/doorlessai/stickman-video-director
 - Catalog page: https://awesome-llm.su/en/projects/doorlessai/stickman-video-director
 - Description: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
-- Metadata: stars: 13,404 · forks: 2,211 · open issues: 0 · language: Python · license: MIT
+- Metadata: stars: 13,427 · forks: 2,212 · open issues: 0 · language: Python · license: MIT
 - Topics: agent-skills, ai-animation-generator, ai-video-production, animation, claude-code, claude-skills, codex-skill, content-creation, creator-tools, explainer-video, faceless-youtube, generative-ai, stick-figure, stickman, storytelling, text-to-video, tiktok, video-generation, youtube-automation, youtube-shorts
 - Latest release: v2026.12.21 (https://github.com/doorlessai/stickman-video-director/releases/tag/v2026.12.21)
 - Dates: created: 2026-08-03 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -10736,7 +10736,7 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - GitHub: https://github.com/Jeffallan/claude-skills
 - Catalog page: https://awesome-llm.su/en/projects/Jeffallan/claude-skills
 - Description: 71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.
-- Metadata: stars: 12,781 · forks: 1,279 · open issues: 16 · language: Python · license: MIT
+- Metadata: stars: 12,783 · forks: 1,280 · open issues: 16 · language: Python · license: MIT
 - Topics: ai-agents, claude, claude-code, claude-marketplace, claude-skills
 - Latest release: v0.7.1 (https://github.com/Jeffallan/claude-skills/releases/tag/v0.7.1)
 - Dates: created: 2025-10-20 · pushed: 2026-12-23 · synced: 2026-12-24
@@ -10748,14 +10748,14 @@ Category page: https://awesome-llm.su/en/categories/skills-plugins
 - Description: GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports. If you want learn how to sell this to real businesses, check out the skool community
 - Metadata: stars: 12,456 · forks: 1,840 · open issues: 38 · language: Python · license: MIT
 - Latest release: none
-- Dates: created: 2026-02-18 · pushed: 2026-12-23 · synced: 2026-12-24
+- Dates: created: 2026-02-18 · pushed: 2026-12-24 · synced: 2026-12-24
 
 ### AgriciDaniel/claude-ads
 
 - GitHub: https://github.com/AgriciDaniel/claude-ads
 - Catalog page: https://awesome-llm.su/en/projects/AgriciDaniel/claude-ads
 - Description: Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.
-- Metadata: stars: 11,993 · forks: 1,717 · open issues: 3 · language: Python · license: MIT
+- Metadata: stars: 11,995 · forks: 1,716 · open issues: 3 · language: Python · license: MIT
 - Topics: agent-skills, ai, ai-marketing, claude-code, claude-code-skill, google-ads, marketing-automation, meta-ads, open-source, paid-advertising, ppc
 - Latest release: v3.0.0 (https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0)
 - Dates: created: 2026-02-11 · pushed: 2026-12-13 · synced: 2026-12-24
@@ -10947,7 +10947,7 @@ Category page: https://awesome-llm.su/en/categories/decision-models
 - GitHub: https://github.com/wy-coliney/jev-browser-use
 - Catalog page: https://awesome-llm.su/en/projects/wy-coliney/jev-browser-use
 - Description: 5–10x faster browser operations: Jev clicks, Codex thinks and verifies. Built at EZCollegeApp.
-- Metadata: stars: 1,102 · forks: 34 · open issues: 7 · language: JavaScript · license: MIT
+- Metadata: stars: 1,101 · forks: 34 · open issues: 7 · language: JavaScript · license: MIT
 - Latest release: none
 - Dates: created: 2026-09-18 · pushed: 2026-10-19 · synced: 2026-12-24
 
@@ -11375,7 +11375,7 @@ Category page: https://awesome-llm.su/en/categories/decision-models
 - GitHub: https://github.com/slavabars/decision-cascade
 - Catalog page: https://awesome-llm.su/en/projects/slavabars/decision-cascade
 - Description: Local, open-source decision engine with typed, calibrated outputs (Noul/Choice/Score), a cheap→strong cascade, and the SystemOne /v1/systemone protocol. Jev-compatible, self-hosted. Apache-2.0.
-- Metadata: stars: 121 · forks: 4 · open issues: 0 · language: Python · license: Apache-2.0
+- Metadata: stars: 122 · forks: 4 · open issues: 0 · language: Python · license: Apache-2.0
 - Topics: calibrated-decisions, calibration, cascade, conformal-prediction, decision-engine, decision-making, decision-model, huggingface, jev-alternative, llm, llm-routing, local-first, mcp, mcp-server, model-context-protocol, model-routing, self-hosted, system-one, typed-decisions, uncertainty-quantification
 - Latest release: snake-v1 (https://github.com/slavabars/decision-cascade/releases/tag/snake-v1)
 - Dates: created: 2026-10-13 · pushed: 2026-12-22 · synced: 2026-12-24
