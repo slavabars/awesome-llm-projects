@@ -7,8 +7,8 @@
 - Site: [https://awesome-llm.su/ru](https://awesome-llm.su/ru)
 - Languages: [Russian](https://awesome-llm.su/ru) · [English](https://awesome-llm.su/en) · [Chinese](https://awesome-llm.su/zh)
 - Catalog: 1138 active projects in 20 categories
-- Total GitHub stars tracked: 19,149,741
-- Last data update: 2026-12-24T07:15:35+00:00
+- Total GitHub stars tracked: 19,149,748
+- Last data update: 2026-12-24T07:16:17+00:00
 - Project text language: as published on GitHub or by the submitter (not translated)
 - Machine-readable endpoints:
   - [llms-full.txt](https://awesome-llm.su/llms-full.txt): complete catalog in Markdown

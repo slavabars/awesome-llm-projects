@@ -1,6 +1,6 @@
 # Awesome LLM Projects — Full Catalog
 
-> 1138 active open-source projects in 20 categories. Data is synchronized from the GitHub REST API; project descriptions are not translated. Generated at 2026-12-24T07:15:59+00:00, last data update: 2026-12-24T07:15:35+00:00.
+> 1138 active open-source projects in 20 categories. Data is synchronized from the GitHub REST API; project descriptions are not translated. Generated at 2026-12-24T07:17:03+00:00, last data update: 2026-12-24T07:16:17+00:00.
 
 Canonical site: https://awesome-llm.su/ru · Concise index: https://awesome-llm.su/llms.txt · Sitemap: https://awesome-llm.su/sitemap.xml · JSON: https://awesome-llm.su/catalog.json
 
@@ -3661,7 +3661,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/Javis603/token-monitor
 - Catalog page: https://awesome-llm.su/en/projects/Javis603/token-monitor
 - Description: Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.
-- Metadata: stars: 4,917 · forks: 471 · open issues: 183 · language: JavaScript · license: MIT
+- Metadata: stars: 4,922 · forks: 471 · open issues: 181 · language: JavaScript · license: MIT
 - Topics: ai, ai-tools, antigravity, claude-code, codex, cursor, deepseek, deepseek-harness, dsh, hermes-agent, linux, llm, local-first, macos, openclaw, opencode, self-hosted, token-tracker, token-usage, windows
 - Latest release: v0.113.0 (https://github.com/Javis603/token-monitor/releases/tag/v0.113.0)
 - Dates: created: 2026-05-19 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -3671,7 +3671,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/CaviraOSS/LongMemory
 - Catalog page: https://awesome-llm.su/en/projects/CaviraOSS/LongMemory
 - Description: Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.
-- Metadata: stars: 4,656 · forks: 520 · open issues: 5 · language: TypeScript · license: Apache-2.0
+- Metadata: stars: 4,657 · forks: 520 · open issues: 5 · language: TypeScript · license: Apache-2.0
 - Topics: ai, ai-agents, ai-infrastructure, ai-memory, artificial-intelligence, cognitive-architecture, embeddings, gemini, llm, long-term-memory, longmemory, memory, memory-engine, memory-retrieval, ollama, one-line, openai, rag, supermemory, vector-database
 - Latest release: V2.1.5 (https://github.com/CaviraOSS/LongMemory/releases/tag/V2.1.5)
 - Dates: created: 2025-10-19 · pushed: 2026-12-22 · synced: 2026-12-24
@@ -3681,7 +3681,7 @@ Category page: https://awesome-llm.su/en/categories/local-edge
 - GitHub: https://github.com/gptme/gptme
 - Catalog page: https://awesome-llm.su/en/projects/gptme/gptme
 - Description: Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
-- Metadata: stars: 4,515 · forks: 531 · open issues: 238 · language: Python · license: MIT
+- Metadata: stars: 4,517 · forks: 532 · open issues: 230 · language: Python · license: MIT
 - Topics: agent, agents, ai-agents, ai-assistant, anthropic, autonomous-agents, chatbot, chatgpt, cli, code-generation, deepseek, llm, llm-agent, llm-apps, local-first, openai, openrouter, python, rag, terminal
 - Latest release: v0.40.0 (https://github.com/gptme/gptme/releases/tag/v0.40.0)
 - Dates: created: 2023-03-24 · pushed: 2026-12-24 · synced: 2026-12-24
@@ -4636,7 +4636,7 @@ Category page: https://awesome-llm.su/en/categories/llmops-gateways
 - GitHub: https://github.com/zengxiao-he/tessera
 - Catalog page: https://awesome-llm.su/en/projects/zengxiao-he/tessera
 - Description: From teacher to tiles — a from-scratch LLM distillation & serving engine: custom Triton/CUDA kernels, FSDP distillation, paged-KV continuous batching, speculative decoding, a Rust gateway, a JAX oracle, and interpretability tooling.
-- Metadata: stars: 514 · forks: 8 · open issues: 3 · language: Python · license: Other
+- Metadata: stars: 513 · forks: 8 · open issues: 3 · language: Python · license: Other
 - Topics: cuda, flash-attention, fsdp, inference-engine, jax, knowledge-distillation, kv-cache, llm, mechanistic-interpretability, ml-systems, paged-attention, pytorch, quantization, rust, speculative-decoding, triton
 - Latest release: none
 - Dates: created: 2026-06-05 · pushed: 2026-10-09 · synced: 2026-12-24

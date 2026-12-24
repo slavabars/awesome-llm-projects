@@ -1,6 +1,6 @@
 # Каталог Awesome LLM Projects
 
-Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,741** звёзд GitHub.
+Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,748** звёзд GitHub.
 
 Проекты сгруппированы по категориям: сначала избранные, затем по звёздам (избранные — с пометкой Featured). Описания, звёзды, лицензии и релизы — из GitHub и обновляются автоматически; актуальные данные всегда доступны на сайте.
 
@@ -979,7 +979,7 @@
   The only fully local production-grade Super SDK that provides a simple, unified, and powerful interface for calling more than 300+ LLMs. · [страница в каталоге](https://awesome-llm.su/ru/projects/adaline/gateway)
 - [**Mirrowel/LLM-API-Key-Proxy**](https://github.com/Mirrowel/LLM-API-Key-Proxy) — ★ 570 · Python · Other · release main/build-20260527-1-af40b91  
   Universal LLM Gateway: One API, every LLM. OpenAI/Anthropic-compatible endpoints with multi-provider translation and intelligent load-balancing. · [страница в каталоге](https://awesome-llm.su/ru/projects/Mirrowel/LLM-API-Key-Proxy)
-- [**zengxiao-he/tessera**](https://github.com/zengxiao-he/tessera) — ★ 514 · Python · Other  
+- [**zengxiao-he/tessera**](https://github.com/zengxiao-he/tessera) — ★ 513 · Python · Other  
   From teacher to tiles — a from-scratch LLM distillation & serving engine: custom Triton/CUDA kernels, FSDP distillation, paged-KV continuous batching, speculative decoding, a Rust gateway, a JAX oracle, and interpretability tooling. · [страница в каталоге](https://awesome-llm.su/ru/projects/zengxiao-he/tessera)
 - [**TokenFlux/TokenRouter**](https://github.com/TokenFlux/TokenRouter) — ★ 492 · Go · LGPL-3.0 · release v0.10.0  
   tokenrouter is the next generation llm gateway · [страница в каталоге](https://awesome-llm.su/ru/projects/TokenFlux/TokenRouter)
