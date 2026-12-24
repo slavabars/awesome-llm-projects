@@ -1,6 +1,6 @@
 # Каталог Awesome LLM Projects
 
-Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,722** звёзд GitHub.
+Полный список активных проектов каталога [awesome-llm.su](https://awesome-llm.su) на 2026-12-24: **1138 проектов** в **20 категориях**, суммарно **19,149,741** звёзд GitHub.
 
 Проекты сгруппированы по категориям: сначала избранные, затем по звёздам (избранные — с пометкой Featured). Описания, звёзды, лицензии и релизы — из GitHub и обновляются автоматически; актуальные данные всегда доступны на сайте.
 
@@ -1989,7 +1989,7 @@
   Awesome LLM compression research papers and tools. · [страница в каталоге](https://awesome-llm.su/ru/projects/HuangOwen/Awesome-LLM-Compression)
 - [**scadastrangelove/awesome-ai-security-tools**](https://github.com/scadastrangelove/awesome-ai-security-tools) — ★ 1.8K · Python · Other  
   A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more. · [страница в каталоге](https://awesome-llm.su/ru/projects/scadastrangelove/awesome-ai-security-tools)
-- [**alookai/alook**](https://github.com/alookai/alook) — ★ 1.7K · TypeScript · Apache-2.0 · release v0.1.114  
+- [**alookai/alook**](https://github.com/alookai/alook) — ★ 1.7K · TypeScript · Apache-2.0 · release v0.1.116  
   Multi-Agent Collaboration for Team and Friends · [страница в каталоге](https://awesome-llm.su/ru/projects/alookai/alook)
 - [**NVIDIA-NeMo/labs-molt**](https://github.com/NVIDIA-NeMo/labs-molt) — ★ 1.4K · Python · Apache-2.0 · release v0.2.6  
   A scalable, agentic-first, and HuggingFace-native RL framework for research (9k lines). · [страница в каталоге](https://awesome-llm.su/ru/projects/NVIDIA-NeMo/labs-molt)

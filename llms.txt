@@ -1,0 +1,98 @@
+# Awesome LLM Projects
+
+> Curated open-source directory covering the full life of LLM projects: agent frameworks, chat assistants, RAG and knowledge systems, MCP tools, model serving, fine-tuning, local/edge inference, evaluation and observability, LLMOps, prompt orchestration, workflow automation, coding tools, multimodal generation, voice, vector search, safety guardrails, open models, learning resources, agent skills and plugins, and decision models including Jev integrations. 1138 active projects in 20 categories, automatically synchronized from GitHub. The site is available in Russian (`/ru`), English (`/en`), and Chinese (`/zh`).
+
+## Key facts
+
+- Site: [https://awesome-llm.su/ru](https://awesome-llm.su/ru)
+- Languages: [Russian](https://awesome-llm.su/ru) · [English](https://awesome-llm.su/en) · [Chinese](https://awesome-llm.su/zh)
+- Catalog: 1138 active projects in 20 categories
+- Total GitHub stars tracked: 19,149,741
+- Last data update: 2026-12-24T07:15:35+00:00
+- Project text language: as published on GitHub or by the submitter (not translated)
+- Machine-readable endpoints:
+  - [llms-full.txt](https://awesome-llm.su/llms-full.txt): complete catalog in Markdown
+  - [catalog.json](https://awesome-llm.su/catalog.json): structured JSON catalog
+  - [sitemap.xml](https://awesome-llm.su/sitemap.xml): all indexable pages with hreflang alternates
+  - [feed.xml](https://awesome-llm.su/feed.xml): RSS feed of the latest added projects
+  - [releases.xml](https://awesome-llm.su/releases.xml): RSS feed of the latest project releases and tags
+  - [robots.txt](https://awesome-llm.su/robots.txt): crawler policy; AI crawlers are explicitly allowed
+  - MCP server (Streamable HTTP JSON-RPC, POST): https://awesome-llm.su/mcp — tools: search_projects, get_project, list_categories, latest_releases
+  - [REST API v1](https://awesome-llm.su/api/v1): public JSON API for projects, categories and releases (docs: https://awesome-llm.su/en/api, OpenAPI: https://awesome-llm.su/api/v1/openapi.json)
+
+## Main pages
+
+- [Catalog home — Russian](https://awesome-llm.su/ru): search, filters, all categories, project of the day
+- [Catalog home — English](https://awesome-llm.su/en): English interface
+- [Catalog home — Chinese](https://awesome-llm.su/zh): Chinese interface
+- [About the project](https://awesome-llm.su/en/about): architecture, data sources, sync pipeline, localization
+- [Recently added](https://awesome-llm.su/en/recent): projects ordered by the date they were added to the catalog (newest first)
+- [Collections](https://awesome-llm.su/en/collections): curated landing pages grouped by task (self-hosted ChatGPT, local LLMs, RAG, MCP, coding agents, voice, images, evaluation, fine-tuning, open models, safety)
+- [Releases](https://awesome-llm.su/en/releases): latest releases and tags published by catalog projects
+- [Submit a project](https://awesome-llm.su/en/submit): submit an open-source LLM project for manual review
+- [Full catalog in Markdown](https://awesome-llm.su/llms-full.txt): all active projects with metadata
+- [Structured catalog JSON](https://awesome-llm.su/catalog.json): machine-readable projects and categories
+- [Public API documentation](https://awesome-llm.su/en/api): REST API v1 endpoints, filters and examples
+
+## Categories
+
+- [Agent Frameworks](https://awesome-llm.su/en/categories/agent-frameworks): Frameworks and runtimes for building autonomous agents: planning, tool use, memory, and multi-agent workflows. — 72 projects · [RU](https://awesome-llm.su/ru/categories/agent-frameworks) · [ZH](https://awesome-llm.su/zh/categories/agent-frameworks)
+- [Chatbots & Assistants](https://awesome-llm.su/en/categories/chat-assistants): Open chat interfaces and personal assistants for working with local and hosted LLMs. — 29 projects · [RU](https://awesome-llm.su/ru/categories/chat-assistants) · [ZH](https://awesome-llm.su/zh/categories/chat-assistants)
+- [RAG & Knowledge Bases](https://awesome-llm.su/en/categories/rag-knowledge): RAG pipelines, knowledge engines, and memory layers for answers grounded in your documents and data. — 40 projects · [RU](https://awesome-llm.su/ru/categories/rag-knowledge) · [ZH](https://awesome-llm.su/zh/categories/rag-knowledge)
+- [MCP & Tool Integration](https://awesome-llm.su/en/categories/mcp-tools): Model Context Protocol servers, clients, and SDKs that connect tools and data to LLMs. — 98 projects · [RU](https://awesome-llm.su/ru/categories/mcp-tools) · [ZH](https://awesome-llm.su/zh/categories/mcp-tools)
+- [Model Serving & Inference](https://awesome-llm.su/en/categories/model-serving): High-throughput model inference and serving: batching, quantization, API servers, and GPU optimization. — 42 projects · [RU](https://awesome-llm.su/ru/categories/model-serving) · [ZH](https://awesome-llm.su/zh/categories/model-serving)
+- [Training & Fine-tuning](https://awesome-llm.su/en/categories/training-fine-tuning): Libraries and tools for training, fine-tuning, and adapting models — from PEFT and LoRA to distributed pipelines. — 51 projects · [RU](https://awesome-llm.su/ru/categories/training-fine-tuning) · [ZH](https://awesome-llm.su/zh/categories/training-fine-tuning)
+- [Local & Edge LLMs](https://awesome-llm.su/en/categories/local-edge): Run LLMs on laptops, workstations, and edge devices without requiring a cloud dependency. — 44 projects · [RU](https://awesome-llm.su/ru/categories/local-edge) · [ZH](https://awesome-llm.su/zh/categories/local-edge)
+- [Evaluation & Observability](https://awesome-llm.su/en/categories/evaluation-observability): Quality evaluation, benchmarks, tracing, and monitoring for LLM applications and agents in production. — 50 projects · [RU](https://awesome-llm.su/ru/categories/evaluation-observability) · [ZH](https://awesome-llm.su/zh/categories/evaluation-observability)
+- [LLMOps, Gateways & Routing](https://awesome-llm.su/en/categories/llmops-gateways): Unified model gateways, request routing, and cost, key, and rate-limit management. — 48 projects · [RU](https://awesome-llm.su/ru/categories/llmops-gateways) · [ZH](https://awesome-llm.su/zh/categories/llmops-gateways)
+- [Prompt Engineering & Orchestration](https://awesome-llm.su/en/categories/prompt-orchestration): Prompt engineering, structured generation, and orchestration of model interactions. — 39 projects · [RU](https://awesome-llm.su/ru/categories/prompt-orchestration) · [ZH](https://awesome-llm.su/zh/categories/prompt-orchestration)
+- [Workflows & Automation](https://awesome-llm.su/en/categories/workflow-automation): Low-code and visual platforms for building LLM workflows, chatbots, and business process automation. — 51 projects · [RU](https://awesome-llm.su/ru/categories/workflow-automation) · [ZH](https://awesome-llm.su/zh/categories/workflow-automation)
+- [Coding Assistants & Dev Tools](https://awesome-llm.su/en/categories/coding-dev-tools): AI coding assistants and autonomous agents for code generation, review, repository navigation, and terminal work. — 41 projects · [RU](https://awesome-llm.su/ru/categories/coding-dev-tools) · [ZH](https://awesome-llm.su/zh/categories/coding-dev-tools)
+- [Multimodal & Generative Media](https://awesome-llm.su/en/categories/multimodal-generation): Image, video, and other modality generation and editing, plus multimodal pipelines. — 59 projects · [RU](https://awesome-llm.su/ru/categories/multimodal-generation) · [ZH](https://awesome-llm.su/zh/categories/multimodal-generation)
+- [Speech, Audio & Voice](https://awesome-llm.su/en/categories/voice-audio): Speech recognition, voice synthesis, cloning, and neural audio processing. — 53 projects · [RU](https://awesome-llm.su/ru/categories/voice-audio) · [ZH](https://awesome-llm.su/zh/categories/voice-audio)
+- [Search, Embeddings & Vector Data](https://awesome-llm.su/en/categories/search-vector-data): Vector databases, embedding search, and infrastructure for storing and retrieving embeddings. — 57 projects · [RU](https://awesome-llm.su/ru/categories/search-vector-data) · [ZH](https://awesome-llm.su/zh/categories/search-vector-data)
+- [Safety & Guardrails](https://awesome-llm.su/en/categories/safety-guardrails): Guardrails, harmful-content filtering, prompt-injection defenses, and LLM security auditing. — 50 projects · [RU](https://awesome-llm.su/ru/categories/safety-guardrails) · [ZH](https://awesome-llm.su/zh/categories/safety-guardrails)
+- [Open Models & Research](https://awesome-llm.su/en/categories/open-models-research): Open weights, research models, and reproducible experiments that shape the direction of LLM development. — 41 projects · [RU](https://awesome-llm.su/ru/categories/open-models-research) · [ZH](https://awesome-llm.su/zh/categories/open-models-research)
+- [Learning & Community](https://awesome-llm.su/en/categories/learning-community): Courses, textbooks, curated lists, and hands-on guides for learning LLMs from fundamentals to production. — 169 projects · [RU](https://awesome-llm.su/ru/categories/learning-community) · [ZH](https://awesome-llm.su/zh/categories/learning-community)
+- [Agent Skills & Plugins](https://awesome-llm.su/en/categories/skills-plugins): Libraries and registries of agent skills, plugins, and extensions for Claude Code, Codex, Cursor, and other LLM agents. — 41 projects · [RU](https://awesome-llm.su/ru/categories/skills-plugins) · [ZH](https://awesome-llm.su/zh/categories/skills-plugins)
+- [Decision Models & Jev](https://awesome-llm.su/en/categories/decision-models): Compact decision models, classification, risk scoring, and Jev/TypeSafe integrations for structured choices in agents. — 63 projects · [RU](https://awesome-llm.su/ru/categories/decision-models) · [ZH](https://awesome-llm.su/zh/categories/decision-models)
+
+## Collections
+
+- [Self-hosted ChatGPT](https://awesome-llm.su/en/collections/self-hosted-chatgpt): Open-source ChatGPT alternatives for your own server: chats with local and cloud models, conversation history, and multi-user access. — 11 projects
+- [Local LLMs](https://awesome-llm.su/en/collections/local-llm): Run large language models on your own hardware: runtimes, inference servers, and tools for working without the cloud. — 12 projects
+- [RAG stack](https://awesome-llm.su/en/collections/rag-stack): Building blocks for retrieval-augmented generation: frameworks, vector and graph databases, knowledge engines, and LLM memory. — 14 projects
+- [MCP servers and SDKs](https://awesome-llm.su/en/collections/mcp-servers): Model Context Protocol servers, clients, and SDKs for connecting tools, browsers, files, and APIs to LLMs. — 11 projects
+- [AI coding agents](https://awesome-llm.su/en/collections/ai-coding-agents): Autonomous and IDE coding assistants: terminal, editor, and browser agents that write, edit, and verify code. — 11 projects
+- [Agent frameworks](https://awesome-llm.su/en/collections/agent-frameworks-stack): Frameworks and orchestrators for multi-agent systems, planning, memory, and tool calling. — 11 projects
+- [Voice and audio](https://awesome-llm.su/en/collections/voice-and-audio): Speech recognition, speech synthesis, voice cloning, and audio processing with open models. — 13 projects
+- [Image and video generation](https://awesome-llm.su/en/collections/image-video-generation): Open models and interfaces for generating images and video, and for working with diffusion pipelines. — 10 projects
+- [LLM evaluation and observability](https://awesome-llm.su/en/collections/llm-evaluation): Tools for testing, quality evaluation, tracing, and monitoring of LLM applications and agents. — 12 projects
+- [Fine-tuning tools](https://awesome-llm.su/en/collections/fine-tuning-tools): Libraries for PEFT, LoRA, quantized and full training, plus platforms for dataset preparation. — 10 projects
+- [Open LLM models](https://awesome-llm.su/en/collections/open-llm-models): Weights and repositories of open language models: popular families, coding and multimodal models. — 13 projects
+- [LLM safety and guardrails](https://awesome-llm.su/en/collections/llm-safety-guardrails): Protecting LLM apps and agents: guardrails, prompt inspection, vulnerability testing, and data privacy. — 11 projects
+
+## Featured projects
+
+- [ollama/ollama](https://github.com/ollama/ollama): Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. — Local & Edge LLMs, 191,228 stars, Go, MIT. [Catalog page](https://awesome-llm.su/en/projects/ollama/ollama)
+- [huggingface/transformers](https://github.com/huggingface/transformers): 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. — Training & Fine-tuning, 170,180 stars, Python, Apache-2.0. [Catalog page](https://awesome-llm.su/en/projects/huggingface/transformers)
+- [langgenius/dify](https://github.com/langgenius/dify): Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. — Workflows & Automation, 163,615 stars, Python, Other. [Catalog page](https://awesome-llm.su/en/projects/langgenius/dify)
+- [open-webui/open-webui](https://github.com/open-webui/open-webui): User-friendly AI Interface (Supports Ollama, OpenAI API, ...) — Chatbots & Assistants, 161,887 stars, Svelte, Other. [Catalog page](https://awesome-llm.su/en/projects/open-webui/open-webui)
+- [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI): The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world. — Multimodal & Generative Media, 152,750 stars, Python, GPL-3.0. [Catalog page](https://awesome-llm.su/en/projects/Comfy-Org/ComfyUI)
+- [langchain-ai/langchain](https://github.com/langchain-ai/langchain): The agent engineering platform. — Agent Frameworks, 151,133 stars, Python, MIT. [Catalog page](https://awesome-llm.su/en/projects/langchain-ai/langchain)
+- [rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch): Implement a ChatGPT-like LLM in PyTorch from scratch, step by step — Learning & Community, 110,436 stars, Jupyter Notebook, Other. [Catalog page](https://awesome-llm.su/en/projects/rasbt/LLMs-from-scratch)
+- [vllm-project/vllm](https://github.com/vllm-project/vllm): A high-throughput and memory-efficient inference and serving engine for LLMs — Model Serving & Inference, 99,454 stars, Python, Apache-2.0. [Catalog page](https://awesome-llm.su/en/projects/vllm-project/vllm)
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands): 🙌 OpenHands: AI-Driven Development — Agent Frameworks, 96,230 stars, TypeScript, MIT. [Catalog page](https://awesome-llm.su/en/projects/OpenHands/OpenHands)
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers): Model Context Protocol Reference Servers — MCP & Tool Integration, 93,136 stars, TypeScript, Other. [Catalog page](https://awesome-llm.su/en/projects/modelcontextprotocol/servers)
+- [BerriAI/litellm](https://github.com/BerriAI/litellm): The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging \[Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI… — LLMOps, Gateways & Routing, 65,630 stars, Python, Other. [Catalog page](https://awesome-llm.su/en/projects/BerriAI/litellm)
+- [run-llama/llama_index](https://github.com/run-llama/llama_index): LlamaIndex is the document processing platform for AI — RAG & Knowledge Bases, 53,372 stars, Python, MIT. [Catalog page](https://awesome-llm.su/en/projects/run-llama/llama_index)
+- [Aider-AI/aider](https://github.com/Aider-AI/aider): aider is AI pair programming in your terminal — Coding Assistants & Dev Tools, 50,584 stars, Python, Apache-2.0. [Catalog page](https://awesome-llm.su/en/projects/Aider-AI/aider)
+
+## Optional
+
+- [Sitemap](https://awesome-llm.su/sitemap.xml)
+- [RSS feed](https://awesome-llm.su/feed.xml)
+- [Releases RSS feed](https://awesome-llm.su/releases.xml)
+- [Catalog JSON](https://awesome-llm.su/catalog.json)
+- [Robots policy](https://awesome-llm.su/robots.txt)
+- [REST API v1](https://awesome-llm.su/api/v1) · [OpenAPI](https://awesome-llm.su/api/v1/openapi.json)

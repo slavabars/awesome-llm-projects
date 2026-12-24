@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate README.md and CATALOG.md from the public awesome-llm.su API."""
+"""Regenerate README.md, CATALOG.md, llms.txt and llms-full.txt from awesome-llm.su."""
 
 from __future__ import annotations
 
@@ -37,6 +37,50 @@ def fetch_json(url: str, attempts: int = 4) -> dict:
             if attempt < attempts:
                 time.sleep(2 * attempt)
     raise RuntimeError(f'Failed to fetch {url}: {last_error}')
+
+
+def fetch_text(url: str, attempts: int = 4) -> str:
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            request = Request(
+                url,
+                headers={
+                    'Accept': 'text/plain, text/markdown;q=0.9, */*;q=0.1',
+                    'User-Agent': USER_AGENT,
+                },
+            )
+            with urlopen(request, timeout=30) as response:
+                return response.read().decode('utf-8')
+        except (HTTPError, URLError, TimeoutError, UnicodeDecodeError, OSError) as error:
+            last_error = error
+            if attempt < attempts:
+                time.sleep(2 * attempt)
+    raise RuntimeError(f'Failed to fetch {url}: {last_error}')
+
+
+def normalize_text(text: str) -> str:
+    lines = text.replace('\r\n', '\n').replace('\r', '\n').split('\n')
+    return '\n'.join(lines).rstrip('\n') + '\n'
+
+
+def load_llms_files() -> tuple[str, str]:
+    llms = normalize_text(fetch_text(f'{BASE_URL}/llms.txt'))
+    llms_full = normalize_text(fetch_text(f'{BASE_URL}/llms-full.txt'))
+
+    if not llms.startswith('# Awesome LLM Projects\n'):
+        raise RuntimeError('llms.txt has an unexpected heading')
+    if '## Categories' not in llms or '## Featured projects' not in llms:
+        raise RuntimeError('llms.txt is missing required sections')
+
+    if not llms_full.startswith('# Awesome LLM Projects — Full Catalog\n'):
+        raise RuntimeError('llms-full.txt has an unexpected heading')
+    if '## Categories' not in llms_full or '\n### ' not in llms_full:
+        raise RuntimeError('llms-full.txt is missing project entries')
+    if '\x00' in llms or '\x00' in llms_full:
+        raise RuntimeError('LLM catalog files contain NUL bytes')
+
+    return llms, llms_full
 
 
 def load_data() -> tuple[list[dict], list[dict]]:
@@ -280,11 +324,14 @@ def main() -> int:
 
     readme = render_readme(categories, projects_by_category, total, stars, date)
     catalog = render_catalog(categories, projects_by_category, total, stars, date)
+    llms, llms_full = load_llms_files()
 
     (ROOT / 'README.md').write_text(readme, encoding='utf-8')
     (ROOT / 'CATALOG.md').write_text(catalog, encoding='utf-8')
+    (ROOT / 'llms.txt').write_text(llms, encoding='utf-8')
+    (ROOT / 'llms-full.txt').write_text(llms_full, encoding='utf-8')
     print(
-        f'Updated README.md and CATALOG.md: {total} projects, '
+        f'Updated README.md, CATALOG.md, llms.txt and llms-full.txt: {total} projects, '
         f'{len(categories)} categories, {stars} stars, {date}'
     )
     return 0

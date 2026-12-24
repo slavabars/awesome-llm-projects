@@ -26,17 +26,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Regenerate README and CATALOG
+      - name: Regenerate catalog files
         run: python3 scripts/update_catalog.py
 
       - name: Commit and push changes
         run: |
-          if git diff --quiet -- README.md CATALOG.md; then
+          if git diff --quiet -- README.md CATALOG.md llms.txt llms-full.txt; then
             echo "Catalog is already up to date"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md CATALOG.md
+          git add README.md CATALOG.md llms.txt llms-full.txt
           git commit -m "docs: auto-update catalog $(date -u +%F)"
           git push origin HEAD:main
