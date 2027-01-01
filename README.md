@@ -7,7 +7,7 @@
 
 **Живой каталог:** [awesome-llm.su](https://awesome-llm.su) · [Русский](https://awesome-llm.su/ru) · [English](https://awesome-llm.su/en) · [中文](https://awesome-llm.su/zh)
 
-![Awesome LLM Projects](https://awesome-llm.su/og/default-ru.png)
+![Awesome LLM Projects](https://awesome-llm.su/og/default-ru.png?v=2)
 
 Awesome LLM Projects — многоязычный (RU / EN / ZH) каталог open-source проектов в области больших языковых моделей: фреймворки агентов, чат-ассистенты, RAG и базы знаний, MCP-инструменты, инференс моделей, дообучение, локальные LLM, оценка и мониторинг, LLMOps, промпты и оркестрация, автоматизация, AI-кодинг, мультимодальность, голос и аудио, векторный поиск, безопасность, открытые модели, обучение и сообщество, Agent Skills/плагины и решающие модели/Jev.
 
