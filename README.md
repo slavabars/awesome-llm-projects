@@ -1,87 +1,85 @@
 # Awesome LLM Projects
 
-[![Сайт: awesome-llm.su](https://img.shields.io/badge/сайт-awesome--llm.su-67e8f9?style=flat-square)](https://awesome-llm.su)
-[![Проектов: 8924](https://img.shields.io/badge/проектов-8924-c8ff4d?style=flat-square)](CATALOG.md)
-[![Категорий: 20](https://img.shields.io/badge/категорий-20-67e8f9?style=flat-square)](#категории)
-[![Языки: RU · EN · ZH](https://img.shields.io/badge/языки-RU%20·%20EN%20·%20ZH-8a9cff?style=flat-square)](#языки)
+[![Website: awesome-llm.su](https://img.shields.io/badge/website-awesome--llm.su-67e8f9?style=flat-square)](https://awesome-llm.su)
+[![Projects: 9005](https://img.shields.io/badge/projects-9005-c8ff4d?style=flat-square)](CATALOG.md)
+[![Categories: 20](https://img.shields.io/badge/categories-20-67e8f9?style=flat-square)](#categories)
+[![Languages: EN · RU · ZH](https://img.shields.io/badge/languages-EN%20·%20RU%20·%20ZH-8a9cff?style=flat-square)](#languages)
 
-**Живой каталог:** [awesome-llm.su](https://awesome-llm.su) · [Русский](https://awesome-llm.su/ru) · [English](https://awesome-llm.su/en) · [中文](https://awesome-llm.su/zh)
+**Live catalog:** [awesome-llm.su](https://awesome-llm.su) · [English](https://awesome-llm.su/en) · [Русский](https://awesome-llm.su/ru) · [中文](https://awesome-llm.su/zh)
 
-![Awesome LLM Projects](https://awesome-llm.su/og/default-ru.png?v=2)
+**Read this page in:** [English](README.md) · [Русский](README.ru.md) · [中文](README.zh.md)
 
-Awesome LLM Projects — многоязычный (RU / EN / ZH) каталог open-source проектов в области больших языковых моделей: фреймворки агентов, чат-ассистенты, RAG и базы знаний, MCP-инструменты, инференс моделей, дообучение, локальные LLM, оценка и мониторинг, LLMOps, промпты и оркестрация, автоматизация, AI-кодинг, мультимодальность, голос и аудио, векторный поиск, безопасность, открытые модели, обучение и сообщество, Agent Skills/плагины и решающие модели/Jev.
+![Awesome LLM Projects](https://awesome-llm.su/og/default-en.png?v=2)
 
-Этот репозиторий — публичное описание каталога и список проектов. Исходный код сайта здесь не публикуется.
+Awesome LLM Projects is a multilingual (EN / RU / ZH) catalog of open-source projects in the field of large language models: agent frameworks, chat assistants, RAG and knowledge bases, MCP tools, model serving and inference, fine-tuning, local LLMs, evaluation and observability, LLMOps, prompts and orchestration, workflow automation, AI coding, multimodal generation, voice and audio, vector search, safety and guardrails, open models, learning and community, Agent Skills/plugins, and decision models/Jev.
 
-## О каталоге
+This repository is the public description of the catalog and its project list. The website source code is not published here.
 
-- **20 категорий и 8924 активных проектов** — от проверенных популярных репозиториев до новых находок.
-- **Автоматическая синхронизация с GitHub:** звёзды, форки, язык, лицензия, темы, описание и последний релиз или тег обновляются по расписанию.
-- **Живой поиск и фильтры на сайте:** по названию, описанию, темам и лицензии; фильтры по звёздам и коммерчески дружелюбным лицензиям, сортировки и загрузка порций.
-- **Тематические подборки:** [12 посадочных страниц](https://awesome-llm.su/ru/collections) под типовые задачи — self-hosted ChatGPT, локальные LLM, RAG-стек, MCP, AI-агенты для кодинга, голос, изображения и видео, оценка, дообучение, открытые модели, безопасность.
-- **Релизы и обновления:** [страница последних релизов](https://awesome-llm.su/ru/releases), [RSS](https://awesome-llm.su/releases.xml) и блок «Обновления за неделю».
-- **Избранное и сравнение:** [избранное](https://awesome-llm.su/ru/favorites) и [сравнение до 4 проектов](https://awesome-llm.su/ru/compare) без регистрации, с shareable-ссылкой.
-- **API, MCP и виджет:** публичный REST API (`/api/v1`) с [документацией](https://awesome-llm.su/ru/api) и [Swagger UI](https://awesome-llm.su/api/docs), [MCP-сервер](https://awesome-llm.su/mcp) для LLM-агентов и [виджет](https://awesome-llm.su/widget.js) для сторонних сайтов.
-- **Прозрачные данные:** открытые [llms.txt](https://awesome-llm.su/llms.txt), [llms-full.txt](https://awesome-llm.su/llms-full.txt), [catalog.json](https://awesome-llm.su/catalog.json) и [sitemap.xml](https://awesome-llm.su/sitemap.xml); проекты скрываются, если становятся архивными, недоступными или заблокированными.
-- **Заявки и исправления:** любой может [предложить проект](https://awesome-llm.su/ru/submit) или сообщить об ошибке через форму на сайте.
-- **Автообновление:** `README.md` и `CATALOG.md` пересобираются каждый день по расписанию GitHub Actions из данных сайта.
+## About the catalog
 
-## Категории
+- **20 categories and 9005 active projects** — from proven popular repositories to new discoveries.
+- **Automatic GitHub synchronization:** stars, forks, language, license, topics, description, and the latest release or tag are updated on a schedule.
+- **Live search and filters on the website:** by name, description, topics, and license; filters by stars and commercially friendly licenses, sorting, and incremental loading.
+- **Topic collections:** [12 landing pages](https://awesome-llm.su/en/collections) for common use cases — self-hosted ChatGPT, local LLMs, RAG stack, MCP, AI coding agents, voice, image and video generation, evaluation, fine-tuning, open models, and safety.
+- **Releases and updates:** [latest releases page](https://awesome-llm.su/en/releases), [RSS](https://awesome-llm.su/releases.xml), and a weekly “Updated this week” block.
+- **Favorites and comparison:** [favorites](https://awesome-llm.su/en/favorites) and [compare up to 4 projects](https://awesome-llm.su/en/compare) without registration, with a shareable link.
+- **API, MCP, and widget:** public REST API (`/api/v1`) with [documentation](https://awesome-llm.su/en/api) and [Swagger UI](https://awesome-llm.su/api/docs), [MCP server](https://awesome-llm.su/mcp) for LLM agents, and an embeddable [widget](https://awesome-llm.su/widget.js) for third-party websites.
+- **Transparent data:** public [llms.txt](https://awesome-llm.su/llms.txt), [llms-full.txt](https://awesome-llm.su/llms-full.txt), [catalog.json](https://awesome-llm.su/catalog.json), and [sitemap.xml](https://awesome-llm.su/sitemap.xml); projects are hidden if they become archived, unavailable, or blocked.
+- **Submissions and fixes:** anyone can [submit a project](https://awesome-llm.su/en/submit) or report an issue via the website form.
+- **Auto-updates:** `README.md`, `README.ru.md`, `README.zh.md`, and `CATALOG.md` are rebuilt daily by a scheduled GitHub Actions workflow from the website data.
 
-| Категория | Проектов | О чём |
+## Categories
+
+| Category | Projects | About |
 | --- | ---: | --- |
-| [Фреймворки агентов](https://awesome-llm.su/ru/categories/agent-frameworks) | 402 | Фреймворки и среды для создания автономных агентов: планирование, вызов инструментов, память и мультиагентные сценарии. |
-| [Чат-боты и ассистенты](https://awesome-llm.su/ru/categories/chat-assistants) | 104 | Открытые чат-интерфейсы и персональные ассистенты для работы с локальными и облачными LLM. |
-| [RAG и базы знаний](https://awesome-llm.su/ru/categories/rag-knowledge) | 418 | RAG-пайплайны, движки знаний и память для ответов с опорой на ваши документы и данные. |
-| [MCP и инструменты](https://awesome-llm.su/ru/categories/mcp-tools) | 1433 | Серверы, клиенты и SDK протокола Model Context Protocol для подключения инструментов и данных к LLM. |
-| [Запуск моделей](https://awesome-llm.su/ru/categories/model-serving) | 86 | Высокопроизводительный инференс и обслуживание моделей: батчинг, квантование, API-серверы и оптимизация GPU. |
-| [Обучение и дообучение](https://awesome-llm.su/ru/categories/training-fine-tuning) | 125 | Библиотеки и инструменты для обучения, дообучения и адаптации моделей — от PEFT и LoRA до распределённых пайплайнов. |
-| [Локальные LLM](https://awesome-llm.su/ru/categories/local-edge) | 472 | Запуск LLM на ноутбуках, рабочих станциях и периферийных устройствах без обязательной зависимости от облака. |
-| [Оценка и мониторинг](https://awesome-llm.su/ru/categories/evaluation-observability) | 228 | Оценка качества, бенчмарки, трассировка и мониторинг LLM-приложений и агентов в продакшене. |
-| [LLMOps и шлюзы](https://awesome-llm.su/ru/categories/llmops-gateways) | 202 | Единые шлюзы к моделям, маршрутизация запросов, управление стоимостью, ключами и лимитами. |
-| [Промпты и оркестрация](https://awesome-llm.su/ru/categories/prompt-orchestration) | 65 | Промпт-инжиниринг, структурированная генерация и оркестрация шагов взаимодействия с моделью. |
-| [Рабочие процессы](https://awesome-llm.su/ru/categories/workflow-automation) | 76 | Low-code и визуальные платформы для сборки LLM-сценариев, чат-ботов и автоматизации процессов. |
-| [Код и DevTools](https://awesome-llm.su/ru/categories/coding-dev-tools) | 1424 | AI-ассистенты и автономные агенты для написания кода, ревью, навигации по репозиториям и работы в терминале. |
-| [Мультимодальность](https://awesome-llm.su/ru/categories/multimodal-generation) | 267 | Генерация и редактирование изображений, видео и других модальностей, а также мультимодальные пайплайны. |
-| [Голос и аудио](https://awesome-llm.su/ru/categories/voice-audio) | 476 | Распознавание речи, синтез голоса, клонирование и обработка аудио на основе нейросетей. |
-| [Векторные данные](https://awesome-llm.su/ru/categories/search-vector-data) | 134 | Векторные базы данных, поиск по эмбеддингам и инфраструктура для хранения и извлечения данных. |
-| [Безопасность и guardrails](https://awesome-llm.su/ru/categories/safety-guardrails) | 86 | Защитные барьеры, фильтрация вредоносного контента, защита от инъекций промптов и аудит безопасности LLM. |
-| [Открытые модели](https://awesome-llm.su/ru/categories/open-models-research) | 165 | Открытые веса, исследовательские модели и воспроизводимые эксперименты, задающие вектор развития LLM. |
-| [Обучение и подборки](https://awesome-llm.su/ru/categories/learning-community) | 739 | Курсы, учебники, подборки и практические руководства для изучения LLM от основ до продакшена. |
-| [Навыки и плагины агентов](https://awesome-llm.su/ru/categories/skills-plugins) | 1893 | Библиотеки и каталоги Agent Skills, плагинов и расширений для Claude Code, Codex, Cursor и других LLM-агентов. |
-| [Решающие модели и Jev](https://awesome-llm.su/ru/categories/decision-models) | 129 | Компактные решающие модели, классификация, оценка рисков и интеграции Jev/TypeSafe для структурированного выбора в агентах. |
+| [Agent Frameworks](https://awesome-llm.su/en/categories/agent-frameworks) | 402 | Frameworks and runtimes for building autonomous agents: planning, tool use, memory, and multi-agent workflows. |
+| [Chatbots & Assistants](https://awesome-llm.su/en/categories/chat-assistants) | 105 | Open chat interfaces and personal assistants for working with local and hosted LLMs. |
+| [RAG & Knowledge Bases](https://awesome-llm.su/en/categories/rag-knowledge) | 418 | RAG pipelines, knowledge engines, and memory layers for answers grounded in your documents and data. |
+| [MCP & Tool Integration](https://awesome-llm.su/en/categories/mcp-tools) | 1442 | Model Context Protocol servers, clients, and SDKs that connect tools and data to LLMs. |
+| [Model Serving & Inference](https://awesome-llm.su/en/categories/model-serving) | 87 | High-throughput model inference and serving: batching, quantization, API servers, and GPU optimization. |
+| [Training & Fine-tuning](https://awesome-llm.su/en/categories/training-fine-tuning) | 125 | Libraries and tools for training, fine-tuning, and adapting models — from PEFT and LoRA to distributed pipelines. |
+| [Local & Edge LLMs](https://awesome-llm.su/en/categories/local-edge) | 476 | Run LLMs on laptops, workstations, and edge devices without requiring a cloud dependency. |
+| [Evaluation & Observability](https://awesome-llm.su/en/categories/evaluation-observability) | 230 | Quality evaluation, benchmarks, tracing, and monitoring for LLM applications and agents in production. |
+| [LLMOps, Gateways & Routing](https://awesome-llm.su/en/categories/llmops-gateways) | 202 | Unified model gateways, request routing, and cost, key, and rate-limit management. |
+| [Prompt Engineering & Orchestration](https://awesome-llm.su/en/categories/prompt-orchestration) | 65 | Prompt engineering, structured generation, and orchestration of model interactions. |
+| [Workflows & Automation](https://awesome-llm.su/en/categories/workflow-automation) | 76 | Low-code and visual platforms for building LLM workflows, chatbots, and business process automation. |
+| [Coding Assistants & Dev Tools](https://awesome-llm.su/en/categories/coding-dev-tools) | 1426 | AI coding assistants and autonomous agents for code generation, review, repository navigation, and terminal work. |
+| [Multimodal & Generative Media](https://awesome-llm.su/en/categories/multimodal-generation) | 271 | Image, video, and other modality generation and editing, plus multimodal pipelines. |
+| [Speech, Audio & Voice](https://awesome-llm.su/en/categories/voice-audio) | 485 | Speech recognition, voice synthesis, cloning, and neural audio processing. |
+| [Search, Embeddings & Vector Data](https://awesome-llm.su/en/categories/search-vector-data) | 134 | Vector databases, embedding search, and infrastructure for storing and retrieving embeddings. |
+| [Safety & Guardrails](https://awesome-llm.su/en/categories/safety-guardrails) | 87 | Guardrails, harmful-content filtering, prompt-injection defenses, and LLM security auditing. |
+| [Open Models & Research](https://awesome-llm.su/en/categories/open-models-research) | 165 | Open weights, research models, and reproducible experiments that shape the direction of LLM development. |
+| [Learning & Community](https://awesome-llm.su/en/categories/learning-community) | 767 | Courses, textbooks, curated lists, and hands-on guides for learning LLMs from fundamentals to production. |
+| [Agent Skills & Plugins](https://awesome-llm.su/en/categories/skills-plugins) | 1912 | Libraries and registries of agent skills, plugins, and extensions for Claude Code, Codex, Cursor, and other LLM agents. |
+| [Decision Models & Jev](https://awesome-llm.su/en/categories/decision-models) | 130 | Compact decision models, classification, risk scoring, and Jev/TypeSafe integrations for structured choices in agents. |
 
-Полный список проектов по категориям — в файле [CATALOG.md](CATALOG.md): **8924 проектов** на 2027-01-01, суммарно **29,128,637** звёзд GitHub.
+The full project list by category is in [CATALOG.md](CATALOG.md): **9005 projects** as of 2027-01-02, **29,402,621** GitHub stars in total.
 
-## Языки
+## Languages
 
-Каталог доступен на трёх языках с локализованными маршрутами и SEO-мета:
+The catalog is available in three languages with localized routes and SEO metadata:
 
-- [Русский](https://awesome-llm.su/ru)
 - [English](https://awesome-llm.su/en)
+- [Русский](https://awesome-llm.su/ru)
 - [中文](https://awesome-llm.su/zh)
 
-Названия и описания проектов — из GitHub или от заявителей и не переводятся; интерфейс, категории, подборки и FAQ переведены на три языка.
+Project names and descriptions come from GitHub or from submitters and are not translated; the interface, categories, collections, and FAQ are translated into all three languages.
 
-## Машиночитаемые форматы и LLM-агенты
+## Machine-readable formats and LLM agents
 
-| Ресурс | Назначение |
+| Resource | Purpose |
 | --- | --- |
-| [`/llms.txt`](https://awesome-llm.su/llms.txt) | Краткий индекс каталога по llmstxt.org |
-| [`/llms-full.txt`](https://awesome-llm.su/llms-full.txt) | Полный каталог активных проектов в Markdown |
-| [`/catalog.json`](https://awesome-llm.su/catalog.json) | Структурированный JSON-каталог |
-| [`/sitemap.xml`](https://awesome-llm.su/sitemap.xml) | Все публичные страницы RU/EN/ZH с hreflang |
-| [`/feed.xml`](https://awesome-llm.su/feed.xml) | RSS последних добавленных проектов |
-| [`/releases.xml`](https://awesome-llm.su/releases.xml) | RSS последних релизов |
-| [`/api/v1`](https://awesome-llm.su/api/v1) | Публичный REST API каталога, [OpenAPI 3.1](https://awesome-llm.su/api/v1/openapi.json) и [Swagger UI](https://awesome-llm.su/api/docs) |
-| [`/mcp`](https://awesome-llm.su/mcp) | MCP-сервер (JSON-RPC) для LLM-агентов |
-| [`/widget.js`](https://awesome-llm.su/widget.js) | Виджет «топ проектов категории» для сторонних сайтов |
-| [`/robots.txt`](https://awesome-llm.su/robots.txt) | Политика для краулеров; AI-агенты явно разрешены |
+| [`/llms.txt`](https://awesome-llm.su/llms.txt) | Concise catalog index following llmstxt.org |
+| [`/llms-full.txt`](https://awesome-llm.su/llms-full.txt) | Complete catalog of active projects in Markdown |
+| [`/catalog.json`](https://awesome-llm.su/catalog.json) | Structured JSON catalog |
+| [`/sitemap.xml`](https://awesome-llm.su/sitemap.xml) | All public RU/EN/ZH pages with hreflang |
+| [`/feed.xml`](https://awesome-llm.su/feed.xml) | RSS feed of the latest added projects |
+| [`/releases.xml`](https://awesome-llm.su/releases.xml) | RSS feed of the latest releases |
+| [`/api/v1`](https://awesome-llm.su/api/v1) | Public catalog REST API, [OpenAPI 3.1](https://awesome-llm.su/api/v1/openapi.json), and [Swagger UI](https://awesome-llm.su/api/docs) |
+| [`/mcp`](https://awesome-llm.su/mcp) | MCP server (JSON-RPC) for LLM agents |
+| [`/widget.js`](https://awesome-llm.su/widget.js) | Embeddable “top projects by category” widget for third-party websites |
+| [`/robots.txt`](https://awesome-llm.su/robots.txt) | Crawler policy; AI agents are explicitly allowed |
 
-## Английский кратко
+## License
 
-**Awesome LLM Projects** is a multilingual (RU / EN / ZH) catalog of **8924 open-source LLM projects** in **20 categories** — agents, RAG, MCP, inference, fine-tuning, evaluation, coding tools, multimodal, voice, safety, open models, skills/plugins and decision models. Metadata and releases sync automatically from GitHub. This repository contains the catalog description and the full project list ([CATALOG.md](CATALOG.md)); the website source code is not published here.
-
-## Лицензия
-
-Тексты и структура каталога распространяются под лицензией [MIT](LICENSE). Названия, описания, логотипы и лицензии проектов каталога принадлежат их авторам; каталог — независимая общественная подборка.
+Catalog texts and structure are licensed under the [MIT License](LICENSE). Project names, descriptions, logos, and licenses belong to their authors; the catalog is an independent community-curated list.
