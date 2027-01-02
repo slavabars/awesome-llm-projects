@@ -1,6 +1,6 @@
 # Awesome LLM Projects — Full Catalog
 
-> 9005 active open-source projects in 20 categories. Data is synchronized from the GitHub and GitLab REST APIs; project descriptions are not translated. Generated at 2027-01-02T12:15:54+00:00, last data update: 2027-01-02T12:15:27+00:00.
+> 9005 active open-source projects in 20 categories. Data is synchronized from the GitHub and GitLab REST APIs; project descriptions are not translated. Generated at 2027-01-02T12:19:03+00:00, last data update: 2027-01-02T12:18:28+00:00.
 
 Canonical site: https://awesome-llm.su/ru · Concise index: https://awesome-llm.su/llms.txt · Sitemap: https://awesome-llm.su/sitemap.xml · JSON: https://awesome-llm.su/catalog.json
 
